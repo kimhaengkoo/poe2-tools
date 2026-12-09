@@ -39,6 +39,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="src\ActOverlayForm.cs" />
     <Compile Include="src\App.cs" />
     <Compile Include="src\BuildData.cs" />
     <Compile Include="src\BuildExport.cs" />
@@ -63,6 +64,7 @@
     <Compile Include="src\TreeData.cs" />
     <Compile Include="src\TreeGeo.cs" />
     <Compile Include="src\TreeKo.cs" />
+    <Compile Include="src\ZoneLog.cs" />
   </ItemGroup>
   <ItemGroup>
     <!-- 빌드할 때 data, builds, guides 폴더를 exe 옆(bin\Debug)으로 복사 -->

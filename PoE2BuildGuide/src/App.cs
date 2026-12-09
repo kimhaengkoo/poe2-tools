@@ -67,7 +67,28 @@ namespace PoE2BuildGuide
             menu.Items.Add(new ToolStripMenuItem("빌드 창 열기/닫기 (Alt+" + settings.Hotkey + ")", null, delegate { guide.Toggle(); }));
             menu.Items.Add(new ToolStripMenuItem("창 위치 초기화 (화면 오른쪽 위로)", null, delegate { guide.ResetWindowPosition(); }));
             menu.Items.Add(new ToolStripMenuItem("PoB 코드로 빌드 추가", null, delegate { guide.OpenImport(); }));
-            menu.Items.Add(new ToolStripMenuItem("액트 오버레이 켜기 (german2339)", null, delegate { guide.LaunchActOverlay(); }));
+            ToolStripMenuItem miOverlay = new ToolStripMenuItem("게임 위 액트 오버레이");
+            ToolStripMenuItem miOvOn = new ToolStripMenuItem("켜기", null, delegate { guide.ToggleActOverlay(); });
+            miOverlay.DropDownItems.Add(miOvOn);
+            miOverlay.DropDownItems.Add(new ToolStripMenuItem("위치·크기 조정 (다시 누르면 고정)", null, delegate { guide.UnlockActOverlay(); }));
+            ToolStripMenuItem miOpacity = new ToolStripMenuItem("투명도");
+            foreach (int pct in new[] { 50, 65, 80, 90, 100 })
+            {
+                int v = pct;
+                miOpacity.DropDownItems.Add(new ToolStripMenuItem(v + "%", null, delegate { guide.SetActOverlayOpacity(v); }));
+            }
+            miOverlay.DropDownItems.Add(miOpacity);
+            miOverlay.DropDownItems.Add(new ToolStripMenuItem("게임 로그 위치 지정... (KakaoClient.txt / Client.txt)", null, delegate { guide.ChooseLogFile(); }));
+            miOverlay.DropDownOpening += delegate
+            {
+                miOvOn.Checked = guide.ActOverlayOn;
+                foreach (ToolStripItem it in miOpacity.DropDownItems)
+                {
+                    ToolStripMenuItem mi = it as ToolStripMenuItem;
+                    if (mi != null) mi.Checked = mi.Text == settings.ActOverlayOpacity + "%";
+                }
+            };
+            menu.Items.Add(miOverlay);
             menu.Items.Add(new ToolStripMenuItem("빌드 파일 다시 읽기", null, delegate { LoadBuilds(); }));
             menu.Items.Add(new ToolStripMenuItem("게임 데이터 업데이트 확인", null, delegate { guide.UpdateData(true); }));
             menu.Items.Add(new ToolStripSeparator());

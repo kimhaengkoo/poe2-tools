@@ -79,7 +79,7 @@ namespace PoE2BuildGuide
                             act.Steps.Add(step);
                             continue;
                         }
-                        if (step != null && "-+*!>".IndexOf(line[0]) >= 0)
+                        if (step != null && "-+*!>?".IndexOf(line[0]) >= 0)
                         {
                             CampaignLine cl = new CampaignLine();
                             cl.Kind = line[0] == '>' ? '-' : line[0];

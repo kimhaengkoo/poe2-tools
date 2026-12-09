@@ -24,7 +24,10 @@ namespace PoE2BuildGuide
         public int CacheMinutes = 10;        // 시세 결과 재사용 시간(분)
         public int CampaignAct = 0;          // [액트 진행]에서 마지막으로 본 막
         public string CampaignProgress = "";
-        public string ActOverlay = "";       // 액트 오버레이(german2339) 실행 파일. 비우면 act-overlay\run_overlay_kr.bat // 막별 진행 단계 "막:단계,..." (그 단계 앞까지 완료)
+        public bool ActOverlayOn = false;    // 게임 위 액트 오버레이 켜기
+        public string ActOverlayBounds = ""; // 오버레이 위치·크기 x,y,w,h
+        public int ActOverlayOpacity = 80;   // 오버레이 투명도(%) 30~100
+        public string ActLogPath = "";       // 게임 로그 파일/폴더. 비우면 자동 (KakaoClient.txt / Client.txt) // 막별 진행 단계 "막:단계,..." (그 단계 앞까지 완료)
 
         public static string BaseDir
         {
@@ -80,7 +83,11 @@ namespace PoE2BuildGuide
             if (kv.TryGetValue("CacheMinutes", out v)) int.TryParse(v, out s.CacheMinutes);
             if (kv.TryGetValue("CampaignAct", out v)) int.TryParse(v, out s.CampaignAct);
             if (kv.TryGetValue("CampaignProgress", out v)) s.CampaignProgress = v.Trim();
-            if (kv.TryGetValue("ActOverlay", out v)) s.ActOverlay = v.Trim();
+            if (kv.TryGetValue("ActOverlayOn", out v)) s.ActOverlayOn = ParseBool(v, false);
+            if (kv.TryGetValue("ActOverlayBounds", out v)) s.ActOverlayBounds = v.Trim();
+            if (kv.TryGetValue("ActOverlayOpacity", out v)) int.TryParse(v, out s.ActOverlayOpacity);
+            if (kv.TryGetValue("ActLogPath", out v)) s.ActLogPath = v.Trim();
+            if (s.ActOverlayOpacity < 30 || s.ActOverlayOpacity > 100) s.ActOverlayOpacity = 80;
             if (s.Opacity < 50 || s.Opacity > 100) s.Opacity = 96;
             if (s.CacheMinutes < 0) s.CacheMinutes = 10;
             if (s.MinPercent < 0 || s.MinPercent > 100) s.MinPercent = 90;
@@ -124,8 +131,12 @@ namespace PoE2BuildGuide
             sb.AppendLine("; 액트 진행 상황 (자동 저장)");
             sb.AppendLine("CampaignAct=" + CampaignAct);
             sb.AppendLine("CampaignProgress=" + CampaignProgress);
-            sb.AppendLine("; 액트 오버레이(german2339/poe2_act1_4_overlay) 실행 파일 경로. 비우면 act-overlay\\run_overlay_kr.bat");
-            sb.AppendLine("ActOverlay=" + ActOverlay);
+            sb.AppendLine("; 게임 위 액트 오버레이 (지역 자동 인식)");
+            sb.AppendLine("ActOverlayOn=" + (ActOverlayOn ? "true" : "false"));
+            sb.AppendLine("ActOverlayBounds=" + ActOverlayBounds);
+            sb.AppendLine("ActOverlayOpacity=" + ActOverlayOpacity);
+            sb.AppendLine("; 게임 로그 파일 또는 폴더 (비우면 자동: ...\\logs\\KakaoClient.txt / Client.txt)");
+            sb.AppendLine("ActLogPath=" + ActLogPath);
             sb.AppendLine("; 창 위치(자동 저장)");
             sb.AppendLine("WindowBounds=" + WindowBounds);
             try { File.WriteAllText(FilePath, sb.ToString(), new UTF8Encoding(true)); }

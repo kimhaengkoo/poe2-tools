@@ -71,6 +71,7 @@ namespace PoE2BuildGuide
             this.getLeague = getLeague;
             BuildUi();
             StartCampaign();
+            if (settings.ActOverlayOn) StartActOverlay();
         }
 
 
@@ -291,48 +292,223 @@ namespace PoE2BuildGuide
 
         // ---------------- [액트 진행] 탭: 막 선택 → 단계별로 순서대로 ----------------
 
-        // ---------------- 액트 오버레이 (german2339/poe2_act1_4_overlay) ----------------
-        // 다른 사람이 만든 도구라 이 프로그램에 포함하지 않고, 설치된 것을 실행만 함
+        // ---------------- 게임 위 액트 오버레이 (ActOverlayForm + ZoneLog) ----------------
 
-        public const string ActOverlayPage = "https://github.com/german2339/poe2_act1_4_overlay/releases/latest";
+        private ActOverlayForm overlay;
+        private Label lblLog;
+        private int ovAct = -1, ovStep = -1;     // 오버레이에 보여 줄 단계
+        private bool ovBacktrack;                // 지나온 단계를 다시 들른 경우
+        private string ovZoneId = "", ovScene = "";
+        private int ovZoneLevel;
+        private bool ovUnknown;                  // 가이드에 없는 지역
+        private string logStatus = "";
 
-        public string ActOverlayPath()
+        public void StartActOverlay()
         {
-            string p = settings.ActOverlay;
-            if (string.IsNullOrEmpty(p)) p = System.IO.Path.Combine(System.IO.Path.Combine(Settings.BaseDir, "act-overlay"), "run_overlay_kr.bat");
-            else if (!System.IO.Path.IsPathRooted(p)) p = System.IO.Path.Combine(Settings.BaseDir, p);
-            return p;
+            if (overlay != null) return;
+            overlay = new ActOverlayForm(this, settings);
+            overlay.Begin();
         }
 
-        public void LaunchActOverlay()
+        public bool ActOverlayOn { get { return settings.ActOverlayOn; } }
+
+        public void ToggleActOverlay()
         {
-            string p = ActOverlayPath();
-            if (System.IO.File.Exists(p))
+            settings.ActOverlayOn = !settings.ActOverlayOn;
+            settings.Save();
+            StartActOverlay();
+            if (settings.ActOverlayOn && overlay != null) overlay.Refresh2();
+            UpdateOverlayButton();
+        }
+
+        public void UnlockActOverlay()
+        {
+            if (!settings.ActOverlayOn) { settings.ActOverlayOn = true; settings.Save(); UpdateOverlayButton(); }
+            StartActOverlay();
+            overlay.SetLocked(!overlay.Locked);
+        }
+
+        public void SetActOverlayOpacity(int percent)
+        {
+            settings.ActOverlayOpacity = percent;
+            settings.Save();
+            if (overlay != null) overlay.ApplyOpacity();
+        }
+
+        public void ChooseLogFile()
+        {
+            using (OpenFileDialog d = new OpenFileDialog())
             {
-                try
-                {
-                    ProcessStartInfo psi = new ProcessStartInfo(p);
-                    psi.WorkingDirectory = System.IO.Path.GetDirectoryName(p);
-                    psi.UseShellExecute = true;
-                    Process.Start(psi);
-                }
-                catch (Exception ex)
-                {
-                    MessageBox.Show(this, "액트 오버레이 실행 실패: " + ex.Message, "액트 오버레이", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                }
-                return;
+                d.Title = "게임 로그 선택 (카카오: KakaoClient.txt / 스팀·GGG: Client.txt)";
+                d.Filter = "PoE2 로그|KakaoClient.txt;Client.txt|텍스트 파일|*.txt";
+                string cur = ZoneLog.FindLog(settings.ActLogPath);
+                if (!string.IsNullOrEmpty(cur)) d.InitialDirectory = System.IO.Path.GetDirectoryName(cur);
+                if (d.ShowDialog(this) != DialogResult.OK) return;
+                settings.ActLogPath = d.FileName;
+                settings.Save();
             }
-            DialogResult r = MessageBox.Show(this,
-                "액트 오버레이가 설치되어 있지 않습니다.\n\n" +
-                "다운로드 페이지에서 ZIP을 받아 아래 폴더에 압축을 풀면 이 버튼으로 실행됩니다.\n" +
-                System.IO.Path.GetDirectoryName(p) + "\n\n" +
-                "(다른 위치에 풀었다면 settings.ini의 ActOverlay= 에 run_overlay_kr.bat 경로를 적으세요)\n\n" +
-                "다운로드 페이지를 열까요?",
-                "액트 오버레이", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
-            if (r == DialogResult.Yes)
+            StartActOverlay();
+            overlay.Log.Reset();
+        }
+
+        public bool IsForegroundGuide()
+        {
+            return IsHandleCreated && Native.GetForegroundWindow() == Handle;
+        }
+
+        private Button btnOverlayToggle;
+
+        private void UpdateOverlayButton()
+        {
+            if (btnOverlayToggle == null) return;
+            btnOverlayToggle.Text = settings.ActOverlayOn ? "게임 위 오버레이 끄기" : "게임 위 오버레이 켜기";
+            btnOverlayToggle.BackColor = settings.ActOverlayOn ? Color.FromArgb(90, 70, 50) : Color.FromArgb(60, 90, 70);
+        }
+
+        // 로그 상태 표시 (오버레이 타이머에서 호출)
+        public void SetLogStatus(string status, string zoneId, string scene)
+        {
+            if (lblLog == null) return;
+            string t = "게임 로그: " + status;
+            if (!string.IsNullOrEmpty(zoneId)) t += "  ·  지금 지역: " + (string.IsNullOrEmpty(scene) ? zoneId : scene + " (" + zoneId + ")");
+            if (t != logStatus)
             {
-                try { Process.Start(ActOverlayPage); } catch { }
+                logStatus = t;
+                lblLog.Text = t;
             }
+        }
+
+        private static bool StepMatches(CampaignStep s, string id)
+        {
+            foreach (string part in (s.Id ?? "").Split(','))
+                if (string.Equals(part.Trim(), id, StringComparison.OrdinalIgnoreCase)) return true;
+            return false;
+        }
+
+        // 게임에서 지역을 옮겼을 때 (로그). 진행 중인 단계 근처에서 찾으면 거기까지 완료 처리
+        public void ZoneEntered(string id, int level, string scene)
+        {
+            if (campaign == null || campaign.Acts.Count == 0) return;
+            ovZoneId = id; ovZoneLevel = level; ovScene = scene ?? "";
+            if (id.StartsWith("Hideout", StringComparison.OrdinalIgnoreCase)) return; // 은신처는 그대로
+
+            int ai = Math.Max(0, Math.Min(settings.CampaignAct, campaign.Acts.Count - 1));
+            CampaignAct act = campaign.Acts[ai];
+            int cur = Math.Min(GetProgress(ai), act.Steps.Count);
+
+            // 1) 지금 막에서 진행 위치부터 앞으로 8단계 안
+            for (int i = cur; i < act.Steps.Count && i < cur + 8; i++)
+                if (StepMatches(act.Steps[i], id)) { GoStep(ai, i, true); return; }
+            // 2) 다음 막들에서 아직 안 한 단계
+            for (int a = ai + 1; a < campaign.Acts.Count; a++)
+            {
+                CampaignAct x = campaign.Acts[a];
+                for (int i = Math.Min(GetProgress(a), x.Steps.Count); i < x.Steps.Count; i++)
+                    if (StepMatches(x.Steps[i], id)) { GoStep(a, i, true); return; }
+            }
+            // 3) 지금 막의 나머지(조금 멀리 앞)
+            for (int i = cur + 8; i < act.Steps.Count; i++)
+                if (StepMatches(act.Steps[i], id)) { GoStep(ai, i, true); return; }
+            // 4) 지나온 단계 (진행은 그대로, 보기만)
+            for (int i = Math.Min(cur, act.Steps.Count - 1); i >= 0; i--)
+                if (StepMatches(act.Steps[i], id)) { GoStep(ai, i, false); return; }
+            for (int a = 0; a < campaign.Acts.Count; a++)
+                for (int i = 0; i < campaign.Acts[a].Steps.Count; i++)
+                    if (StepMatches(campaign.Acts[a].Steps[i], id)) { GoStep(a, i, false); return; }
+            // 5) 가이드에 없는 지역
+            ovUnknown = true;
+            if (overlay != null) overlay.Refresh2();
+        }
+
+        private void GoStep(int a, int i, bool advance)
+        {
+            ovUnknown = false;
+            if (advance)
+            {
+                if (cboAct.SelectedIndex != a)
+                {
+                    settings.CampaignAct = a;
+                    loadingActs = true;
+                    cboAct.SelectedIndex = a;
+                    loadingActs = false;
+                }
+                SetProgress(a, i);
+                FillSteps();
+            }
+            ovAct = a;
+            ovStep = i;
+            ovBacktrack = !advance;
+            if (overlay != null) overlay.Refresh2();
+        }
+
+        private static readonly Color OvText = Color.FromArgb(225, 225, 230), OvDim = Color.FromArgb(150, 150, 160),
+            OvGold = Color.FromArgb(240, 200, 90), OvHint = Color.FromArgb(120, 210, 235), OvWarn = Color.FromArgb(255, 150, 110),
+            OvHead = Color.FromArgb(160, 190, 255);
+
+        // 오버레이에 그릴 줄들
+        public List<OvLine> OverlayContent()
+        {
+            List<OvLine> l = new List<OvLine>();
+            if (campaign == null || campaign.Acts.Count == 0)
+            {
+                l.Add(new OvLine("액트 진행 데이터가 없습니다 (guides\\campaign.txt)", OvDim, false));
+                return l;
+            }
+            if (ovUnknown)
+            {
+                string name = ovScene.Length > 0 ? ovScene : ovZoneId;
+                l.Add(new OvLine("지금 지역 (가이드에 없음)", OvDim, false) { Small = true });
+                l.Add(new OvLine(name + (ovZoneLevel > 0 ? "  Lv" + ovZoneLevel : ""), OvGold, true));
+                AutoZone z;
+                if (campaign.AutoData != null && campaign.AutoData.Zones.TryGetValue(ovZoneId, out z) && z.Bosses.Count > 0)
+                    l.Add(new OvLine("보스: " + string.Join(", ", z.Bosses.ToArray()), OvWarn, false));
+                l.Add(new OvLine("", OvText, false));
+                l.Add(new OvLine("마을·지도·은신처 같은 곳이거나 가이드에 아직 없는 지역입니다.", OvDim, false) { Small = true });
+                return l;
+            }
+            int a = ovAct, i = ovStep;
+            if (a < 0 || a >= campaign.Acts.Count)
+            {
+                a = Math.Max(0, Math.Min(settings.CampaignAct, campaign.Acts.Count - 1));
+                i = GetProgress(a);
+            }
+            CampaignAct act = campaign.Acts[a];
+            if (act.Steps.Count == 0) { l.Add(new OvLine(act.Name, OvDim, false)); return l; }
+            if (i >= act.Steps.Count)
+            {
+                l.Add(new OvLine(act.Name + "  ·  완료", OvDim, false) { Small = true });
+                if (a + 1 < campaign.Acts.Count) l.Add(new OvLine("다음 막 → " + campaign.Acts[a + 1].Name, OvHead, true));
+                return l;
+            }
+            CampaignStep s = act.Steps[i];
+            l.Add(new OvLine(act.Name + "  ·  " + (i + 1) + "/" + act.Steps.Count + (ovBacktrack ? "  ·  지나온 단계" : ""), OvDim, false) { Small = true });
+            l.Add(new OvLine(s.Ko + (s.Level > 0 ? "  Lv" + s.Level : "") + (s.Waypoint ? "  ◆" : ""), OvGold, true));
+            foreach (CampaignLine cl in s.Lines)
+                if (cl.Kind == '?') l.Add(new OvLine("➜ " + cl.Text, OvHint, false));
+            foreach (CampaignLine cl in s.Lines)
+            {
+                switch (cl.Kind)
+                {
+                    case '?': break;
+                    case '*': l.Add(new OvLine("★ " + cl.Text, OvGold, false)); break;
+                    case '+': l.Add(new OvLine("◇ " + cl.Text, OvDim, false)); break;
+                    case '!': l.Add(new OvLine("! " + cl.Text, OvWarn, false)); break;
+                    default: l.Add(new OvLine("• " + cl.Text, OvText, false)); break;
+                }
+            }
+            foreach (string r in campaign.RewardsFor(s)) l.Add(new OvLine("★ " + r, OvGold, false) { Small = true });
+            if (i + 1 < act.Steps.Count)
+            {
+                CampaignStep n = act.Steps[i + 1];
+                l.Add(new OvLine("", OvText, false));
+                l.Add(new OvLine("다음 → " + n.Ko + (n.Level > 0 ? "  Lv" + n.Level : ""), OvHead, false));
+            }
+            else if (a + 1 < campaign.Acts.Count)
+            {
+                l.Add(new OvLine("", OvText, false));
+                l.Add(new OvLine("다음 막 → " + campaign.Acts[a + 1].Name, OvHead, false));
+            }
+            return l;
         }
 
         // ---------------- 게임 빌드 플래너로 보내기 ----------------
@@ -594,7 +770,8 @@ namespace PoE2BuildGuide
             Button btnReset = FlatButton("이 막 처음부터");
             Button btnEdit = FlatButton("내용 편집");
             Button btnReload = FlatButton("다시 읽기");
-            Button btnOverlay = FlatButton("액트 오버레이 켜기");
+            Button btnOverlay = FlatButton("게임 위 오버레이 켜기");
+            btnOverlayToggle = btnOverlay;
             foreach (Button b in new[] { btnPrev, btnNext, btnReset, btnEdit, btnReload, btnOverlay })
             {
                 b.AutoSize = true;
@@ -613,15 +790,22 @@ namespace PoE2BuildGuide
                 try { System.Diagnostics.Process.Start("notepad.exe", "\"" + CampaignGuide.FilePath + "\""); } catch { }
             };
             btnReload.Click += delegate { LoadCampaign(); };
-            btnOverlay.BackColor = Color.FromArgb(60, 90, 70);
-            tips.SetToolTip(btnOverlay, "저먼스플랙스(german2339)의 액트 1~4 지역 자동 인식 오버레이 실행\n(지역별 길찾기 도식·보상, 게임 로그로 지역 자동 전환)");
-            btnOverlay.Click += delegate { LaunchActOverlay(); };
+            tips.SetToolTip(btnOverlay, "게임 위에 작은 반투명 창으로 지금 지역의 할 일·보상·길찾기 힌트 표시\n게임 로그(KakaoClient.txt / Client.txt)로 지역을 옮기면 자동으로 다음 단계\n위치·크기 조정: 트레이 메뉴");
+            btnOverlay.Click += delegate { ToggleActOverlay(); };
+            UpdateOverlayButton();
             bar.Controls.Add(btnPrev);
             bar.Controls.Add(btnNext);
             bar.Controls.Add(btnReset);
             bar.Controls.Add(btnEdit);
             bar.Controls.Add(btnReload);
             bar.Controls.Add(btnOverlay);
+
+            lblLog = new Label();
+            lblLog.AutoSize = false;
+            lblLog.Dock = DockStyle.Bottom;
+            lblLog.Height = 20;
+            lblLog.ForeColor = DimColor;
+            lblLog.Text = "게임 로그: 오버레이를 켜면 지역 자동 인식";
 
             lblProgress = new Label();
             lblProgress.AutoSize = true;
@@ -666,6 +850,7 @@ namespace PoE2BuildGuide
             page.Controls.Add(rtbCampaign);
             page.Controls.Add(gap);
             page.Controls.Add(lstSteps);
+            page.Controls.Add(lblLog);
             page.Controls.Add(bar);
             return page;
         }
@@ -725,6 +910,12 @@ namespace PoE2BuildGuide
             settings.CampaignProgress = string.Join(",", parts.ToArray());
             settings.Save();
             UpdateProgressLabel();
+            CampaignAct pa = campaign != null && act >= 0 && act < campaign.Acts.Count ? campaign.Acts[act] : null;
+            ovAct = act;
+            ovStep = pa != null ? Math.Min(Math.Max(0, step), pa.Steps.Count) : step;
+            ovBacktrack = false;
+            ovUnknown = false;
+            if (overlay != null) overlay.Refresh2();
         }
 
         private void FillSteps()
@@ -822,6 +1013,7 @@ namespace PoE2BuildGuide
                 switch (l.Kind)
                 {
                     case '*': w.Line("  ★ " + l.Text, AccentColor, BgColor, true); break;
+                    case '?': w.Line("  ➜ " + l.Text, Color.FromArgb(120, 210, 235), BgColor, false); break;
                     case '+': w.Line("  ◇ " + l.Text, DimColor, BgColor, false); break;
                     case '!': w.Line("  ! " + l.Text, Color.FromArgb(255, 150, 110), BgColor, false); break;
                     default: w.Line("  • " + l.Text, TextColor, BgColor, false); break;
