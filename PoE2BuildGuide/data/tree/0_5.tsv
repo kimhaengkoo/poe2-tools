@@ -1,0 +1,1448 @@
+16	a	Life Flask Charges	Pathfinder	20% increased Life Flask Charges gained
+30	A	Gathering Winds	Deadeye	Gain Tailwind on Skill use / Lose all Tailwind when Hit
+40	A	Sustainable Practices	Pathfinder	50% of Evasion Rating also grants Elemental Damage reduction
+52	K	Zealot's Oath		Excess Life Recovery from Regeneration is applied to Energy Shield / Energy Shield does not Recharge
+55	N	Fast Acting Toxins		Damaging Ailments deal damage 12% faster
+59	A	Incessant Cacophony	Lich	Curses you inflict have infinite Duration / You can apply an additional Curse
+74	a	Acolyte of Chayula	Acolyte of Chayula	
+94	N	Efficient Killing		15% increased Mana Regeneration Rate / Recover 2% of maximum Mana on Kill
+110	A	Internal Layer	Smith of Kitava	Body Armour grants Hits against you have 100% reduced Critical Damage Bonus
+116	N	Insightfulness		18% increased maximum Energy Shield / 12% increased Mana Regeneration Rate / 6% increased Intelligence
+261	N	Toxic Sludge		40% increased Duration of Poisons you inflict against Slowed Enemies
+336	N	Storm Swell		Damage Penetrates 15% Cold Resistance / Damage Penetrates 8% Lightning Resistance
+338	N	Invocated Limit		Invocated skills have 30% increased Maximum Energy
+372	N	Heatproof		10% increased Armour / +30% of Armour also applies to Fire Damage / 30% reduced Magnitude of Ignite on you
+378	a	Critical Hit Chance	Oracle	12% increased Critical Hit Chance
+479	N	Hidden Forms		Gain 8% of Damage as Extra Damage of a random Element while Shapeshifted
+528	a	Accuracy	Amazon	12% increased Accuracy Rating
+664	O	Choice of Power	Acolyte of Chayula	Remnants you create have 50% increased effect / Remnants can be collected from 50% further away / All Flames of Chayula that you manifest are Purple
+712	N	Bond of the Ape		12% increased Area of Effect / Companions have 30% increased Area of Effect
+750	N	Tribal Fury		Strikes deal Splash Damage
+762	a	Minion Damage	Tactician	Minions deal 20% increased Damage
+765	A	The Catha's Balance	Spirit Walker	Companions gain added Attack damage equal to 60% of your main hand Weapon's damage
+770	a	Mana	Infernalist	3% increased maximum Mana
+934	N	Natural Immunity		+4 to Ailment Threshold per Dexterity
+1087	N	Shockwaves		25% increased Area of Effect if you've Stunned an Enemy with a Two Handed Melee Weapon Recently
+1104	N	Lust for Power		10% chance when you gain a Power Charge to gain an additional Power Charge / +1 to Maximum Power Charges
+1169	N	Urgent Call		Recover 2% of maximum Life and Mana when you use a Warcry / 24% increased Warcry Speed / 18% increased Warcry Cooldown Recovery Rate
+1347	a	Skill Speed	Acolyte of Chayula	4% increased Skill Speed
+1352	N	Unbending		3% increased maximum Life / 10% increased Stun Threshold for each time you've been Hit by an Enemy Recently, up to 100%
+1420	N	Dizzying Sweep		15% increased Attack Area Damage / 10% increased Area of Effect for Attacks / 5% chance to Daze on Hit
+1442	a	Attributes	Gemling Legionnaire	3% increased Attributes
+1448	N	Bond of the Cat		Companions have 20% increased Movement Speed / 5% reduced Movement Speed Penalty from using Skills while moving
+1502	N	Draiocht Cleansing		Channelling Skills deal 20% increased Damage / Remove a Curse after Channelling for 2 seconds
+1506	N	Remnant Attraction		10% chance to create an additional Remnant / Remnants can be collected from 50% further away
+1546	N	Spiral into Depression		3% increased Movement Speed / 25% increased Armour / 25% increased maximum Energy Shield
+1579	a	Cooldown Recovery Rate	Chronomancer	6% increased Cooldown Recovery Rate
+1583	a	Pathfinder	Pathfinder	
+1603	N	Storm Driven		15% of Elemental Damage taken Recouped as Energy Shield
+1739	A	Hollow Form Technique	Martial Artist	Grants Skill: Hollow Form
+1823	N	Illuminated Crown		20% increased Light Radius / 70% increased Energy Shield from Equipped Helmet
+1855	a	Flask Recovery	Shaman	12% increased Life and Mana Recovery from Flasks
+1861	N	Knight of Tarcus		+20% of Armour also applies to Elemental Damage / 30% increased Presence Area of Effect / 15% increased Glory generation
+1988	A	Unleash Hell!	Tactician	Grants Skill: Supporting Fire
+1994	a	Warcry Speed	Warbringer	20% increased Warcry Speed
+2021	N	Wellspring		30% increased Mana Recovery from Flasks / 8% increased Attack and Cast Speed during Effect of any Mana Flask
+2113	N	Martial Artistry		25% increased Accuracy Rating with Quarterstaves / 25% increased Critical Damage Bonus with Quarterstaves / +25 to Dexterity
+2134	N	Toxic Tolerance		Immune to Poison
+2138	N	Spiral into Insanity		29% increased Chaos Damage / 20% increased Armour, Evasion and Energy Shield
+2254	N	Pure Energy		30% increased maximum Energy Shield / +10 to Intelligence
+2335	N	Turn the Clock Forward		20% increased Spell Damage / 15% increased Projectile Speed for Spell Skills
+2344	N	Dimensional Weakspot		Hits have 15% chance to treat Enemy Monster Elemental Resistance values as inverted
+2394	N	Blade Flurry		6% increased Attack Speed while Dual Wielding / 15% increased Attack Critical Hit Chance while Dual Wielding
+2397	N	Last Stand		25% increased Attack Damage if you have been Heavy Stunned Recently / 25% increased Attack Damage while you have no Life Flask uses left / 25% increased Attack Damage while Surrounded / 25% increased Attack Damage while on Low Life
+2486	N	Stars Aligned		Damage with Hits is Lucky against Enemies that are on Low Life
+2511	N	Sundering		25% increased Critical Damage Bonus for Attack Damage / +25% to Critical Damage Bonus against Stunned Enemies
+2516	A	Price of Power	Lich	Spells consume a Power Charge if able to deal 40% more Damage
+2575	N	Ancestral Alacrity		30% increased Totem Placement speed / 8% increased Attack and Cast Speed if you've summoned a Totem Recently
+2645	N	Skullcrusher		20% more Damage against Heavy Stunned Enemies with Maces
+2702	a	Life Leech	Amazon	12% increased amount of Life Leeched
+2745	N	The Noble Wolf		25% increased Magnitude of Ailments you inflict against Marked Enemies / 20% increased Critical Hit Chance against Marked Enemies / +10 to Dexterity
+2810	A	Varashta's Intuition	Disciple of Varashta	100% of Elemental Damage is taken from Mana before Life
+2814	N	Engineered Blaze		4% increased Area of Effect for Attacks per Enemy you've Ignited in the last 8 seconds, up to 40%
+2843	N	Tolerant Equipment		15% increased Armour and Evasion Rating / Immune to Bleeding if Equipped Helmet has higher Armour than Evasion Rating / Immune to Poison if Equipped Helmet has higher Evasion Rating than Armour
+2857	A	Strike Twice	Stormweaver	Targets can be affected by two of your Shocks at the same time / 25% less Magnitude of Shock you inflict
+2863	N	Perpetual Freeze		20% increased Freeze Buildup / 15% increased Chill and Freeze Duration on Enemies / 15% increased Magnitude of Chill you inflict
+2877	A	Blackened Heart	Lich	4% increased Magnitude of Unholy Might Buffs you grant per 100 maximum Mana
+2995	a	Energy Shield if Consumed Power Charge	Lich	30% increased maximum Energy Shield if you've consumed a Power Charge Recently
+2999	N	Final Barrage		20% increased Cast Speed when on Low Life / 10% reduced Cast Speed when on Full Life
+3065	A	Mystic Harvest	Amazon	Life Leech recovers based on your Elemental damage as well as Physical damage
+3084	a	Reduced Attribute Requirements	Gemling Legionnaire	Equipment and Skill Gems have 4% reduced Attribute Requirements
+3165	a	Life	Blood Mage	3% increased maximum Life
+3188	N	Revenge		Gain Physical Thorns damage equal to 10% of Item Armour on Equipped Body Armour
+3215	N	Melding		40% increased maximum Energy Shield / 10% reduced maximum Mana
+3223	a	Attributes	Ritualist	3% increased Attributes
+3281	N	Powerful Casting		2% increased Spell Damage per 10 Strength
+3348	N	Spirit of the Wolf		20% increased Critical Hit Chance while Shapeshifted / 8% increased Skill Speed while Shapeshifted
+3492	N	Void		29% increased Chaos Damage / Enemies you Curse have -3% to Chaos Resistance
+3567	N	Raw Mana		8% increased maximum Mana / 10% increased Mana Cost of Skills
+3605	A	Unbound Encore	Chronomancer	Grants Skill: Time Snap
+3663	N	Kaom's Blessing		The next Fire Spell you cast yourself after using a Warcry is Ancestrally Boosted
+3688	N	Dynamism		40% increased Damage if you've Triggered a Skill Recently / Meta Skills gain 15% increased Energy
+3698	N	Spike Pit		Enemies in Jagged Ground you create take 10% increased Damage
+3704	A	Witchbane	Witchhunter	Enemies have Maximum Concentration equal to 30% of their Maximum Life / Break enemy Concentration on Hit equal to 100% of Damage Dealt / Enemies regain 10% of Concentration every second if they haven't lost Concentration in the past 5 seconds
+3762	A	Ancestral Empowerment	Titan	Every second Slam Skill you use yourself is Ancestrally Boosted
+3781	A	Unravelling	Acolyte of Chayula	Grants Unravelling
+3823	N	Elemental Force		+3% to all Elemental Resistances / 20% increased Elemental Damage
+3894	N	Eldritch Will		3% increased maximum Life, Mana and Energy Shield / Gain additional Ailment Threshold equal to 15% of maximum Energy Shield / Gain additional Stun Threshold equal to 15% of maximum Energy Shield
+3896	N	Vale Dweller		50% increased Armour while Bleeding / 50% reduced Magnitude of Bleeding on You
+3921	N	Fate Finding		20% increased Reservation Efficiency of Herald Skills
+3985	N	Forces of Nature		Attack Damage Penetrates 15% of Enemy Elemental Resistances
+3987	a	Skill Speed	Deadeye	4% increased Skill Speed
+4031	N	Icebreaker		Gain 50% of maximum Energy Shield as additional Freeze Threshold
+4086	A	Strategic Embankments	Tactician	Totems you place grant Embankment Auras
+4091	N	Left Ventricle		20% increased speed of Recoup Effects
+4197	A	Converging Paths	Oracle	Grants Skill: Moment of Vulnerability
+4238	N	Versatile Arms		6% increased Attack Speed with One Handed Melee Weapons / 15% increased Accuracy Rating with One Handed Melee Weapons / +10 to Strength and Dexterity
+4245	a	Pin Buildup	Tactician	20% increased Pin Buildup
+4295	N	Adverse Growth		20% reduced Life Regeneration rate / 20% of Damage taken Recouped as Mana
+4331	N	Guided Hand		The next Attack you use within 4 seconds after Heavy Stunning a Rare or Unique Enemy is Ancestrally Boosted / Ancestrally Boosted Attacks deal 30% increased Damage
+4367	A	The Mhacha's Gift	Spirit Walker	Dodging can expend up to 2 Owl Feathers, granting Primal Bounty 100% more / Empowerment effect per additional Feather expended / Gain Owl Feathers 50% faster
+4423	N	Coated Knife		Critical Hits with Daggers have a 25% chance to Poison the Enemy
+4447	N	Pin their Motivation		20% increased Pin duration / Pinned Enemies cannot deal Critical Hits
+4534	N	Piercing Shot		50% chance to Pierce an Enemy
+4544	N	The Ancient Serpent		40% reduced Poison Duration on you / Life Flasks gain 0.1 charges per Second / +10 to Intelligence
+4547	N	Unnatural Resilience		+3% to all Elemental Resistances / +2% to Maximum Fire Resistance if you have at least 5 Red Support Gems Socketed
+4579	N	Unbothering Cold		+10% to Cold Resistance / +2% to Maximum Cold Resistance if you have at least 5 Blue Support Gems Socketed
+4627	N	Climate Change		20% increased Freeze Buildup / Gain 25% of Cold Damage as Extra Fire Damage against Frozen Enemies
+4661	N	Inspiring Leader		Banners also grant +25% to all Elemental Resistances affected targets
+4673	N	Hulking Smash		30% increased Stun Buildup / +15 to Strength
+4709	N	Near Sighted		30% increased Critical Hit Chance for Attacks / 30% increased penalty to Accuracy Rating at range
+4716	N	Afterimage		60% increased Evasion Rating if you have Hit an Enemy Recently / 5% reduced Movement Speed Penalty from using Skills while moving
+4810	N	Sanguine Tolerance		Immune to Corrupted Blood / 40% reduced Duration of Bleeding on You
+4891	A	Intricate Sigils	Ritualist	+1 Charm Slot / 20% more Charm Charges gained
+4931	N	Dependable Ward		+8% to Chaos Resistance / 12% faster start of Energy Shield Recharge
+4959	N	Heavy Frost		20% increased Freeze Buildup / Hits ignore non-negative Elemental Resistances of Frozen Enemies
+4985	N	Flip the Script		Recover 50% of maximum Life when you Heavy Stun a Rare or Unique Enemy
+5009	N	Seeing Stars		10% chance to Daze on Hit / 25% increased Daze Duration
+5191	N	Bond of the Wolf		6% increased Attack Speed / Companions have 50% chance to gain Onslaught on Kill
+5227	N	Escape Strategy		100% increased Evasion Rating if you have been Hit Recently / 30% reduced Evasion Rating if you haven't been Hit Recently
+5257	N	Echoing Frost		30% increased Elemental Damage if you've Chilled an Enemy Recently
+5284	N	Shredding Force		15% increased Critical Hit Chance for Spells / 15% increased Critical Spell Damage Bonus / 15% increased Magnitude of Damaging Ailments you inflict with Critical Hits
+5332	N	Crystallised Immunities		Immune to Chill if a majority of your Socketed Support Gems are Blue / Immune to Ignite if a majority of your Socketed Support Gems are Red / Immune to Shock if a majority of your Socketed Support Gems are Green
+5335	N	Shimmering Mirage		Gain additional Ailment Threshold equal to 30% of maximum Energy Shield / 10% reduced Duration of Ailments on You
+5386	a	Fire Damage	Smith of Kitava	20% increased Fire Damage
+5410	N	Channelled Heritage		30% increased Area of Effect of Ancestrally Boosted Attacks
+5501	N	Critical Overload		15% increased Critical Hit Chance for Spells / 15% increased Critical Spell Damage Bonus
+5563	a	Flask Recovery	Amazon	15% increased Life and Mana Recovery from Flasks
+5571	A	The Unseen Path	Oracle	Walk the Paths Not Taken
+5580	N	Watchtowers		Recoup 5% of damage taken by your Totems as Life / Each Totem applies 2% increased Damage taken to Enemies in their Presence
+5594	N	Decrepifying Curse		20% increased duration of Ailments you inflict against Cursed Enemies
+5642	N	Behemoth		3% increased maximum Life / 8% increased Area of Effect for Attacks / 5% chance for Slam Skills you use yourself to cause an additional Aftershock
+5663	N	Endurance		+2 to Maximum Endurance Charges
+5686	N	Chillproof		10% increased Armour / 30% reduced Effect of Chill on you / 30% increased Freeze Threshold / +30% of Armour also applies to Cold Damage
+5703	N	Echoing Thunder		30% increased Elemental Damage if you've Shocked an Enemy Recently
+5710	N	Brutal		10% increased Stun Buildup / 16% increased Melee Damage / +10 to Strength
+5728	N	Ancient Aegis		60% increased Armour from Equipped Body Armour / 60% increased Energy Shield from Equipped Body Armour
+5733	a	Spirit	Spirit Walker	+10 to Spirit
+5777	N	Deadly Swarm		Minions deal 15% increased Damage / Minions have 20% increased Critical Hit Chance
+5802	N	Stand and Deliver		Projectiles have 40% increased Critical Damage Bonus against Enemies within 2m / Projectiles deal 25% increased Damage with Hits against Enemies within 2m
+5817	A	Mirage Deadeye	Deadeye	Grants Skill: Mirage Deadeye
+5852	a	Smith of Kitava	Smith of Kitava	
+6088	N	First Sting		30% chance to Poison on Hit against Enemies that are not Poisoned / 80% increased Magnitude of Poison you inflict on targets that are not Poisoned
+6109	a	Evasion	Amazon	20% increased Evasion Rating
+6127	A	Jade Heritage	Warbringer	Gain a stack of Jade every second / Grants Skill: Encase in Jade
+6133	N	Core of the Guardian		20% reduced maximum Energy Shield / 30% increased Block chance
+6178	N	Power Shots		15% reduced Attack Speed with Crossbows / 80% increased Critical Damage Bonus with Crossbows
+6229	N	Push the Advantage		40% increased Critical Damage Bonus with One Handed Melee Weapons
+6304	N	Stand Ground		Regenerate 1% of maximum Life per second while affected by any Damaging Ailment / Regenerate 1% of maximum Life per second while stationary
+6514	N	Cacophony		40% increased Damage with Warcries / Warcry Skills have 25% increased Area of Effect
+6544	N	Burning Strikes		Gain 12% of Physical Damage as Extra Fire Damage
+6655	N	Aggravation		10% chance to Aggravate Bleeding on targets you Hit with Attacks
+6898	N	Relentless Vindicator		10% increased Damage / 10% increased Critical Hit Chance / +5 to Strength and Intelligence
+6935	A	Ceremonial Ablution	Witchhunter	Sorcery Ward's Barrier can also take Physical and Chaos Damage from Hits
+7062	N	Reusable Ammunition		Bolts fired by Crossbow Attacks have 30% chance to not / expend Ammunition if you've Reloaded Recently
+7068	A	Mystic Attunement	Ritualist	25% increased bonuses gained from Equipped Rings and Amulets
+7120	a	Witchhunter	Witchhunter	
+7128	N	Dangerous Blossom		Gain 10% of Damage as Extra Physical Damage
+7163	N	Stimulants		16% increased Attack Speed during any Flask Effect
+7246	a	Mana Regeneration	Stormweaver	12% increased Mana Regeneration Rate
+7275	N	Electrocuting Exposure		Gain 25% of Physical Damage as Extra Lightning Damage against Electrocuted Enemies
+7302	N	Echoing Pulse		Echoed Spells have 25% increased Area of Effect
+7338	N	Abasement		20% increased Stun Recovery / Gain additional Stun Threshold equal to 30% of maximum Energy Shield
+7341	N	Ignore Pain		Gain 3 Rage when Hit by an Enemy / Every Rage also grants 2% increased Stun Threshold
+7344	N	Life from Death		Recover 3% of maximum Life on Kill
+7395	N	Retaliation		75% increased Thorns damage if you've Blocked Recently
+7449	N	Splinters		30% increased Stun Buildup / Hits Break 50% increased Armour on targets with Ailments
+7542	N	Encompassing Domain		10% increased Area Damage / 12% increased Area of Effect if you have Stunned an Enemy Recently
+7553	N	Trusted Partner		Companions have 20% increased maximum Life / 5% of Damage from Hits is taken from your Damageable Companion's Life before you
+7604	N	Rapid Strike		+30 to Accuracy Rating / 8% increased Melee Attack Speed
+7621	A	I am the Thunder...	Invoker	Gain 10% of Damage as Extra Lightning Damage / 25% chance on Shocking Enemies to created Shocked Ground
+7651	N	Pierce the Heart		Arrows Pierce an additional Target
+7668	N	Internal Bleeding		20% chance to Aggravate Bleeding on targets you Hit with Empowered Attacks / Empowered Attacks deal 30% increased Damage
+7721	N	Relentless		15% increased Armour / Regenerate 0.5% of maximum Life per second / +10 to Strength
+7777	N	Breaking Point		10% increased Duration of Elemental Ailments on Enemies / 30% increased Magnitude of Non-Damaging Ailments you inflict
+7782	N	Rupturing Pins		40% increased Magnitude of Bleeding you inflict against Pinned Enemies
+7793	a	Life	Infernalist	3% increased maximum Life
+7809	N	Wild Storm		Gain 4% of Damage as Extra Cold Damage / Gain 4% of Damage as Extra Lightning Damage / +10 to Dexterity
+7847	N	The Fabled Stag		40% increased Endurance, Frenzy and Power Charge Duration / +10 to Dexterity / Skills have 10% chance to not remove Charges but still count as consuming them
+7979	A	Elemental Surge	Amazon	When you Consume a Charge, Trigger Elemental Surge to gain 3 Lightning Surges / Grants Skill: Elemental Surge
+7998	a	Shock Chance	Stormweaver	20% increased chance to Shock
+8143	A	Lead me through Grace...	Invoker	+1 to Spirit for every 8 Item Energy Shield on Equipped Body Armour / +1 to Spirit for every 20 Evasion Rating on Equipped Body Armour / Cannot gain Spirit from Equipment
+8272	A	Weapon Master	Witchhunter	100 Passive Skill Points become Weapon Set Skill Points
+8273	N	Endless Circuit		25% chance on Consuming a Shock on an Enemy to reapply it
+8305	a	Disciple of Varashta	Disciple of Varashta	
+8397	N	Empowering Remains		40% increased Spell Damage if one of your Minions has died Recently
+8415	A	Sanguimancy	Blood Mage	Skills gain a Base Life Cost equal to Base Mana Cost / Grants Skill: Life Remnants
+8483	N	Ruin		35% increased Spell Area Damage / Spell Skills have 10% reduced Area of Effect
+8525	A	Leather Bindings	Smith of Kitava	Body Armour grants regenerate 3% of maximum Life per second
+8531	N	Leaping Ambush		50% increased Critical Hit Chance against Enemies that are on Full Life
+8535	N	Spiked Whip		25% increased Damage with Flails
+8554	N	Burning Nature		25% increased Fire Damage / 15% increased Ignite Duration on Enemies
+8607	N	Lavianga's Brew		30% increased Mana Cost Efficiency of Attacks during any Mana Flask Effect
+8611	a	Curse Area	Lich	15% increased Area of Effect of Curses
+8660	N	Reverberation		Spell Skills have 15% increased Area of Effect
+8723	N	Flesh Withstands		30% increased Mana Regeneration Rate while Shocked / +500 to Armour while Frozen / 21% increased Stun Threshold / 21% increased Elemental Ailment Threshold / 30% increased Life Regeneration rate while Ignited
+8782	N	Empowering Infusions		35% increased Spell Damage if you have consumed an Elemental Infusion Recently
+8791	N	Sturdy Ally		Companions gain your Strength / +15 to Strength
+8810	N	Multitasking		15% increased Skill Effect Duration / 12% increased Cooldown Recovery Rate
+8827	N	Fast Metabolism		40% increased Damage while Leeching Life
+8831	N	Tempered Mind		15% increased effect of Fully Broken Armour / +10 to Strength / 20% increased Physical Damage
+8854	a	Life	Infernalist	3% increased maximum Life
+8867	A	Constant Gale	Stormweaver	You have Arcane Surge
+8881	N	Unforgiving		+4 to Maximum Rage / Inherent loss of Rage is 20% slower
+8896	N	Agile Sprinter		100% increased Evasion Rating while Sprinting
+8904	N	Death from Afar		Projectiles have 25% increased Critical Hit Chance against Enemies further than 6m / Projectiles deal 25% increased Damage with Hits against Enemies further than 6m
+8916	N	Bashing Beast		Enemies you Heavy Stun while Shapeshifted are Intimidated for 6 seconds
+8957	N	Right Hand of Darkness		Minions have 20% increased Area of Effect / Minions have 10% chance to inflict Withered on Hit / Spells Gain 5% of Damage as extra Chaos Damage
+9009	N	Return to Nature		Overgrown Plant Skills Break 50% increased Armour
+9020	N	Giantslayer		25% increased Damage with Hits against Rare and Unique Enemies / 20% increased Accuracy Rating against Rare or Unique Enemies / 20% increased chance to inflict Ailments against Rare or Unique Enemies
+9085	K	Crimson Assault		Bleeding you inflict is Aggravated / Base Bleeding Duration is 1 second / 50% more Magnitude of Bleeding you inflict
+9187	N	Escalation		25% increased Warcry Speed / 20% increased Damage for each different Warcry you've used Recently
+9226	N	Mental Perseverance		10% of Damage is taken from Mana before Life / +15 to Intelligence
+9227	N	Focused Thrust		75% increased Melee Damage with Spears while Surrounded / 40% increased Projectile Damage with Spears while there are no Enemies within 3m
+9290	N	Rusted Pins		30% increased Pin Buildup / Bleeding you inflict on Pinned Enemies is Aggravated
+9294	A	Critical Strike	Amazon	Chance to Hit with Attacks can exceed 100% / Gain additional Critical Hit Chance equal to 25% of excess chance to Hit with Attacks
+9323	N	Craving Slaughter		+15 maximum Rage if you've used a Skill that Requires Glory in the past 20 seconds
+9328	N	Spirit of the Bear		50% increased Damage against Immobilised Enemies while Shapeshifted / 25% increased Stun buildup while Shapeshifted
+9421	N	Snowpiercer		Damage Penetrates 15% Cold Resistance / +10 to Intelligence
+9444	N	One with the Storm		Quarterstaff Skills that consume Power Charges count as consuming an additional Power Charge
+9472	N	Catapult		15% increased Projectile Speed / 12% increased Area of Effect for Attacks
+9535	N	Brinerot Ferocity		4% increased Attack Speed / +8% to Lightning Resistance / +30% of Armour also applies to Lightning Damage
+9642	N	Dampening Shield		28% increased maximum Energy Shield / Gain additional Ailment Threshold equal to 12% of maximum Energy Shield / Gain additional Stun Threshold equal to 12% of maximum Energy Shield
+9652	N	Mending Deflection		15% of Damage taken from Deflected Hits Recouped as Life / 20% faster start of Energy Shield Recharge when not on Full Life
+9710	O	Bleeding Concoction	Pathfinder	Grants Skill: Bleeding Concoction
+9736	N	Insulated Treads		25% increased Armour and Evasion Rating / Gain Ailment Threshold equal to the lowest of Evasion and Armour on your Boots
+9798	a	Skill Speed	Pathfinder	4% increased Skill Speed
+9843	a	Mana	Disciple of Varashta	3% increased maximum Mana
+9863	N	Knight of Izaro		+12% of Armour also applies to Elemental Damage / Gain Deflection Rating equal to 10% of Evasion Rating / Banner Skills have 15% increased Aura Magnitudes / 25% reduced Armour Break taken
+9896	N	Heartstopping Presence		Enemies in your Presence have 75% reduced Life Regeneration rate
+9908	N	Price of Freedom		15% increased Cost Efficiency of Attacks / 18% of Skill Mana Costs Converted to Life Costs
+9928	N	Embracing Frost		+1% to Maximum Cold Resistance / +10% to Cold Resistance
+9968	N	Feel the Earth		25% reduced Shock duration on you / 40% increased Elemental Ailment Threshold
+9988	A	Smith's Masterwork	Smith of Kitava	Can only use a Normal Body Armour / +200 to Armour for each Connected Notable Passive Skill Allocated
+9994	a	Invoker	Invoker	
+9997	A	Molten Symbol	Smith of Kitava	Body Armour grants 25% of Physical Damage from Hits taken as Fire Damage
+10029	N	Repulsion		Area Skills have 20% chance to Knock Enemies Back on Hit / 20% increased Spell Area Damage
+10053	N	Combat Alchemy		10% chance for Flasks you use to not consume Charges / 20% increased Life and Mana Recovery from Flasks
+10072	a	Block Chance	Warbringer	6% increased Block chance
+10169	N	Unfettered		50% increased Armour while Bleeding / 10% increased Movement Speed while Sprinting
+10265	N	Javelin		40% increased Critical Damage Bonus with Spears
+10295	N	Overzealous		16% increased Cast Speed / 15% increased Mana Cost of Skills
+10315	N	Easy Going		25% increased Reservation Efficiency of Companion Skills
+10371	A	Whoever Pays Best	Tactician	Banners gain 5 Glory per second / There is no Limit on the number of Banners you can place
+10398	N	Sudden Escalation		16% increased Critical Hit Chance for Spells / 8% increased Cast Speed if you've dealt a Critical Hit Recently
+10423	N	Exposed to the Inferno		Damage Penetrates 18% Fire Resistance / 15% increased Duration of Ailments against Enemies with Exposure
+10499	N	Necromantic Ward		20% increased Life Regeneration rate / 30% reduced effect of Curses on you / 30% increased damage against Undead Enemies
+10500	N	Dazing Blocks		100% chance to Daze Enemies whose Hits you Block with a raised Shield
+10561	A	Navira's Fracturing	Disciple of Varashta	Grants Skill: Navira's Fracturing
+10602	N	Reaving		8% increased Attack Speed with One Handed Weapons / +15 to Dexterity
+10612	N	Embodiment of Frost		Immune to Freeze and Chill while affected by an Archon Buff
+10681	N	Defensive Stance		+4% to maximum Block chance
+10694	A	Seething Body	Infernalist	Gain Elemental Archon when you cast a Spell while on High Infernal Flame / Elemental Archon does not expire while on High Infernal Flame / Lose Elemental Archon on reaching maximum Infernal Flame
+10727	N	Emboldening Casts		12% increased Attack Damage for each different Non-Instant Spell you've used in the past 8 seconds
+10731	A	Quicksand Hourglass	Chronomancer	Grants Sands of Time
+10772	N	Bloodthirsty		20% increased Damage while Leeching / 10% increased Attack Speed while Leeching / 30% increased Armour and Evasion Rating while Leeching
+10774	N	Unyielding		15% increased Attack Speed if you've been Hit Recently / 8% reduced Slowing Potency of Debuffs on You
+10873	N	Bestial Rage		Gain 1 Rage on Melee Hit / Every 10 Rage also grants 12% increased Physical Damage
+10987	A	Now and Again	Chronomancer	Cascadable Spells have 20% chance to Echo / Repeatable Spells have 20% chance to Repeat
+10998	N	Strong Chin		25% increased Armour and Evasion Rating / Gain Stun Threshold equal to the lowest of Evasion and Armour on your Helmet
+11037	N	Volatile Catalyst		8% increased Area of Effect / 10% increased Cooldown Recovery Rate
+11160	N	Relinquish Your Life		53% increased Life Cost of Skills / Gain 21% of Damage as Extra Chaos Damage
+11178	N	Whirling Onslaught		50% chance to gain Onslaught on Killing Blow with Axes
+11230	K	Ritual Cadence		Invocation Skills instead Trigger Spells every 2 seconds / Invocation Skills cannot gain Energy while Triggering Spells / Invoked Spells consume 50% less Energy
+11335	a	Passive Point	Oracle	Grants 1 Passive Skill Point
+11366	N	Volcanic Skin		Gain 8% of Damage as Extra Fire Damage / +20% to Fire Resistance
+11376	N	Necrotic Touch		Minions have 40% increased Critical Hit Chance
+11392	N	Molten Being		Gain 5% of Damage as Extra Fire Damage / 5% of Physical Damage taken as Fire Damage
+11428	N	Exhaust All Power		Archon recovery period expires 30% slower / Archon Buffs also grant 50% increased Critical Damage Bonus / Archon Buffs also grant 30% increased Critical Hit Chance
+11495	a	Martial Artist	Martial Artist	
+11526	N	Sniper		Arrows gain Critical Hit Chance as they travel farther, up to / 40% increased Critical Hit Chance after 7 metres
+11578	N	Spreading Shocks		Shocking Hits have a 50% chance to also Shock enemies in a 1.5 metre radius
+11641	A	Essence of Virtue	Gemling Legionnaire	Grants Skill: Virtuous Barrier
+11771	a	Skill Speed	Acolyte of Chayula	4% increased Skill Speed
+11774	N	The Spring Hare		20% chance for Damage of Enemies Hitting you to be Unlucky / 20% chance for Damage with Hits to be Lucky
+11776	a	Physical Damage	Ritualist	15% increased Physical Damage
+11826	N	Heavy Ammunition		5% reduced Attack Speed / 40% increased Projectile Damage / 40% increased Projectile Stun Buildup
+11838	N	Dreamcatcher		25% increased Spell Damage while on Full Energy Shield / 75% increased Energy Shield from Equipped Focus
+11886	N	Mauling Stuns		40% increased Stun Buildup against enemies within 2 metres / 20% increased Melee Damage against Heavy Stunned enemies
+12000	A	Mysterious Lineage	Titan	15% more Maximum Life
+12033	A	Endless Munitions	Deadeye	Skills fire an additional Projectile
+12054	a	Totem Damage	Tactician	20% increased Totem Damage
+12183	a	Passive Points	Pathfinder	Grants 1 Passive Skill Point
+12245	N	Arsonist		Ignites you inflict deal Damage 18% faster
+12337	N	Flash Storm		30% increased chance to Shock / Damage Penetrates 15% Lightning Resistance
+12412	N	Temporal Mastery		16% increased Cooldown Recovery Rate
+12488	a	Remnant Range	Stormweaver	Remnants can be collected from 25% further away
+12611	N	Harness the Elements		20% increased Damage for each type of Elemental Ailment on Enemy
+12661	N	Asceticism		Stun Threshold is based on 30% of your Energy Shield instead of Life
+12683	N	Power of the Storm		50% increased Damage if you've Triggered a Skill Recently
+12750	N	Vale Shelter		Charms gain 0.15 charges per Second
+12795	O	Path of the Sorceress	Pathfinder	Can Allocate Passive Skills from the Sorceress's starting point / Grants 4 Passive Skill Point
+12822	N	Adaptable Assault		+0.4 metres to Melee Strike Range if you've dealt a Projectile Attack Hit in the past eight seconds / Projectiles have 25% chance to Fork if you've dealt a Melee Hit in the past eight seconds
+12876	A	Faith is a Choice	Invoker	Grants Skill: Meditate
+12882	A	Tempest Caller	Stormweaver	Trigger Elemental Storm on Critical Hit with Spells / Grants Skill: Elemental Storm
+12906	N	Sitting Duck		35% increased Critical Hit Chance against Immobilised enemies / Your Hits cannot be Evaded by Pinned Enemies
+12940	N	Cower Before the First Ones		30% increased Fire Damage / 30% increased Cold Damage / 30% increased Lightning Damage / 30% increased Chaos Damage / 30% increased Physical Damage
+12964	N	Lone Warrior		Aura Skills have 14% increased Magnitudes / Your Aura Buffs do not affect Allies
+12998	N	Warm the Heart		25% reduced Freeze Duration on you / 60% increased Freeze Threshold
+13065	a	Triggered Spell Damage	Invoker	Triggered Spells deal 16% increased Spell Damage
+13174	A	Pyromantic Pact	Infernalist	Maximum Mana is replaced by twice as much Maximum Infernal Flame / Gain Infernal Flame instead of spending Mana for Skill costs / Take maximum Life and Energy Shield as Fire Damage when Infernal Flame reaches maximum / Lose all Infernal Flame on reaching maximum Infernal Flame / 25% of Infernal Flame lost per second if none was gained in the past 2 seconds
+13233	N	Radial Force		10% increased Area of Effect / 12% increased Immobilisation buildup
+13289	A	Barya of Kelari	Disciple of Varashta	Grants Skill: Kelari, the Tainted Sands
+13407	N	Heartbreaking		25% increased Critical Damage Bonus / +10 to Strength
+13457	N	Shadow Dancing		40% increased Evasion Rating if you have been Hit Recently / 40% faster start of Energy Shield Recharge if you've been Stunned Recently
+13468	N	Give Up Your Essence		Allies in your Presence Regenerate 2% of your Maximum Life per second / 30% increased Life Cost of Skills
+13482	N	Punctured Lung		Enemies you Fully Armour Break cannot Regenerate Life / Enemies you Fully Armour Break are Maimed
+13489	N	Unbreakable		15% increased Armour / 50% reduced Armour Break taken / 10% reduced Slowing Potency of Debuffs on You
+13505	N	Resilient Soul		20% increased Life Regeneration rate / 5% of Damage taken Recouped as Life
+13515	N	Stormwalker		Gain 15% of Damage as Extra Lightning Damage while on Shocked Ground / 40% reduced effect of Shock on you
+13524	N	Everlasting Glory		Skills have a 15% chance to not consume Glory
+13542	N	Loose Flesh		20% of Elemental Damage taken Recouped as Life
+13673	a	Chill Duration	Stormweaver	25% increased Chill Duration on Enemies
+13693	N	Rhythm of Ice		20% increased Cold Damage / 6% increased Cast Speed per Spell Echoed Recently, up to 30%
+13708	N	Curved Weapon		15% increased Accuracy Rating / +10 to Dexterity
+13715	a	Stun Buildup	Titan	18% increased Stun Buildup
+13724	N	Deadly Force		15% increased Damage if you've dealt a Critical Hit in the past 8 seconds / 15% increased Critical Hit Chance
+13738	N	Lightning Quick		14% increased Lightning Damage / 8% increased Attack and Cast Speed with Lightning Skills
+13772	A	Flowing Metal	Smith of Kitava	Body Armour grants +50% of Armour also applies to Elemental Damage
+13823	N	Controlling Magic		25% increased Critical Hit Chance for Spells / Hits have 25% reduced Critical Hit Chance against you
+13844	N	Growing Peril		1% increased Chaos Damage over Time per Volatility
+13895	N	Precise Point		25% increased Damage with Spears / 25% increased Accuracy Rating with Spears
+13980	N	Split the Earth		10% chance for Mace Slam Skills you use yourself to cause an additional Aftershock / Strike Skills you use yourself with Maces have 10% chance to deal Splash Damage
+14131	A	Ruzhan's Fury	Disciple of Varashta	Grants Skill: Ruzhan's Fury
+14211	N	Shredding Contraptions		Enemies affected by your Hazards Recently have 25% reduced Armour / Enemies affected by your Hazards Recently have 25% reduced Evasion Rating
+14226	K	Dance with Death		25% more Skill Speed while Off Hand is empty and you have / a One-Handed Martial Weapon equipped in your Main Hand
+14258	N	Puppet Master chance		35% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill
+14265	N	Pyromancer		20% increased Fire Damage / 10% increased Cast Speed while Ignited / 5% reduced Movement Speed Penalty from using Fire Skills while moving
+14294	N	Sacrificial Blood		15% increased Life Cost of Skills / 40% increased Spell Damage with Spells that cost Life
+14324	N	Arcane Blossom		15% increased Mana Recovery rate
+14343	N	Deterioration		Damaging Ailments Cannot Be inflicted on you while you already have one / 20% increased Magnitude of Damaging Ailments you inflict
+14383	N	Suffusion		30% increased amount of Mana Leeched / Unaffected by Chill while Leeching Mana
+14429	A	Advanced Thaumaturgy	Gemling Legionnaire	Gem Quality grants Socketed Skills an additional effect
+14432	N	Lunar Boon		40% increased Mana Regeneration Rate while Shapeshifted
+14508	a	Poison Effect	Pathfinder	12% increased Magnitude of Poison you inflict
+14540	K	Unwavering Stance		Cannot be Light Stunned / Cannot Dodge Roll or Sprint
+14602	N	Specialised Shots		15% increased Bolt Speed / 20% increased Damage with Crossbows
+14761	N	Warlord Leader		Allies in your Presence deal 40% increased Damage / 40% increased Presence Area of Effect
+14777	N	Bravado		Empowered Attacks have 50% increased Stun Buildup / 100% increased Stun Threshold during Empowered Attacks
+14934	N	Spiral into Mania		10% increased Cast Speed / +13% to Chaos Resistance
+14945	N	Growing Swarm		Minions have 20% increased Area of Effect / Minions have 20% increased Cooldown Recovery Rate
+14960	a	Fire Resistance	Smith of Kitava	+8% to Fire Resistance
+15030	N	Consistent Intake		15% increased Parried Debuff Magnitude / Cannot be Critically Hit while Parrying
+15044	A	A Solid Plan	Tactician	Persistent Buffs have 50% less Reservation
+15083	N	Power Conduction		25% increased Shock Duration / 25% increased Magnitude of Shock you inflict
+15114	N	Boundless Growth		Plants have a 20% chance to immediately Overgrow
+15275	a	Totem Cast and Attack Speed	Oracle	Spells Cast by Totems have 5% increased Cast Speed / Attacks used by Totems have 5% increased Attack Speed
+15374	N	Hale Heart		15% increased Life Recovery rate
+15443	N	Endured Suffering		10% of Physical Damage taken Recouped as Life / 20% increased Physical Damage
+15606	N	Thrill of the Fight		Consuming Glory grants you 3% increased Attack damage per Glory consumed for 6 seconds, up to 60%
+15617	N	Heavy Drinker		20% increased Life Recovery from Flasks / Life Flasks applied to you grant Guard for 4 seconds equal to 8% of the Life Recovery per Second they apply
+15644	N	Shedding Skin		40% increased Elemental Ailment Threshold / 10% reduced Duration of Ailments on You
+15825	N	Bhatair's Storm		+12% of Armour also applies to Elemental Damage / 8% faster start of Energy Shield Recharge / Archon recovery period expires 10% faster / 10% increased effect of Archon Buffs on you
+15829	N	Siphon		Recover 2% of maximum Mana on Kill / 25% increased amount of Mana Leeched
+15986	N	Building Toxins		25% reduced Poison Duration / Targets can be affected by +1 of your Poisons at the same time
+15991	N	Embodiment of Lightning		Immune to Shock while affected by an Archon Buff
+16100	a	Evasion	Invoker	20% increased Evasion Rating
+16142	N	Deep Freeze		20% increased Freeze Buildup / Enemies Frozen by you have -8% to Cold Resistance
+16150	N	Inspiring Ally		Increases and Reductions to Companion Damage also apply to you
+16204	A	Sacred Flow	Shaman	+40 to Spirit for each of your empty Charm slots
+16249	A	Watch How I Do It	Tactician	Allies in your Presence gain added Attack Damage equal / to 25% of your main hand Weapon's damage
+16256	N	Ether Flow		25% reduced Mana Regeneration Rate while stationary / 50% increased Mana Regeneration Rate while moving / 5% reduced Movement Speed Penalty from using Skills while moving
+16276	A	Kitavan Imprint	Smith of Kitava	Body Armour grants 60% increased Glory generation
+16433	M	Path Seeker	Pathfinder	
+16466	N	Mental Alacrity		5% increased Cast Speed / 15% increased Mana Regeneration Rate / +10 to Intelligence
+16499	N	Lingering Whispers		40% increased Curse Duration / 10% increased Curse Magnitudes
+16615	N	Unmoving Craiceann		30% increased Armour while stationary / 30% increased Life Regeneration Rate while stationary
+16618	N	Jack of all Trades		2% increased Damage per 5 of your lowest Attribute
+16626	N	Impact Area		12% increased Area of Effect if you have Stunned an Enemy Recently / 12% increased Area of Effect for Attacks
+16790	N	Efficient Casting		15% increased Mana Regeneration Rate / 20% increased Mana Cost Efficiency
+16816	N	Pinpoint Shot		Attacks gain increased Accuracy Rating equal to their Critical Hit Chance
+16940	N	Arcane Nature		12% increased Area of Effect while you have Arcane Surge / 30% increased Spell Damage while you have Arcane Surge
+16947	N	Shelter from the Rain		20% faster start of Energy Shield Recharge / 15% increased Block chance
+17029	N	Blade Catcher		Defend with 200% of Armour against Critical Hits / +15 to Strength
+17058	a	Reduced Resistances	Ritualist	-20% to all Elemental Resistances
+17150	N	General's Bindings		Gain 8% of Evasion Rating as extra Armour
+17229	N	Silent Guardian		Minions have +20% to all Elemental Resistances / 20% increased Elemental Ailment Threshold
+17254	N	Spell Haste		15% increased Evasion Rating / 8% increased Cast Speed
+17260	N	Piercing Claw		Damage Penetrates 15% of Enemy Elemental Resistances while Shapeshifted
+17268	a	Shock Effect	Invoker	15% increased Magnitude of Shock you inflict
+17303	N	Utility Ordnance		40% increased Cooldown Recovery Rate for Grenade Skills / 80% reduced Grenade Damage
+17330	N	Perforation		20% chance for Bleeding to be Aggravated when Inflicted against Enemies on Jagged Ground / 40% increased Jagged Ground Duration
+17340	N	Adrenaline Rush		4% increased Movement Speed if you've Killed Recently / 8% increased Attack Speed if you've killed Recently
+17356	A	Hollow Resonance Technique	Martial Artist	Grants Skill: Hollow Resonance
+17372	N	Reaching Strike		25% increased Melee Damage / +0.2 metres to Melee Strike Range
+17548	N	Moment of Truth		25% increased Critical Damage Bonus if you've dealt a Non-Critical Hit Recently / 15% increased Critical Hit Chance
+17600	N	Thirsting Ally		Leeching Life from your Hits causes your Companion to also Leech the same amount of Life
+17646	A	Judge, Jury, and Executioner	Witchhunter	Decimating Strike
+17664	N	Decisive Retreat		50% increased Critical Damage Bonus against Enemies that have exited your Presence Recently
+17696	N	Augmented Flesh		Grants 2 additional Skill Slots
+17725	N	Bonded Precision		Allies in your Presence have 25% increased Critical Hit Chance / 25% increased Critical Hit Chance
+17754	A	Loyal Hellhound	Infernalist	Grants Skill: Summon Infernal Hound
+17762	N	Vengeance		10% of Thorns Damage Leeched as Life
+17788	A	Crystalline Phylactery	Lich	Can Socket a non-Unique Basic Jewel into the Phylactery / 100% increased Effect of bonuses gained from Socketed Jewel / 50% more Mana Cost of Skills if you have no Energy Shield
+17825	N	Tactical Retreat		+0.5 metres to Dodge Roll distance while Surrounded / 10% increased Movement Speed while Surrounded
+17854	N	Escape Velocity		3% increased Movement Speed / 30% increased Evasion Rating
+17882	N	Volatile Grenades		25% reduced Grenade Detonation Time
+17894	N	Her Final Bite		20% increased Physical Damage with Bows / Bow Attacks have Culling Strike
+17923	a	Volatility	Acolyte of Chayula	10% chance to gain Volatility on Kill
+17955	N	Careful Consideration		30% reduced Evasion Rating if you have been Hit Recently / 100% increased Evasion Rating if you haven't been Hit Recently
+17973	N	Rapid Recharge		12% increased Energy Shield Recharge Rate / 12% faster start of Energy Shield Recharge
+18081	N	Call Upon the Deep		Damage Penetrates 20% Elemental Resistances for each time you've used a Skill that Requires Glory in the past 6 seconds
+18086	N	Breath of Ice		Damage Penetrates 15% Cold Resistance / +10 to Intelligence
+18146	a	Reduced Attribute Requirements	Gemling Legionnaire	Equipment and Skill Gems have 4% reduced Attribute Requirements
+18157	N	Tempered Defences		25% increased Armour / +15% of Armour also applies to Elemental Damage
+18158	A	Bringer of Flame	Infernalist	All Damage from you and Allies in your Presence / contributes to Flammability and Ignite Magnitudes
+18280	A	Mind Phylacteries	Ritualist	Can instead consume 25% of maximum Mana to trigger Charms with insufficient charges
+18308	N	Bleeding Out		+250 to Accuracy against Bleeding Enemies / Bleeding you inflict deals Damage 10% faster
+18348	A	Altered Flesh	Infernalist	20% of Physical Damage taken as Chaos Damage / 20% of Lightning Damage taken as Fire Damage / 20% of Cold Damage taken as Fire Damage
+18397	N	Savoured Blood		35% increased amount of Life Leeched / Leech Life 20% slower
+18419	N	Ancestral Mending		Regenerate 1% of maximum Life per second while you have a Totem / Totems Regenerate 3% of maximum Life per second
+18465	N	Cruel Fate		20% increased Critical Damage Bonus / 20% increased Magnitude of Non-Damaging Ailments you inflict with Critical Hits
+18485	N	Unstable Bond		Gain 3 Volatility when an Allied Persistent Reviving Minion is Killed
+18496	N	Lasting Trauma		5% reduced Attack Speed / 30% increased Magnitude of Ailments you inflict / 20% increased Duration of Damaging Ailments on Enemies
+18505	N	Crushing Verdict		5% reduced Attack Speed / 30% increased Stun Buildup / 50% increased Attack Damage
+18585	a	Armour	Warbringer	20% increased Armour
+18678	a	Buff Expiry Rate	Chronomancer	Buffs on you expire 10% slower
+18684	K	Avatar of Fire		75% of Damage Converted to Fire Damage / Deal no Non-Fire Damage
+18826	A	Inner Turmoil	Acolyte of Chayula	Gain 1 Volatility on inflicting an Elemental Ailment / Take no Damage from Volatility
+18849	A	Shaper of Winter	Stormweaver	All Damage from Hits Contributes to Chill Magnitude
+18940	O	Shattering Concoction	Pathfinder	Grants Skill: Shattering Concoction
+18959	N	Ruinic Helm		+1 to Maximum Energy Shield per 8 Item Armour on Equipped Helmet
+18972	N	Echoes of Ferocity		15% chance for Shapeshift Slam Skills you use yourself to cause an additional Aftershock
+19044	N	Arcane Intensity		3% increased Spell Damage per 100 maximum Mana
+19104	N	Eagle Eye		+30 to Accuracy Rating / 10% increased Accuracy Rating
+19125	N	Potent Incantation		30% increased Spell Damage / 5% reduced Cast Speed
+19156	N	Immaterial		50% increased Evasion Rating if Energy Shield Recharge has started in the past 2 seconds / 30% increased Evasion Rating while you have Energy Shield
+19233	a	Elemental Damage	Amazon	12% increased Elemental Damage
+19236	N	Projectile Bulwark		30% increased Armour / Defend with 120% of Armour against Projectile Attacks
+19249	N	Supportive Ancestors		25% increased Damage while you have a Totem / Spells Cast by Totems have 3% increased Cast Speed per Summoned Totem / Attacks used by Totems have 3% increased Attack Speed per Summoned Totem
+19288	K	Glancing Blows		Chance to Evade is Unlucky / Chance to Deflect is Lucky
+19337	N	Precision Salvo		8% increased Projectile Speed / 6% increased Attack Speed / 12% increased Accuracy Rating
+19370	A	Hollow Focus Technique	Martial Artist	Grants Skill: Hollow Focus
+19424	a	Strength	Titan	4% increased Strength
+19442	N	Prolonged Assault		16% increased Attack Damage / 16% increased Skill Effect Duration / Buffs on you expire 10% slower
+19482	a	Life	Infernalist	3% increased maximum Life
+19546	N	Favourable Odds		30% increased Block chance while Surrounded / 10% increased Deflection Rating while Surrounded / 40% increased Ailment and Stun Threshold while Surrounded
+19644	N	Left Hand of Darkness		Minions have 20% additional Physical Damage Reduction / Minions have +23% to Chaos Resistance / Attacks Gain 5% of Damage as extra Chaos Damage
+19715	N	Cremation		Damage Penetrates 18% Fire Resistance / Gain 6% of Elemental Damage as Extra Fire Damage
+19722	N	Thin Ice		20% increased Freeze Buildup / 50% increased Damage with Hits against Frozen Enemies
+19955	N	Endless Blizzard		+1 to Level of all Cold Skills
+20008	N	Unleash Fire		30% increased Stun Buildup with Melee Damage / Projectiles deal 75% increased Damage against Heavy Stunned Enemies
+20032	N	Erraticism		16% increased Cast Speed if you've dealt a Critical Hit Recently / 10% reduced Critical Hit Chance
+20195	A	Spiked Plates	Smith of Kitava	Body Armour grants 100% increased Thorns damage
+20251	N	Splitting Ground		Skills which create Fissures have a 20% chance to create an additional Fissure
+20289	N	Frozen Claw		Gain 8% of Damage as Extra Cold Damage while Shapeshifted
+20388	N	Regenerative Flesh		6% of Damage taken Recouped as Life / Minions Recoup 15% of Damage taken as Life
+20397	N	Authority		10% increased Cooldown Recovery Rate / 15% increased Area of Effect for Attacks
+20414	N	Reprisal		25% increased Parried Debuff Magnitude
+20416	N	Grit		10% chance when you gain an Endurance Charge to gain an additional Endurance Charge / +1 to Maximum Endurance Charges
+20437	a	Attributes	Martial Artist	+5 to all Attributes
+20495	N	Dark Entropy		Withered also causes enemies to deal 1% reduced Damage
+20511	N	Cremating Cries		Empowered Attacks Gain 15% of Physical Damage as Extra Fire damage
+20558	N	Among the Hordes		3% increased Movement Speed / 15% increased Attack Damage / Minions have 10% increased Movement Speed
+20677	N	For the Jugular		25% increased Critical Damage Bonus / +10 to Intelligence
+20686	N	Paragon		+5% to Quality of all Skills / +5 to all Attributes
+20701	A	Instruments of Power	Disciple of Varashta	You can equip a Focus while wielding a Staff / 50% reduced bonuses gained from Equipped Focus
+20772	a	Mana	Lich	3% increased maximum Mana
+20830	a	Area of Effect	Witchhunter	8% increased Area of Effect
+20831	N	Catlike Agility		25% increased Evasion Rating / 40% increased Evasion Rating if you've Dodge Rolled Recently / 3% reduced Movement Speed Penalty from using Skills while moving
+20895	a	Strength	Smith of Kitava	5% increased Strength
+20916	N	Blinding Strike		24% increased Attack Damage / 10% chance to Blind Enemies on Hit with Attacks
+20963	N	Calculated Hunter		5% reduced Skill Speed / 50% increased Critical Hit Chance
+21164	N	Fleshcrafting		Minions gain 15% of their maximum Life as Extra maximum Energy Shield / 4% of Maximum Life Converted to Energy Shield
+21206	N	Explosive Impact		15% increased Area of Effect / Burning Enemies you kill have a 5% chance to Explode, dealing a / tenth of their maximum Life as Fire Damage
+21213	N	Cirel of Tarth's Light		+10% of Armour also applies to Elemental Damage / 10% faster start of Energy Shield Recharge / 10% increased Light Radius / 10% increased Accuracy Rating / 10% increased Area of Effect
+21251	N	Replenishing Horde		25% Chance to revive a random Permanent Minion whenever you use a Command Skill / 25% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill
+21284	a	Life and Mana Regeneration Rate	Oracle	8% increased Life Regeneration rate / 8% increased Mana Regeneration Rate
+21349	N	The Quick Fox		20% increased Deflection Rating while moving
+21380	N	Preemptive Strike		100% increased Critical Damage Bonus against Enemies that are on Full Life
+21453	N	Breakage		Break 60% increased Armour / 10% chance to Defend with 200% of Armour
+21519	a	Shared Companion Damage	Spirit Walker	Companions deal 10% increased Damage / 10% increased Damage while your Companion is in your Presence
+21537	N	Fervour		+2 to Maximum Frenzy Charges
+21748	N	Impending Doom		40% faster Curse Activation / Your Curses have 20% increased Magnitudes if 50% of Curse Duration expired
+21784	N	Pack Encouragement		5% increased Attack Damage for each Minion in your Presence, up to a maximum of 80%
+22147	a	Chronomancer	Chronomancer	
+22532	N	Fearful Paralysis		Enemies are Intimidated for 4 seconds when you Immobilise them
+22541	A	Heat of the Forge	Smith of Kitava	Grants Skill: Fire Spell on Hit
+22626	N	Irreparable		100% increased Armour Break Duration
+22661	a	Movement Speed	Ritualist	3% increased Movement Speed
+22726	N	Storm's Rebuke		Fully Broken Armour you inflict also increases Cold and Lightning Damage Taken from Hits
+22811	N	The Wild Cat		Gain Deflection Rating equal to 12% of Evasion Rating / 40% increased Evasion Rating while moving / +10 to Dexterity
+22817	N	Inevitable Rupture		10% chance for Attack Hits to apply ten Incision
+22864	N	Tainted Strike		20% increased Critical Hit Chance for Attacks / 30% increased Magnitude of Non-Damaging Ailments you inflict with Critical Hits
+22908	A	Tribute to Utula	Smith of Kitava	Body Armour grants 30% increased Spirit
+22967	N	Vigilance		12% increased Block chance / 10 Life gained when you Block / +2% to maximum Block chance
+23005	A	Renly's Training	Warbringer	Gain 35% Base Chance to Block from Equipped Shield instead of the Shield's value
+23078	N	Holy Protector		Minions have 25% increased maximum Life / 10% increased Block chance
+23221	N	Trick Shot		Projectiles have 15% chance to Chain an additional time from terrain
+23227	N	Initiative		30% increased Melee Damage when on Full Life / 16% increased Attack Speed if you haven't Attacked Recently
+23244	N	Bounty Hunter		Recover 1% of maximum Life on Kill / Recover 1% of maximum Mana on Kill / 25% increased Culling Strike Threshold
+23265	A	Kelari's Deception	Disciple of Varashta	Grants Skill: Kelari's Deception
+23352	A	Rupture the Soul	Lich	Cursed Enemies killed by you, or by Allies in your Presence, have a 33% chance to explode, dealing a quarter of their maximum Life as Chaos damage
+23362	N	Slippery Ice		25% reduced Effect of Chill on you / Unaffected by Chill during Dodge Roll
+23415	a	Evasion and Energy Shield	Invoker	15% increased Evasion Rating / 15% increased maximum Energy Shield
+23416	A	Vitality Siphon	Blood Mage	20% of Spell Damage Leeched as Life
+23427	N	Chilled to the Bone		20% increased Chill Duration on Enemies / 30% increased Magnitude of Chill you inflict
+23508	A	Thrilling Chase	Deadeye	Benefits from consuming Frenzy Charges for your Skills have 50% chance to be doubled
+23587	A	I am the Blizzard...	Invoker	Gain 10% of Damage as Extra Cold Damage / On Freezing Enemies create Chilled Ground
+23630	N	Self Immolation		Ignites you cause are reflected back to you / 40% reduced Magnitude of Ignite on you
+23710	a	Lich	Lich	
+23736	N	Spray and Pray		20% reduced Accuracy Rating while moving / 50% increased Attack Damage while moving / 5% reduced Movement Speed Penalty from using Skills while moving
+23738	N	Madness in the Bones		Gain 8% of Physical Damage as extra Chaos Damage
+23764	N	Alternating Current		25% increased Mana Regeneration Rate if you have Shocked an Enemy Recently / 20% increased Magnitude of Shock you inflict
+23880	a	Mana	Infernalist	3% increased maximum Mana
+23907	N	Ice Storm		15% reduced Effect of Chill on you / Gain 6% of Cold damage as Extra Lightning damage / 15% increased Magnitude of Chill you inflict
+23939	N	Glazed Flesh		3% of Damage Taken Recouped as Life, Mana and Energy Shield
+23940	N	Fortified Aegis		100% increased Armour, Evasion and Energy Shield from Equipped Shield
+24039	A	Beidat's Hand	Infernalist	Reserves 25% of Life / +1 to Maximum Energy Shield per 8 Maximum Life
+24062	N	Immortal Infamy		6% increased Life Recovery rate / Recover 2% of maximum Life on Kill / +10 to Intelligence
+24087	N	Everlasting Infusions		Skills have 10% chance to not remove Elemental Infusions but still count as consuming them
+24120	N	Mental Toughness		18% increased Mana Regeneration Rate / 25% increased Mana Cost Efficiency while on Low Mana
+24135	a	Critical Chance	Infernalist	12% increased Critical Hit Chance
+24226	A	Bullseye	Deadeye	Apply 10 Critical Weakness to Enemies when Consuming a Mark on them
+24240	N	Time Manipulation		Debuffs you inflict have 10% increased Slow Magnitude / Debuffs on you expire 20% faster
+24295	a	Frenzy Charge Duration	Deadeye	25% increased Frenzy Charge Duration
+24438	N	Hardened Wood		Totems gain +20% to all Elemental Resistances / Totems have 20% additional Physical Damage Reduction
+24475	a	Chaos Resistance	Acolyte of Chayula	+7% to Chaos Resistance
+24483	N	Direct Approach		35% increased Critical Hit Chance against Enemies that are affected / by no Elemental Ailments
+24491	N	Invocated Echoes		Invocated Spells have 40% chance to consume half as much Energy
+24630	N	Fulmination		80% increased Flammability Magnitude / 40% increased Damage with Hits against Ignited Enemies
+24655	N	Breath of Fire		Damage Penetrates 15% Fire Resistance / +10 to Strength
+24696	a	Totem Damage	Tactician	20% increased Totem Damage
+24721	N	Brain Freeze		20% increased Cold Damage / Enemies Frozen by you have -8% to Cold Resistance
+24736	N	Knight of Chitus		Gain Deflection Rating equal to 12% of Evasion Rating / 15% increased Block chance / 15% increased Parried Debuff Magnitude
+24753	N	Determined Precision		30% increased Accuracy Rating at Close Range / +10 to Dexterity
+24764	N	Infusing Power		10% chance when collecting an Elemental Infusion to gain an / additional Elemental Infusion of the same type
+24766	N	Paranoia		50% increased Surrounded Area of Effect
+24807	A	Stone Skin	Titan	50% more Armour from Equipped Body Armour
+24868	A	Relentless Pursuit	Pathfinder	Your speed is unaffected by Slows
+25092	a	Critical Damage Bonus on You	Oracle	Hits against you have 12% reduced Critical Damage Bonus
+25100	K	Oasis		Cannot use Charms / 30% more Recovery from Flasks
+25172	a	Cooldown Recovery Rate	Witchhunter	6% increased Cooldown Recovery Rate
+25211	N	Waning Hindrances		Debuffs on you expire 25% faster
+25239	A	Demonic Possession	Infernalist	Grants Skill: Demon Form
+25361	N	Resolute Reach		18% increased Area of Effect for Attacks / 20% reduced Critical Hit Chance
+25362	N	Chakra of Impact		20% increased Attack Damage / Skills deal 8% increased Damage per Combo consumed, up to 40%
+25429	N	Grounded in the Earth		16% increased Skill Effect Duration / 16% increased Stun Threshold
+25434	a	Chill Effect	Invoker	15% increased Magnitude of Chill you inflict
+25438	A	Heatproofing	Smith of Kitava	Body Armour grants Unaffected by Damaging Ailments
+25482	N	Beef		+25 to Strength
+25513	N	Overwhelm		5% reduced Attack Speed / 20% increased Stun Buildup / 40% increased Damage with Two Handed Weapons
+25520	K	Resonance		Gain Power Charges instead of Frenzy Charges / Gain Frenzy Charges instead of Endurance Charges / Gain Endurance Charges instead of Power Charges
+25618	a	Spell Critical Chance	Stormweaver	12% increased Critical Hit Chance for Spells
+25619	N	Sand in the Eyes		10% increased Attack Speed / 15% chance to Blind Enemies on Hit with Attacks
+25620	N	Meat Recycling		15% chance to not destroy Corpses when Consuming Corpses
+25653	A	Kelari's Judgment	Disciple of Varashta	Grants Skill: Kelari's Judgment
+25683	A	Ruzhan's Reckoning	Disciple of Varashta	Grants Skill: Ruzhan's Reckoning
+25711	N	Thrill of Battle		20% increased Attack Speed while Surrounded
+25753	N	Blazing Arms		16% increased Fire Damage / 30% increased Flammability Magnitude / 16% increased Attack Damage
+25779	a	Darkness	Acolyte of Chayula	10% increased maximum Darkness
+25781	A	Sap of Nightmares	Acolyte of Chayula	Leech recovers based on Chaos Damage as well as Physical Damage
+25885	a	Damage as Chaos	Acolyte of Chayula	Gain 4% of Damage as Extra Chaos Damage
+25935	a	Block Chance	Warbringer	6% increased Block chance
+25971	N	Tenfold Attacks		4% increased Attack Speed / 6% increased Attack Speed if you've been Hit Recently / +10 to Strength
+26063	a	Elemental Damage	Shaman	12% increased Elemental Damage
+26070	N	Bolstering Yell		Empowered Attacks deal 30% increased Damage / Warcry Skills have 30% increased Area of Effect
+26085	A	Necromantic Conduit	Lich	While you are not on Low Mana, you and Allies in your Presence have Unholy Might / Lose 5% of maximum Mana per Second
+26104	N	Spirit of the Wyvern		20% increased Accuracy Rating while Shapeshifted / 25% increased Elemental Damage while Shapeshifted
+26107	N	Kite Runner		3% increased Movement Speed / 15% increased Projectile Speed / 15% increased Projectile Damage
+26214	N	Dominion		50% reduced effect of Archon Buffs on you / Archon Buffs have no recovery period after you lose one
+26228	N	Prize of the Hunt		2% chance that if you would gain Frenzy Charges, you instead gain up to your maximum number of Frenzy Charges / +1 to Maximum Frenzy Charges
+26282	A	Blood Barbs	Blood Mage	Elemental Damage also Contributes to Bleeding Magnitude / Bleeding you inflict on Cursed targets is Aggravated
+26283	O	Choice of Mana	Acolyte of Chayula	Remnants you create have 50% increased effect / Remnants can be collected from 50% further away / All Flames of Chayula that you manifest are Blue
+26291	N	Electrifying Nature		25% increased Lightning Damage / 15% increased Shock Duration
+26294	a	Movement Speed	Spirit Walker	2% increased Movement Speed
+26331	N	Harsh Winter		8% increased Cast Speed with Cold Skills / 16% increased Skill Effect Duration
+26339	N	Ancestral Artifice		Melee Attack Skills have +1 to maximum number of Summoned Totems / 20% increased Totem Placement range
+26356	N	Primed to Explode		Detonator skills have 40% increased Area of Effect / Detonator skills have 80% reduced damage
+26383	A	Sunder the Flesh	Blood Mage	Base Critical Hit Chance for Spells is 15%
+26447	N	Refocus		20% increased Mana Regeneration Rate / 20% increased Mana Regeneration Rate while stationary
+26479	N	Steadfast Resolve		You cannot be Light Stunned if you've been Stunned Recently
+26518	N	Cold Nature		25% increased Cold Damage / 15% increased Chill Duration on Enemies
+26563	N	Bone Chains		Physical Spell Critical Hits build Pin
+26638	A	Footprints in the Sand	Chronomancer	Grants Skill: Temporal Rift
+26926	N	Archon of Undeath		15% chance to gain Archon of Undeath when you use a Command skill
+27009	N	Lust for Sacrifice		50% increased Minion Damage while you have at least two different active Offerings
+27096	N	Rustle of the Leaves		40% increased Totem Placement speed / Spells Cast by Totems have 6% increased Cast Speed / Attacks used by Totems have 6% increased Attack Speed
+27108	N	Mass Hysteria		Allies in your Presence have 6% increased Attack Speed / 6% increased Attack Speed
+27176	N	The Power Within		20% increased Critical Damage Bonus if you've gained a Power Charge Recently / +1 to Maximum Power Charges
+27290	N	Heavy Blade		25% increased Damage with Swords
+27303	N	Vulgar Methods		10% reduced maximum Mana / +10 to Strength / 30% increased Critical Hit Chance
+27388	N	Aspiring Genius		20% increased Mana Regeneration Rate / 10% chance to Gain Arcane Surge when you deal a Critical Hit
+27417	N	Destructive Apparatus		25% increased Trap Damage
+27418	a	Strength	Titan	4% increased Strength
+27434	N	Archon of the Storm		Gain Elemental Archon after spending 100% of your Maximum Mana
+27491	N	Heavy Buffer		40% increased maximum Energy Shield / 5% of Damage taken bypasses Energy Shield
+27513	N	Material Solidification		Gain 8% of Damage as Extra Physical Damage / 15% increased effect of Fully Broken Armour
+27626	N	Touch the Arcane		40% increased effect of Arcane Surge on you
+27667	A	Whispers of the Flesh	Blood Mage	Targets Cursed by you have 100% reduced Life Regeneration Rate / Targets Cursed by you have at least 15% of Life Reserved
+27686	a	Energy Shield Recharge Rate	Invoker	20% increased Energy Shield Recharge Rate
+27687	N	Greatest Defence		4% increased Attack Damage per 75 Item Armour and Evasion on Equipped Shield
+27704	N	Grace of the Ancestors		10% increased Attack Speed / Every Rage also grants 1% increased Evasion Rating
+27761	N	Counterstancing		Successfully Parrying a Melee Hit grants 40% increased Damage to your next Ranged Attack / Successfully Parrying a Projectile Hit grants 40% increased Damage to your next Melee Attack
+27773	A	The Mórrigan's Guidance	Spirit Walker	Gain a Vivid Wisp when Vivid Stampede ends / Stags deal 20% more damage per leap / Stags have 20% more Shock Magnitude per leap
+27779	N	Lord of the Squall		Grant Elemental Archon to your Minions for 5 seconds when they Revive
+27875	N	General Electric		40% increased chance to Shock / 5% increased Attack and Cast Speed with Lightning Skills
+27950	N	Polished Iron		25% increased Armour / Gain additional Stun Threshold equal to 30% of Item Armour on Equipped Armour Items
+27990	a	Slow Effect	Chronomancer	Debuffs you inflict have 6% increased Slow Magnitude
+28022	a	Elemental Damage	Shaman	12% increased Elemental Damage
+28044	N	Coming Calamity		40% increased Cold Damage while affected by Herald of Ice / 40% increased Fire Damage while affected by Herald of Ash / 40% increased Lightning Damage while affected by Herald of Thunder
+28153	A	Phased Form	Chronomancer	Take 30% less Damage / 4 seconds after being Damaged by an Enemy Hit, take Damage equal to 30% of that Hit's Damage
+28254	A	Sacred Unity	Spirit Walker	Bear Spirit gains Embrace of the Wild / Vivid Stags leap towards enemies / Central Projectile of Owl Feather-Empowered Skills leaves a trail of Soaring Ground
+28267	N	Desensitisation		25% increased Critical Damage Bonus / Hits against you have 25% reduced Critical Damage Bonus
+28329	N	Pressure Points		35% increased Stun Buildup / 35% increased Freeze Buildup
+28408	N	Invigorating Hate		Consume all Rage when Shapeshifting to Human form to recover 1% of maximum life per Rage Consumed
+28431	A	Eternal Life	Lich	Your Life cannot change while you have Energy Shield
+28441	N	Frantic Swings		Enemies Blinded by you have 50% reduced Critical Hit Chance
+28482	N	Total Incineration		10% increased Ignite Duration on Enemies / 25% increased Damage with Hits against Ignited Enemies
+28492	K	Iron Reflexes		Converts all Evasion Rating to Armour
+28542	N	The Molten One's Gift		+10% to Fire Resistance / 15% increased effect of Fully Broken Armour / Fully Broken Armour you inflict also increases Fire Damage Taken from Hits
+28613	N	Roaring Cries		Warcries have a minimum of 10 Power
+28745	A	Bringer of the Apocalypse	Shaman	Grants Skill: Apocalypse
+28892	N	Primal Rage		+12 to maximum Rage while Shapeshifted
+28950	N	Devoted Protector		15% increased Armour / +15% of Armour also applies to Elemental Damage / 10% faster start of Energy Shield Recharge / +5 to Strength and Intelligence
+28963	N	Chakra of Rhythm		6% increased Attack Speed / 20% Chance to build an additional Combo on Hit
+28975	N	Pure Power		10% more Maximum Lightning Damage
+28992	N	Honed Instincts		8% increased Projectile Speed / 8% increased Attack Speed / +10 to Dexterity
+29074	A	Overwhelming Toxicity	Pathfinder	Double the number of your Poisons that targets can be affected by at the same time / 50% less Poison Duration
+29133	a	Elemental Damage	Invoker	12% increased Elemental Damage
+29162	a	Spirit	Tactician	8% increased Spirit
+29288	N	Deadly Invocations		Invocation Spells have 50% increased Critical Damage Bonus
+29306	N	Chakra of Thought		8% of Damage is taken from Mana before Life / 15% increased Attack Speed while not on Low Mana
+29323	a	Armour	Titan	20% increased Armour
+29372	N	Sudden Infuriation		4% chance that if you would gain Rage on Hit, you instead gain up to your maximum Rage
+29398	a	Chill Duration	Stormweaver	25% increased Chill Duration on Enemies
+29514	N	Cluster Bombs		50% increased Grenade Detonation Time / Grenade Skills Fire an additional Projectile
+29527	N	First Approach		40% increased Critical Hit Chance against Enemies that are on Full Life / Cannot be Blinded while on Full Life / 80% increased Damage with Hits against Enemies that are on Full Life
+29762	N	Guttural Roar		25% increased Warcry Speed / Warcries Debilitate Enemies / Warcry Skills have 25% increased Area of Effect
+29800	N	Shocking Limit		+1 to maximum Lightning Infusions
+29871	a	Mark Effect	Deadeye	12% increased Effect of your Mark Skills
+29881	N	Surging Beast		Gain Arcane Surge when you Shapeshift to Human form after / being Shapeshifted for at least 8 seconds
+29899	N	Finish Them		40% increased Culling Strike Threshold against Immobilised Enemies
+30071	a	Curse Effect	Blood Mage	6% increased Curse Magnitudes
+30100	a	Movement Speed	Ritualist	3% increased Movement Speed
+30115	A	Hulking Form	Titan	50% increased effect of Small Passive Skills
+30117	a	Spell Critical Chance	Blood Mage	12% increased Critical Hit Chance for Spells
+30132	N	Wrapped Quiver		20% increased bonuses gained from Equipped Quiver
+30151	a	Armour and Evasion	Tactician	15% increased Armour and Evasion Rating
+30233	A	As the Whispers Demand	Ritualist	Grants Skill: Ritual Sacrifice
+30265	a	Energy Shield	Disciple of Varashta	20% increased maximum Energy Shield
+30341	N	Master Fletching		20% increased bonuses gained from Equipped Quiver
+30392	N	Succour		30% increased Life Regeneration rate during Effect of any Life Flask
+30395	N	Howling Beast		Warcries inflict 3 Critical Weakness on Enemies
+30408	N	Efficient Contraptions		Hazards have 15% chance to rearm after they are triggered
+30456	N	High Alert		50% increased Evasion Rating when on Full Life / 25% increased Stun Threshold while on Full Life
+30523	N	Dead can Dance		Minions have 25% increased maximum Life / Minions have 25% increased Evasion Rating
+30546	N	Electrified Claw		Gain 8% of Damage as Extra Lightning Damage while Shapeshifted
+30562	N	Inner Faith		20% increased Evasion Rating / 20% increased maximum Energy Shield / 25% reduced effect of Curses on you
+30695	N	Vile Wounds		33% increased Damage with Hits against Enemies affected by Ailments
+30720	N	Entropic Incarnation		Minions have +13% to Chaos Resistance / Minions gain 10% of Physical Damage as Chaos Damage
+30748	N	Controlled Chaos		Maximum Volatility is 30
+30904	A	Harmony Within	Oracle	Hit damage is taken from Mana before Life if your current Mana is higher than your current Life / 15% less maximum Life / 15% less maximum Mana
+30996	A	Gem Studded	Gemling Legionnaire	For each colour of Socketed Support Gem that is most numerous, gain: / Red: Hits against you have no Critical Damage Bonus / Blue: Skills have 30% less cost / Green: 40% less Movement Speed Penalty from using Skills while Moving
+31116	A	Grasp of the Void	Acolyte of Chayula	Grants Skill: Void Illusion
+31129	N	Lifelong Friend		Minions Revive 35% faster if all your Minions are Companions
+31172	N	Falcon Technique		1% increased Attack Speed per 25 Dexterity
+31175	N	Grip of Evil		Minions have 40% increased Critical Damage Bonus
+31189	N	Unexpected Finesse		20% increased Attack Damage / 30% increased Accuracy Rating while moving
+31223	A	Crimson Power	Blood Mage	Gain additional maximum Life equal to 100% of the Item Energy Shield on Equipped Body Armour
+31326	N	Slow Burn		20% increased Ignite Magnitude / 20% increased Ignite Duration on Enemies
+31364	N	Primal Protection		40% increased Charm Effect Duration / 40% increased Charm Charges gained
+31373	N	Vocal Empowerment		Warcries Empower an additional Attack
+31433	N	Catalysis		20% increased Elemental Damage with Attacks / 5% of Physical Damage from Hits taken as Damage of a Random Element
+31724	N	Iron Slippers		+2 to Armour per 1 Item Energy Shield on Equipped Boots / 12% reduced Slowing Potency of Debuffs on You
+31745	N	Lockdown		40% increased Attack Damage against Maimed Enemies / Enemies are Maimed for 4 seconds after becoming Unpinned
+31773	N	Resurging Archon		Archon recovery period expires 25% faster
+31826	N	Long Distance Relationship		30% increased Presence Area of Effect / Minions have 15% increased Area of Effect
+31925	N	Warding Fetish		30% increased Damage per Curse on you / 30% reduced effect of Curses on you / 60% increased Energy Shield from Equipped Focus
+31955	N	Voll's Protection		+15% of Armour also applies to Elemental Damage / 10% faster start of Energy Shield Recharge / 10% increased Block chance / Gain 10 Energy Shield when you Block / Recover 10 Life when you Block
+32071	N	Primal Growth		15% increased Area of Effect if you've Killed Recently / 8% increased Area of Effect for Attacks
+32128	N	Flow of Time		Buffs on you expire 10% slower / 20% increased speed of Recoup Effects
+32148	N	Rattling Ball		25% increased Damage with Flails
+32151	N	Crystalline Resistance		+1% to all Maximum Elemental Resistances if you have at / least 5 Red, Green and Blue Support Gems Socketed
+32301	N	Frazzled		15% increased Mana Regeneration Rate / 30% increased Magnitude of Shock you inflict
+32349	K	Giant's Blood		You can wield Two-Handed Axes, Maces and Swords in one hand / Triple Attribute requirements of Martial Weapons / Inherent Life granted by Strength is halved
+32353	N	Swift Claw		10% increased Skill Speed while Shapeshifted
+32354	N	Defiance		20% increased Armour and Evasion Rating / 80% increased Armour and Evasion Rating when on Low Life
+32416	N	Sturdy Metal		80% increased Armour from Equipped Body Armour
+32448	N	Shockproof		10% increased Armour / +30% of Armour also applies to Lightning Damage / 30% reduced effect of Shock on you
+32507	N	Cut to the Bone		Break Armour on Critical Hit with Spells equal to 10% of Physical Damage dealt / 20% increased Magnitude of Impales inflicted with Spells / 20% increased Physical Damage
+32534	a	Titan	Titan	
+32543	N	Unhindered		20% reduced Slowing Potency of Debuffs on You / 6% reduced Movement Speed Penalty from using Skills while moving
+32559	a	Cooldown Recovery Rate	Witchhunter	6% increased Cooldown Recovery Rate
+32560	a	Presence Area	Tactician	20% increased Presence Area of Effect
+32637	A	Stay Light, Use Cover	Tactician	Defend with 200% of Armour / Enemies have an Accuracy Penalty against you based on Distance / Maximum Chance to Evade is 50% / Maximum Physical Damage Reduction is 50%
+32655	N	Hunting Companion		20% increased Culling Strike Threshold / Culling Strike against Beasts while your Companion is in your Presence
+32664	N	Chakra of Breathing		20% faster start of Energy Shield Recharge when not on Full Life / 20% increased Evasion Rating while you have Energy Shield
+32683	N	Essence of the Mountain		Gain 5% of Damage as Extra Cold Damage / 20% increased Freeze Buildup
+32699	a	Infernalist	Infernalist	
+32705	A	Barya of Navira	Disciple of Varashta	Grants Skill: Navira, the Last Mirage
+32721	N	Distracted Target		30% increased Critical Hit Chance against Blinded Enemies
+32771	a	Darkness	Acolyte of Chayula	10% increased maximum Darkness
+32799	N	Captivating Companionship		5% of Damage from Hits is taken from your Damageable Companion's Life before you / 20% increased Armour, Evasion and Energy Shield while your Companion is in your Presence
+32856	a	Cooldown Recovery Rate	Chronomancer	6% increased Cooldown Recovery Rate
+32858	N	Dread Engineer's Concoction		35% increased Magnitude of Ignite against Poisoned enemies
+32905	A	Entwined Realities	Oracle	Non-Keystone Passive Skills in Medium Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree
+32932	N	Ichlotl's Inferno		Every Rage also grants 1% increased Fire Damage
+32951	N	Preservation		25% increased Skill Effect Duration
+32952	O	Bolstering Implants	Gemling Legionnaire	+2 to Level of all Skills with a Strength requirement
+32976	N	Gem Enthusiast		5% increased Maximum Life if you have at least 10 Red Support Gems Socketed / 5% increased Maximum Mana if you have at least 10 Blue Support Gems Socketed / 5% increased Movement Speed if you have at least 10 Green Support Gems Socketed
+33059	N	Back in Action		80% increased Stun Recovery
+33093	N	Effervescent		4% increased Cast Speed for each different Spell you've Cast in the last eight seconds
+33099	N	Hunter's Talisman		+1 Charm Slot
+33141	a	Life	Lich	3% increased maximum Life
+33216	N	Deep Wounds		Attack Hits Aggravate any Bleeding on targets which is older than 4 seconds
+33229	N	Haemorrhaging Cuts		Enemies you inflict Bleeding on cannot Regenerate Life
+33240	N	Lord of Horrors		12% increased Reservation Efficiency of Minion Skills
+33369	K	Vaal Pact		50% more amount of Life Leeched / Leech Life 67% less quickly / Cannot Recover Life other than from Leech / Life Leech effects are not removed when Unreserved Life is Filled
+33400	N	Reverberating Parry		15% increased Parried Debuff Magnitude / 20% increased Parry Hit Area of Effect
+33404	K	Eternal Youth		Life Recharges instead of Energy Shield / 50% less Life Recovery from Flasks
+33542	N	Quick Fingers		+24% Surpassing chance to fire an additional Arrow
+33570	A	Soulless Form	Lich	10% of Damage taken bypasses Energy Shield / No inherent Mana Regeneration / Regenerate Mana equal to 6% of maximum Life per second
+33585	N	Unspoken Bond		Companions have +30% to Chaos Resistance / Companions have +30% to all Elemental Resistances
+33730	N	Focused Channel		Channelling Skills deal 25% increased Damage / 50% increased Stun Threshold while Channelling
+33736	a	Skill Speed	Pathfinder	4% increased Skill Speed
+33812	a	Warbringer	Warbringer	
+33824	a	Defences	Shaman	10% increased Armour, Evasion and Energy Shield
+33852	N	Flurry		20% increased Cold Damage / 10% increased Cast Speed while Chilled / 5% reduced Movement Speed Penalty from using Cold Skills while moving
+33887	N	Full Salvo		25% increased Damage with Crossbows for each type of Ammunition fired in the past 10 seconds
+33922	N	Stripped Defences		Exposure you inflict lowers Resistances by an additional 5%
+33978	N	Unstoppable Barrier		10% increased Block chance / 15% reduced Slowing Potency of Debuffs on You
+33979	K	Conduit		If you would gain a Charge, Allies in your Presence gain that Charge instead
+34081	a	Area of Effect	Martial Artist	8% increased Area of Effect
+34168	N	Crashing Wave		25% increased Damage if you've dealt a Critical Hit in the past 8 seconds
+34207	A	Barya of Ruzhan	Disciple of Varashta	Grants Skill: Ruzhan, the Blazing Sword
+34233	N	Flow State		5% increased Skill Speed / 15% increased Mana Regeneration Rate
+34300	N	Conservative Casting		20% increased Mana Regeneration Rate / 15% increased Mana Cost Efficiency
+34308	N	Personal Touch		20% increased Attack Damage / 12% increased Immobilisation buildup
+34313	A	The Lesser Harm	Oracle	Enemy Critical Hit Chance against you is Unlucky / Damage of Enemies Hitting you is Unlucky
+34316	N	One with the River		10% chance to Daze on Hit / 30% increased Armour, Evasion and Energy Shield while wielding a Quarterstaff / 30% increased Freeze Buildup with Quarterstaves / 30% increased Stun Buildup with Quarterstaves
+34324	N	Spectral Ward		+1 to Maximum Energy Shield per 12 Item Evasion on Equipped Body Armour
+34340	N	Mass Rejuvenation		Allies in your Presence Regenerate 1% of your Maximum Life per second / Regenerate 0.5% of maximum Life per second
+34419	A	Grinning Immolation	Infernalist	Become Ignited when you deal a Critical Hit, taking 15% of your maximum Life and Energy Shield as Fire Damage per second / 50% more Critical Damage Bonus
+34425	N	Precise Volatility		Volatile Power also grants 1% increased Critical Hit chance per Volatility exploded
+34473	N	Spaghettification		3% increased Movement Speed / 29% increased Chaos Damage / +13 to all Attributes / -7% to Chaos Resistance / 23% reduced Light Radius
+34478	N	Bond of the Viper		16% increased Skill Effect Duration / Companions have a 40% chance to Poison on Hit
+34497	K	Heartstopper		Take 50% less Damage over Time if you've started taking Damage over Time in the past second / Take 50% more Damage over Time if you haven't started taking Damage over Time in the past second
+34501	a	Armour and Evasion	Witchhunter	15% increased Armour and Evasion Rating
+34531	N	Hallowed		Gain additional Ailment Threshold equal to 20% of maximum Energy Shield / Gain additional Stun Threshold equal to 20% of maximum Energy Shield
+34541	N	Energising Deflection		12% faster start of Energy Shield Recharge / 6% increased Deflection Rating
+34543	N	The Frenzied Bear		30% increased Damage if you've consumed a Frenzy Charge Recently / 10% increased Skill Speed if you've consumed a Frenzy Charge Recently / +10 to Strength
+34553	N	Emboldening Lead		Minions deal 30% increased Damage if you've Hit Recently
+34567	A	Archon of Chayula	Acolyte of Chayula	Grants Skill: Archon of Chayula
+34617	N	Conall the Hunted		+15% of Armour also applies to Elemental Damage / 5% faster start of Energy Shield Recharge / Immune to Bleeding while Shapeshifted / Immune to Maim while Shapeshifted
+34785	A	Unfurled Finger	Ritualist	+1 Ring Slot
+34817	A	Deepening Shadows	Acolyte of Chayula	1% increased maximum Darkness per 1% Chaos Resistance
+34882	a	Skill Gem Quality	Gemling Legionnaire	+2% to Quality of all Skills
+34908	N	Staunch Deflection		Gain Deflection Rating equal to 8% of Evasion Rating / Deflected Hits cannot inflict Maim on you / Deflected Hits cannot inflict Bleeding on you
+34940	N	Meditative Focus		60% increased Stun Threshold while Channelling / 30% of Damage taken Recouped as Life while Channelling
+35028	N	In the Thick of It		Regenerate 2.5% of maximum Life per second while Surrounded
+35031	N	Chakra of Life		3% increased maximum Life / 10% increased Life Recovery rate
+35033	a	Skill Speed	Amazon	4% increased Skill Speed
+35046	N	Mystic Avalanche		Final Echo of Cascadable Spells also Cascades to either side of the targeted Area along a random axis
+35187	A	In for the Kill	Amazon	20% increased Movement Speed while an enemy with an Open Weakness is in your Presence / 40% increased Skill Speed while an enemy with an Open Weakness is in your Presence
+35324	N	Burnout		Ignites you inflict deal Damage 15% faster
+35369	N	Investing Energies		35% increased Mana Regeneration Rate while stationary
+35417	N	Wyvern's Breath		40% increased Elemental Ailment Application if you have Shapeshifted to an Animal form Recently
+35453	a	Slam Area of Effect	Titan	Slam Skills have 8% increased Area of Effect
+35477	N	Far Sighted		30% reduced penalty to Accuracy Rating at range
+35535	a	Shaman	Shaman	
+35560	N	At your Command		Minions deal 10% increased Damage with Command Skills for each different type of Persistent Minion in your Presence
+35564	N	Turn the Clock Back		15% increased Spell Damage / 10% reduced Projectile Speed for Spell Skills
+35581	N	Near at Hand		16% reduced Skill Effect Duration / 10% reduced Slowing Potency of Debuffs on You
+35618	N	Cold Coat		25% increased Freeze Buildup / 25% reduced Freeze Duration on you / 25% increased Freeze Threshold
+35739	N	Crushing Judgement		25% increased Armour Break Duration / 25% increased Attack Area Damage
+35743	N	Saqawal's Hide		+5% to Lightning Resistance / 25% increased Armour and Evasion Rating
+35762	A	Furious Wellspring	Shaman	No Inherent loss of Rage / Regenerate 6% of your maximum Rage per second / Increases and Reductions to Mana Regeneration Rate also apply to Rage Regeneration Rate / Skills have +5 to Rage cost / +7 to Maximum Rage
+35792	N	Blood of Rage		Gain 8 Rage when you use a Life Flask
+35801	a	Frenzy Charge Duration	Deadeye	25% increased Frenzy Charge Duration
+35809	N	Reinvigoration		Regenerate 1% of maximum Life per Second if you've used a Life Flask in the past 10 seconds
+35849	N	Thickened Arteries		Regenerate 0.5% of maximum Life per second / 40% increased Life Regeneration Rate while stationary
+35855	N	Fortifying Blood		15% increased amount of Life Leeched / 40% increased Armour and Evasion Rating while Leeching
+35876	N	Admonisher		25% increased Warcry Speed / 25% increased Warcry Cooldown Recovery Rate
+35880	a	Cast Speed	Disciple of Varashta	4% increased Cast Speed
+35918	N	One For All		40% increased Presence Area of Effect / 8% reduced Area of Effect
+35920	a	Maximum Rage	Shaman	+3 to Maximum Rage
+35966	N	Heart Tissue		Regenerate 0.5% of maximum Life per second if you have been Hit Recently / 8% of Damage taken Recouped as Life
+35987	N	Blur		4% increased Movement Speed / 20% increased Evasion Rating / +10 to Dexterity
+36085	N	Serrated Edges		10% increased Critical Hit Chance for Attacks / 30% increased Attack Damage against Rare or Unique Enemies
+36100	N	Molten Claw		Gain 8% of Damage as Extra Fire Damage while Shapeshifted
+36109	A	Kelari's Malediction	Disciple of Varashta	Grants Skill: Kelari's Malediction
+36252	a	Tactician	Tactician	
+36302	N	Practiced Signs		6% increased Cast Speed
+36333	N	Explosive Empowerment		Empowered Attacks deal 20% increased Damage / Enemies you kill with Empowered Attacks have a 10% chance to Explode, dealing a tenth of their maximum Life as Fire Damage
+36341	N	Cull the Hordes		40% increased Culling Strike Threshold against Rare or Unique Enemies
+36364	N	Electrocution		Enemies you Electrocute have 20% increased Damage taken
+36365	a	Ritualist	Ritualist	
+36408	N	Deadly Thorns		35% increased Physical Damage
+36479	N	Essence of the Storm		Gain 5% of Damage as Extra Lightning Damage / 30% increased chance to Shock
+36507	N	Vile Mending		Minions have 20% increased maximum Life / Minions Regenerate 3% of maximum Life per second / Minions have +13% to Chaos Resistance
+36564	A	Beidat's Gaze	Infernalist	Reserves 25% of Life / +1 to Maximum Mana per 6 Maximum Life
+36623	N	Convalescence		10% reduced Energy Shield Recharge Rate / 20% faster start of Energy Shield Recharge
+36630	N	Incision		50% increased effect of Incision
+36643	a	Additional Power Charge Chance	Martial Artist	10% chance when you gain a Power Charge to gain an additional Power Charge
+36659	A	Imploding Impacts	Warbringer	Fully Broken Armour you inflict increases all Damage Taken from Hits instead / You can Break Enemy Armour to below 0
+36676	a	Passive Points	Pathfinder	Grants 1 Passive Skill Point
+36696	a	Life	Lich	3% increased maximum Life
+36728	A	Thaumaturgical Infusion	Gemling Legionnaire	+1% to Maximum Cold Resistance per 3 Blue Support Gems Socketed / +1% to Maximum Fire Resistance per 3 Red Support Gems Socketed / +1% to Maximum Lightning Resistance per 3 Green Support Gems Socketed
+36788	a	Leech	Acolyte of Chayula	11% increased amount of Life Leeched / 11% increased amount of Mana Leeched
+36808	N	Spiked Shield		2% increased Attack Damage per 75 Item Armour and Evasion on Equipped Shield / 50% increased Armour, Evasion and Energy Shield from Equipped Shield
+36822	a	Attributes	Gemling Legionnaire	3% increased Attributes
+36891	A	Baryanic Leylines	Disciple of Varashta	Non-Unique Time-Lost Jewels have 40% increased radius
+36931	N	Concussive Attack		25% increased Attack Damage / 5% chance to Daze on Hit
+36976	N	Marked for Death		Culling Strike against Enemies you Mark
+37046	A	Corrupted Lifeforce	Ritualist	15% more Damage against Enemies affected by Blood Boils / Grants Skill: Blood Boil
+37078	A	Zealous Inquisition	Witchhunter	10% chance for Enemies you Kill to Explode, dealing 100% / of their maximum Life as Physical Damage / Chance is doubled against Undead and Demons
+37244	N	Shield Expertise		12% increased Block chance / 40% increased Block Recovery
+37266	N	Nourishing Ally		Companions have 20% increased maximum Life / 20% increased Life Recovery Rate while your Companion is in your Presence
+37276	N	Battle Trance		+8 to Maximum Rage
+37302	N	Kept at Bay		Attacks used by Ballistas have 10% increased Attack Speed / 50% increased Ballista Immobilisation buildup
+37336	A	Avidity	Deadeye	50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge
+37397	O	Neurological Implants	Gemling Legionnaire	+2 to Level of all Skills with an Intelligence requirement
+37408	N	Staunching		Life Flasks gain 0.1 charges per Second / +10 to Strength
+37484	K	Primal Hunger		100% more Maximum Rage / Regenerate 1 Rage per second per 4 Rage spent Recently / No Rage effect
+37514	N	Whirling Assault		8% increased Attack Speed with Quarterstaves / Knocks Back Enemies if you get a Critical Hit with a Quarterstaff
+37523	A	Cannons, Ready!	Tactician	+1 to maximum number of Summoned Totems / Skills used by Totems have 30% more Skill Speed / Totems only use Skills when you fire an Attack Projectile
+37543	N	Full Recovery		15% increased Life Regeneration rate / 15% increased Mana Regeneration Rate / 12% increased Cast Speed while on Full Mana
+37604	a	Immobilisation Buildup	Martial Artist	20% increased Immobilisation buildup
+37619	N	Rhythm of Fire		20% increased Fire Damage / 5% chance for Slam Skills to cause an additional Aftershock
+37688	N	Devastating Devices		25% increased Trap Damage
+37742	N	Manifold Method		50% increased amount of Mana Leeched / 25% increased chance to inflict Ailments against Rare or Unique Enemies
+37769	a	Shared Companion Damage	Spirit Walker	Companions deal 10% increased Damage / 10% increased Damage while your Companion is in your Presence
+37778	N	Self Sacrificing		-20% increased Spirit Reservation Efficiency / 40% increased Reservation Efficiency of Minion Skills
+37782	A	Fateful Vision	Oracle	Grants Skill: Align Fate
+37806	N	Branching Bolts		60% chance for Lightning Skills to Chain an additional time
+37846	N	Bastion of Light		Blind Enemies 3 metres in front of you every 0.25 seconds while your Shield is raised / Raise Shield inflicts Parried for 2 seconds on Hit
+37872	N	Presence Present		Allies in your Presence have +100 to Accuracy Rating / 35% increased Attack Damage while you have an Ally in your Presence
+37888	N	Limitless Pursuit		4% increased Movement Speed / 14% increased Cooldown Recovery Rate
+37967	N	Desert's Scorn		Enemies standing on Chilled Ground take 25% increased Fire Damage / Enemies standing on Ignited Ground take 25% increased Cold Damage
+37972	a	Charm Charges	Ritualist	15% increased Charm Charges gained
+38004	O	Explosive Concoction	Pathfinder	Grants Skill: Explosive Concoction
+38014	a	Slam Area of Effect	Titan	Slam Skills have 8% increased Area of Effect
+38053	N	Deafening Cries		25% increased Warcry Cooldown Recovery Rate / 8% increased Damage for each time you've Warcried Recently
+38111	N	Pliable Flesh		6% of Damage taken Recouped as Life / 25% increased speed of Recoup Effects
+38329	N	Biting Frost		20% reduced Freeze Duration on Enemies / Enemies Frozen by you take 20% increased Cold Damage
+38342	N	Stupefy		10% chance to Daze on Hit / 30% increased Damage against Dazed Enemies
+38398	N	Apocalypse		30% reduced Damage / +8% to Critical Hit Chance of Herald Skills
+38459	N	Disorientation		25% increased Blind duration / 25% increased Damage with Hits against Blinded Enemies
+38479	N	Close Confines		50% chance for Projectiles to Pierce Enemies within 3m distance of you
+38532	N	Thirst for Power		25% chance when you gain a Power Charge to gain an additional Power Charge
+38535	N	Stormcharged		Damage Penetrates 8% of Enemy Elemental Resistances / 5% increased Attack and Cast Speed with Elemental Skills
+38537	N	Heartstopping		+10 to Intelligence / 20% increased Critical Hit Chance
+38570	N	Demolitionist		Gain 4% of Damage as Extra Fire Damage for / every different Grenade fired in the past 8 seconds
+38578	A	Multiplying Squalls	Stormweaver	+2 to Limit for Elemental Skills
+38601	A	Obsessive Rituals	Witchhunter	50% less Armour and Evasion Rating / Grants Skill: Sorcery Ward
+38614	N	Psychic Fragmentation		12% chance for Spell Skills to fire 2 additional Projectiles
+38628	N	Escalating Toxins		10% increased Poison Duration for each Poison you have inflicted Recently, up to a maximum of 100%
+38769	a	Armour Break	Warbringer	Break 25% increased Armour
+38813	A	Devotion to the King	Ritualist	Grants Skill: Queen's Procession
+38888	N	Unerring Impact		16% increased Accuracy Rating with One Handed Melee Weapons / 16% increased Accuracy Rating with Two Handed Melee Weapons / +0.2 metres to Melee Strike Range
+38895	N	Crystal Elixir		40% increased Elemental Damage with Attack Skills during any Flask Effect
+38965	N	Infused Limits		+1 to maximum number of Elemental Infusions
+38969	N	Finesse		10% increased Accuracy Rating / Gain Accuracy Rating equal to your Intelligence
+38972	N	Restless Dead		Minions Revive 25% faster
+39050	N	Exploit		25% increased Damage with Hits against Enemies affected by Elemental Ailments / 15% increased Duration of Ignite, Shock and Chill on Enemies
+39083	N	Blood Rush		6% increased Skill Speed / 6% of Skill Mana Costs Converted to Life Costs
+39204	A	Force of Will	Stormweaver	20% of Damage is taken from Mana before Life / 20% increased Effect of Arcane Surge on you per ten percent missing Mana
+39241	a	Energy Shield	Lich	20% increased maximum Energy Shield
+39292	a	Evasion	Pathfinder	20% increased Evasion Rating
+39347	N	Breaking Blows		30% increased Stun Buildup / 12% increased Area of Effect if you have Stunned an Enemy Recently
+39365	a	Totem Life	Warbringer	20% increased Totem Life
+39369	N	Struck Through		Attacks have +1% to Critical Hit Chance
+39411	A	Answered Call	Warbringer	+1 to maximum number of Summoned Totems / Trigger Ancestral Spirits when you Summon a Totem / Grants Skill: Ancestral Spirits
+39470	a	Minion Life	Infernalist	Minions have 12% increased maximum Life
+39552	A	Runic Meridians	Martial Artist	Can tattoo Runes onto your body, gaining / additional Rune-only sockets: / 1 Helmet socket / 2 Body Armour sockets / 1 Gloves socket / 1 Boots socket
+39567	N	Ingenuity		+25 to Intelligence
+39568	N	Magnum Opus		Charms applied to you have 100% increased Effect per empty Charm slot
+39595	A	Way of the Stonefist	Martial Artist	Gloves you equip have their Base Type transformed to Fists of Stone while equipped, and / their Explicit Modifiers are transformed into more powerful related Modifiers / Ignore Attribute Requirements to equip Gloves
+39640	A	Shaper of Storms	Stormweaver	All Damage from Hits Contributes to Shock Chance
+39659	a	Spell Damage	Oracle	12% increased Spell Damage
+39723	a	Projectile Damage	Deadeye	12% increased Projectile Damage
+39857	N	Mentorship		Minions have 15% reduced Attack Speed / Minions have 15% reduced Cast Speed / Minions deal 100% increased Damage with Command Skills
+39881	N	Staggering Palm		20% increased Knockback Distance / 10% chance to Daze on Hit / 25% increased Physical Damage
+39884	N	Searing Heat		100% increased Flammability Magnitude / Ignites you inflict deal Damage 10% faster
+39887	A	The Natural Order	Spirit Walker	Tame Beast can capture Unique Beasts / Can have up to one Unique Tamed Beast summoned / Unique Tamed Beasts have 30% increased movement speed / Unique Tamed Beasts are Possessed by random Azmeri Spirits, changing every 20 seconds
+39911	N	Frantic Reach		20% reduced Accuracy Rating / 18% increased Area of Effect for Attacks
+39935	K	Necromantic Talisman		All bonuses from Equipped Amulet apply to your Minions instead of you
+39990	N	Chronomancy		20% increased Skill Effect Duration / Debuffs you inflict have 10% increased Slow Magnitude
+40073	N	Drenched		40% increased chance to Shock / Gain 5% of Lightning damage as Extra Cold damage
+40117	N	Spiked Armour		Thorns Damage has 50% chance to ignore Enemy Armour
+40166	N	Deep Trance		8% increased Attack Speed / 15% increased Cost Efficiency
+40213	N	Taste for Blood		Gain 20 Life per enemy killed / 2% chance to Recover all Life when you Kill an Enemy
+40270	N	Frenetic		10% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge / +1 to Maximum Frenzy Charges
+40292	N	Nimble Strength		10% increased Attack Damage / Gain Accuracy Rating equal to your Strength
+40325	N	Resolution		25% increased Stun Threshold / 10% increased Armour, Evasion and Energy Shield
+40345	N	Master of Hexes		25% reduced Curse Duration / 18% increased Curse Magnitudes
+40399	N	Energise		25% chance for Trigger skills to refund half of Energy Spent
+40480	N	Harmonic Generator		15% increased Critical Hit Chance against Shocked Enemies / 40% increased Magnitude of Shock you inflict with Critical Hits
+40687	N	Lead by Example		30% increased Presence Area of Effect / Allies in your Presence have 30% increased Glory generation
+40719	a	Damage vs Low Life Enemies	Witchhunter	35% increased Damage with Hits against Enemies that are on Low Life
+40721	a	Stormweaver	Stormweaver	
+40803	N	Sigil of Ice		30% increased Damage with Hits against Chilled Enemies
+40915	A	Wooden Wall	Warbringer	20% of Damage from Hits is taken from your nearest Totem's Life before you
+40985	N	Empowering Remnants		15% chance for Remnants you create to grant their effects twice
+40990	N	Exposed to the Storm		Damage Penetrates 18% Lightning Resistance / 15% increased Critical Hit Chance against enemies with Exposure
+41008	A	Penetrate	Amazon	Attacks using your Weapons have Added Physical Damage equal / to 25% of the Accuracy Rating on the Weapon
+41033	N	Utmost Offering		Offerings cannot be damaged if they have been created Recently
+41076	A	Embrace the Darkness	Acolyte of Chayula	You have no Spirit / Base Maximum Darkness is 100 / Damage taken is Reserved from Darkness before being taken from Life or Energy Shield / Darkness Reservation lasts for 5 seconds / +10 to Maximum Darkness per Level
+41085	a	Critical Chance	Spirit Walker	12% increased Critical Hit Chance
+41210	N	Ricochet		15% increased Projectile Damage / Projectiles have 10% chance to Chain an additional time from terrain
+41394	N	Invigorating Archon		Archon Buffs also grant +20% to all Elemental Resistances / Archon Buffs also grant 10% increased Movement Speed
+41401	A	Vivid Stampede	Spirit Walker	Gain a Vivid Wisp for every 10 metres you move, up to a maximum of 3 / Expend all Vivid Wisps to trigger Vivid Stampede when you Attack / Grants Skill: Vivid Stampede
+41512	N	Heavy Weaponry		15% increased Melee Damage / 15% increased Stun Buildup with Melee Damage / +15 to Strength
+41580	N	Maiming Strike		25% increased Attack Damage / Attacks have 25% chance to Maim on Hit
+41619	A	Enduring Elixirs	Pathfinder	Life Flask Effects are not removed when Unreserved Life is Filled / Life Flask Effects do not Queue
+41620	N	Bear's Roar		40% increased Stun buildup if you have Shapeshifted to an Animal form Recently
+41736	a	Amazon	Amazon	
+41751	A	Martial Adept	Martial Artist	When you gain Combo, gain an additional Combo / -0.2 seconds to current Energy Shield Recharge delay per Combo expended when using Skills
+41753	N	Evocational Practitioner		25% increased Critical Hit Chance if you've Triggered a Skill Recently / Meta Skills gain 25% increased Energy if you've dealt a Critical Hit Recently
+41811	N	Shatter Palm		20% increased Critical Damage Bonus / 30% increased Stun Buildup
+41861	K	Trusted Kinship		You can have two Companions of different types / 30% more Reservation Efficiency of Companion Skills / 20% less Reservation Efficiency of non-Companion Skills
+41875	O	Point Blank	Deadeye	Projectiles deal 20% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres
+41905	N	Gravedigger		Minions Revive 15% faster / Recover 2% of maximum Life when one of your Minions is Revived
+41935	N	Hide of the Bear		40% increased Armour while Shapeshifted / +1% to Maximum Fire Resistance while Shapeshifted / 25% increased Stun Threshold while Shapeshifted
+41972	N	Glaciation		Damage Penetrates 18% Cold Resistance / Gain 6% of Elemental Damage as Extra Cold Damage
+42017	a	Reduced Spirit	Ritualist	25% reduced Spirit
+42032	N	Escalating Mayhem		10% increased Damage for each Hazard triggered Recently, up to 50%
+42035	A	Inevitability	Chronomancer	Grants Skill: Inevitable Agony
+42036	N	Off-Balancing Retort		30% increased Parried Debuff Duration
+42045	N	Archon of the Blizzard		Gain Elemental Archon when your Energy Shield Recharge begins
+42065	N	Surging Currents		Damage Penetrates 15% Lightning Resistance / +10 to Dexterity
+42070	N	Saqawal's Guidance		20% increased Elemental Damage with Attacks / 15% increased Accuracy Rating / +10 to Dexterity
+42077	N	Essence Infusion		12% faster start of Energy Shield Recharge / +12 to Intelligence
+42078	N	The Hollowkeeper		50% reduced effect of Curses on you / 35% reduced Effect of Non-Damaging Ailments on you
+42103	N	Enduring Deflection		20% increased Evasion Rating / Prevent +3% of Damage from Deflected Hits
+42177	N	Blurred Motion		5% increased Attack Speed / 10% increased Accuracy Rating / 5% increased Dexterity
+42245	N	Efficient Inscriptions		Meta Skills have 20% increased Reservation Efficiency
+42253	A	Wisdom of the Maji	Shaman	Gain the benefits of Bonded modifiers on Runes and Idols
+42275	A	Earthbreaker	Titan	25% chance for Slam Skills you use yourself to cause an additional Aftershock
+42302	N	Split Shot		Projectiles have 75% chance for an additional Projectile when Forking
+42347	N	Chakra of Sight		20% increased Light Radius / Cannot be Blinded / 12% chance to Blind Enemies on Hit
+42354	N	Blinding Flash		20% increased Blind Effect / Blind Enemies when they Stun you
+42390	N	Overheating Blow		Gain 25% of Physical Damage as Extra Fire Damage against Heavy Stunned Enemies
+42416	M	Projectile Proximity Specialisation	Deadeye	
+42441	A	Surging Avatar	Amazon	When you Consume a Charge, Trigger Elemental Surge to gain 2 Fire Surges / When you Consume a Charge, Trigger Elemental Surge to gain 2 Cold Surges / Gain 1 fewer Lightning Surge from Triggering Elemental Surge
+42522	A	Refracted Infusion	Stormweaver	When collecting an Elemental Infusion, gain another different Elemental Infusion
+42660	N	Commanding Rage		Every five Rage also grants you 2% increased Minion Attack Speed / Every Rage also grants you 1% increased Minion Damage
+42680	K	Blackflame Covenant		Fire Spells Convert 100% of Fire Damage to Chaos Damage / Chaos Damage from Fire Spells Contributes to Flammability and Ignite Magnitudes / Ignite inflicted with Fire Spells deals Chaos Damage instead of Fire Damage
+42714	N	Thousand Cuts		Enemies you apply Incision to take 2% increased Physical Damage per Incision
+42760	N	Chakra of Stability		30% increased Stun Recovery / Regenerate 3% of maximum Life over 1 second when Stunned / +1 to Stun Threshold per Dexterity
+42761	a	Oracle	Oracle	
+42781	N	Clean Shot		15% chance to Pierce an Enemy / 15% increased Projectile Damage
+42813	N	Tides of Change		25% increased Skill Effect Duration
+42845	a	Banner Area	Tactician	Banner Skills have 16% increased Area of Effect
+42914	N	Ball and Chain		15% increased Damage with Flails / 6% increased Attack Speed with Flails
+42959	N	Low Tolerance		60% increased Magnitude of Poison you inflict on targets that are not Poisoned
+42981	N	Cruel Methods		Break 40% increased Armour / 25% increased Physical Damage
+43082	N	Acceleration		3% increased Movement Speed / 10% increased Skill Speed
+43088	N	Agonising Calamity		40% increased Chaos Damage while affected by Herald of Plague / 40% increased Physical Damage while affected by Herald of Blood
+43090	N	Electrotherapy		5% increased Skill Speed / 30% increased Electrocute Buildup
+43095	a	Skill Speed	Amazon	4% increased Skill Speed
+43128	a	Skill Speed and Area of Effect	Chronomancer	4% increased Skill Speed / 6% increased Area of Effect
+43131	a	Damage vs Low Life Enemies	Witchhunter	35% increased Damage with Hits against Enemies that are on Low Life
+43139	N	Stormbreaker		20% increased Damage for each type of Elemental Ailment on Enemy
+43250	N	Adaptive Skin		+1% to Maximum Resistances of each Elemental Damage Type you have been Hit with Recently
+43383	N	Exposed Wounds		15% increased chance to inflict Ailments / Hits Break 30% increased Armour on targets with Ailments
+43396	N	Ancestral Reach		25% increased Totem Placement speed / 50% increased Totem Placement range
+43423	N	Emboldened Avatar		50% increased Flammability Magnitude / 25% increased Freeze Buildup / 25% increased chance to Shock / 25% increased Electrocute Buildup
+43426	A	Navira's Well	Disciple of Varashta	Grants Skill: Navira's Well
+43584	N	Flare		Gain 2% of Damage as Extra Fire Damage per Endurance Charge consumed Recently
+43633	N	Energising Archon		30% increased Archon Buff duration / 20% faster start of Energy Shield Recharge while affected by an Archon Buff
+43677	N	Crippling Toxins		25% chance for Attacks to Maim on Hit against Poisoned Enemies / 25% increased Magnitude of Poison you inflict
+43711	N	Thornhide		+6% to Thorns Critical Hit Chance
+43791	N	Rallying Icon		When a Banner expires, recover 15% of the Glory required for that Banner
+43829	N	Advanced Munitions		25% increased chance to inflict Ailments with Projectiles
+43854	N	All For One		20% reduced Presence Area of Effect / 12% increased Area of Effect
+43939	N	Melting Flames		Enemies Ignited by you permanently take 1% increased Fire Damage for each second they have ever been Ignited by you, up to a maximum of 10%
+43944	N	Instability		25% chance that when Volatility on you explodes, you regain an equivalent amount of Volatility
+44005	N	Casting Cascade		15% reduced Spell Damage / 6% increased Cast Speed for each different Spell you've Cast in the last eight seconds
+44017	K	Resolute Technique		Accuracy Rating is Doubled / Never deal Critical Hits
+44293	N	Hastening Barrier		5% increased Cast Speed / 10% increased Cast Speed when on Full Life
+44299	N	Enhanced Barrier		25% increased maximum Energy Shield / 5% of Maximum Life Converted to Energy Shield
+44330	N	Coated Arms		25% increased Damage with One Handed Weapons / Attacks with One-Handed Weapons have 20% increased Chance to inflict Ailments
+44357	a	Critical Chance	Invoker	12% increased Critical Hit Chance
+44371	A	Polish That Gear	Tactician	Gain Deflection Rating equal to 20% of Armour / Gain 100% of Evasion Rating as extra Ailment Threshold
+44373	N	Wither Away		Unwithered enemies are Withered for 8 seconds when they enter your Presence / 20% increased Withered Magnitude
+44484	a	Remnant Range	Stormweaver	Remnants can be collected from 25% further away
+44527	N	Cautious Concoctions		15% increased Flask Effect Duration / 15% increased Flask Charges gained
+44566	N	Lightning Rod		30% chance for Lightning Damage with Hits to be Lucky
+44573	N	Disciplined Training		10% increased Skill Effect Duration / 10% increased Area of Effect for Attacks / Skills lose Combo 20% slower
+44605	N	Remorseless		15% increased Projectile Damage / 30% increased Stun Buildup against enemies within 2 metres / +5 to Strength and Dexterity
+44746	A	Suppressing Fire	Tactician	40% more Immobilisation buildup
+44753	N	One With Flame		50% reduced Magnitude of Ignite on you
+44756	N	Marked Agility		60% increased Mana Cost Efficiency of Marks / 4% increased Movement Speed if you've used a Mark Recently
+44765	N	Distracting Presence		10% increased Cooldown Recovery Rate / Enemies in your Presence have 10% reduced Cooldown Recovery Rate
+44836	N	Feel no Pain		20% increased Armour and Evasion Rating / 20% increased Stun Threshold
+44917	N	Self Mortification		Gain additional Stun Threshold equal to 20% of maximum Energy Shield / 20% increased Stun Threshold while on Full Life
+44952	N	Made to Last		30% increased Armour / 5% of Physical Damage prevented Recouped as Life
+44974	N	Hail		Empowered Attacks Gain 16% of Damage as Extra Cold Damage
+45013	N	Finishing Blows		60% increased Damage with Hits against Enemies that are on Low Life / 30% increased Stun Buildup against Enemies that are on Low Life
+45177	N	Strike True		20% increased Accuracy Rating / +10 to Dexterity
+45202	K	Ancestral Bond		Your Totem Limit is doubled / No Charge requirement for placing Totems / Totems reserve 75 Spirit each
+45228	a	Companion Life and Area	Spirit Walker	Companions have 10% increased Area of Effect / Companions have 15% increased maximum Life
+45244	N	Refills		Life Flasks gain 0.15 charges per Second
+45248	a	Skill Gem Quality	Gemling Legionnaire	+2% to Quality of all Skills
+45329	N	Delayed Danger		30% increased Hazard Duration / 40% increased Hazard Damage
+45363	N	Smash		20% increased Melee Damage / 40% increased Melee Damage against Heavy Stunned enemies
+45370	N	The Raging Ox		Hits against you have 30% reduced Critical Damage Bonus / 15% reduced Duration of Ailments on You / +10 to Strength
+45400	N	Mighty Trunk		Totems gain +3% to all Maximum Elemental Resistances / 20% increased Area of Effect for Skills used by Totems
+45422	N	Anger Management		+15 to Maximum Rage / 200% faster start of inherent Rage loss
+45488	N	Cross Strike		20% increased Accuracy Rating while Dual Wielding / 3% increased Movement Speed while Dual Wielding
+45599	N	Lay Siege		1% increased Damage per 1% Chance to Block
+45602	A	Navira's Oasis	Disciple of Varashta	Grants Skill: Navira's Oasis
+45612	N	Defensive Reflexes		12% increased Block chance / 5 Mana gained when you Block
+45632	N	Mind Eraser		20% increased Mana Regeneration Rate / 15% increased Mana Cost Efficiency
+45713	N	Savouring		20% increased Flask Effect Duration / 20% chance for Flasks you use to not consume Charges
+45751	N	Frightening Shield		Apply Debilitate to Enemies 30 Metres in front of you while your Shield is raised
+45777	N	Hidden Barb		20% increased chance to inflict Ailments / 20% increased Physical Damage
+45874	N	Proliferating Weeds		Fissure Skills have +1 to Limit
+45918	K	Mind Over Matter		All Damage is taken from Mana before Life / 50% less Mana Recovery Rate
+46016	a	Life	Infernalist	3% increased maximum Life
+46024	N	Sigil of Lightning		30% increased Damage with Hits against Shocked Enemies
+46060	N	Voracious		15% increased Attack Speed while Leeching
+46070	A	Primal Bounty	Spirit Walker	Gain a Primal Owl Feather every 4 seconds, up to a maximum of 3 / Expend an Owl Feather when you Dodge to trigger Primal Bounty / Grants Skill: Primal Bounty
+46071	a	Accuracy	Amazon	12% increased Accuracy Rating
+46091	A	The Fourth Teaching	Disciple of Varashta	-1 second to base Energy Shield Recharge delay / 40% more Energy Shield Recharge Rate while on Low Energy Shield
+46124	N	Arcane Remnants		Recover 3% of Maximum Mana when you collect a Remnant
+46182	N	Intense Dose		20% increased chance to inflict Ailments / 15% increased Duration of Damaging Ailments on Enemies
+46197	N	Careful Assassin		20% reduced Critical Damage Bonus / 50% increased Critical Hit Chance
+46224	N	Arcane Alchemy		Mana Flasks gain 0.1 charges per Second / +10 to Intelligence
+46296	N	Short Shot		10% reduced Projectile Speed / 20% increased Projectile Damage
+46365	N	Gigantic Following		Your Minions are Gigantic / 25% reduced Reservation Efficiency of Minion Skills
+46384	N	Wide Barrier		20% reduced Armour / 30% increased Block chance
+46454	A	Traveller's Wisdom	Pathfinder	Attribute Passive Skills can instead grant 5% increased Damage / Attribute Passive Skills can instead grant 5% increased Armour, Evasion and Energy Shield / Attribute Passive Skills can instead grant 5% increased Cost Efficiency
+46499	N	Guts		Recover 3% of maximum Life for each Endurance Charge consumed / +1 to Maximum Endurance Charges
+46522	a	Pin Buildup	Tactician	20% increased Pin Buildup
+46535	A	No Mercy	Witchhunter	Deal up to 40% more Damage to Enemies based on their missing Concentration
+46565	N	Stance Breaker		25% increased Damage with Swords
+46644	A	Beidat's Will	Infernalist	Reserves 25% of Life / +1 to Maximum Spirit per 25 Maximum Life
+46654	a	Elemental Resistances	Shaman	+3% to all Elemental Resistances
+46683	N	Inherited Strength 		Warcries have 15% chance to Empower 3 additional Attacks
+46692	N	Efficient Alchemy		20% increased Flask and Charm Charges gained / 40% increased Life and Mana Recovery from Flasks while you have an active Charm
+46696	N	Impair		25% increased Damage with One Handed Weapons / Attacks have 10% chance to Maim on Hit
+46742	K	Elemental Equilibrium		Create Lightning Infusion Remnants instead of Fire / Create Cold Infusion Remnants instead of Lightning / Create Fire Infusion Remnants instead of Cold
+46854	a	Projectile Speed	Deadeye	10% increased Projectile Speed
+46972	N	Arcane Mixtures		10% increased Cast Speed if you've used a Mana Flask Recently / Mana Flasks gain 0.1 charges per Second
+46990	a	Deadeye	Deadeye	
+47088	N	Sic 'Em		Companions deal 60% increased damage against Immobilised enemies
+47097	A	Warcaller's Bellow	Warbringer	Warcries Explode Corpses dealing 25% of their Life as Physical Damage / Ignore Warcry Cooldowns
+47184	A	Living Weapon	Smith of Kitava	Grants Skill: Manifest Weapon
+47190	a	Passive Point	Oracle	Grants 1 Passive Skill Point
+47236	a	Melee Damage	Smith of Kitava	20% increased Melee Damage
+47270	N	Inescapable Cold		40% increased Freeze Buildup / 20% increased Freeze Duration on Enemies
+47312	A	Azmeri Brew	Amazon	Life Flasks also recover Mana / Mana Flasks also recover Life
+47316	N	Goring		3% increased maximum Life / 20% increased amount of Life Leeched
+47344	a	Chaos Damage	Acolyte of Chayula	11% increased Chaos Damage
+47363	N	Colossal Weapon		12% increased Area of Effect for Attacks / +10 to Strength
+47387	N	Stormkeeper		20% increased Lightning Damage / 30% reduced effect of Shock on you / 15% increased Magnitude of Shock you inflict
+47418	N	Warding Potions		10% reduced Flask Charges used from Mana Flasks / Remove a Curse when you use a Mana Flask
+47420	N	Expendable Army		20% increased Minion Duration / Temporary Minion Skills have +2 to Limit of Minions summoned
+47441	N	Stigmata		Offerings have 30% increased Maximum Life / Recover 3% of maximum Life when you create an Offering
+47442	a	Life Flasks	Blood Mage	15% increased Life Flask Charges gained
+47514	N	Dizzying Hits		10% chance to Daze on Hit / 25% increased Critical Hit Chance against Dazed Enemies
+47560	N	Multi Shot		+24% Surpassing chance to fire an additional Projectile
+47635	N	Overload		Damage Penetrates 10% Lightning Resistance if on Low Mana / Damage Penetrates 15% Lightning Resistance
+47759	K	Whispers of Doom		You can apply an additional Curse / Double Activation Delay of Curses
+47782	N	Steady Footing		40% increased Stun Threshold / 20% increased Stun Threshold if you haven't been Stunned Recently
+47853	N	Bond of the Mamba		Gain 4% of Physical Damage as extra Chaos Damage / Companions gain 12% Damage as extra Chaos Damage
+48006	N	Devastation		15% increased Attack Area Damage / 12% increased Area of Effect for Attacks
+48014	N	Honourless		25% increased Armour if you've Hit an Enemy with a Melee Attack Recently / 50% increased Melee Damage against Immobilised Enemies
+48103	N	Forcewave		20% increased Stun Buildup / 20% increased Knockback Distance / 20% increased Physical Damage
+48198	N	Step Like Mist		4% increased Movement Speed / 15% increased Mana Regeneration Rate / +5 to Dexterity and Intelligence
+48215	N	Headshot		Projectiles have 30% increased Critical Damage Bonus against Enemies further than 6m / Projectiles have 20% increased Critical Hit Chance against Enemies further than 6m / 25% chance to inflict Daze with Hits against Enemies further than 6m
+48240	N	Quick Recovery		40% increased Stun Recovery / Regenerate 5% of maximum Life over 1 second when Stunned
+48418	N	Hefty Unit		+3 to Stun Threshold per Strength
+48524	N	Blood Transfusion		25% increased Life Regeneration rate / 25% of Spell Mana Cost Converted to Life Cost
+48537	A	Forged in Flame	Smith of Kitava	Modifiers to Maximum Fire Resistance also grant Maximum Cold and Lightning Resistance
+48551	a	Spell Critical Chance	Blood Mage	12% increased Critical Hit Chance for Spells
+48565	N	Bringer of Order		20% increased Damage / Minions deal 20% increased Damage
+48581	N	Exploit the Elements		24% increased Damage with Hits against Enemies affected by Elemental Ailments / 30% increased chance to inflict Ailments against Rare or Unique Enemies
+48617	N	Hunter		50% increased Damage against Demons / 50% increased Duration of Ailments on Beasts / 50% increased Critical Hit Chance against Humanoids / 50% increased Immobilisation buildup against Constructs
+48649	N	Insulating Hide		20% faster start of Energy Shield Recharge while Shapeshifted / +20% of Armour also applies to Elemental Damage while Shapeshifted
+48658	N	Shattering		30% increased Freeze Buildup / 20% increased Chill Duration on Enemies / 20% increased Magnitude of Chill you inflict
+48682	a	Totem Life	Warbringer	20% increased Totem Life
+48699	N	Frostwalker		40% reduced Effect of Chill on you / Gain 15% of Damage as Extra Cold Damage while on Chilled Ground
+48734	N	The Howling Primate		15% increased Presence Area of Effect / Aura Skills have 10% increased Magnitudes / +10 to Intelligence
+48774	N	Taut Flesh		20% of Physical Damage taken Recouped as Life
+48925	N	Blessing of the Moon		8% increased Skill Effect Duration per Enemy you've Frozen in the last 8 seconds, up to 40%
+48974	N	Altered Brain Chemistry		25% increased Mana Recovery from Flasks / 10% increased Mana Recovery Rate during Effect of any Mana Flask
+49049	A	Apex of the Moment	Chronomancer	Enemies in your Presence are Slowed by 20%
+49088	N	Splintering Force		Minions Break Armour equal to 3% of Physical damage dealt
+49150	N	Precise Invocations		Invocated Spells have 30% increased Critical Hit Chance
+49153	N	Comradery		30% increased Damage / Minions deal 30% increased Damage
+49165	a	Mark Effect	Deadeye	12% increased Effect of your Mark Skills
+49189	A	Storm's Recollection	Stormweaver	Remnants can be collected from 50% further away / Remnants you create reappear once, 3 seconds after being collected
+49214	N	Blood of the Wolf		15% increased amount of Life Leeched while Shapeshifted / 15% increased Life Regeneration rate while Shapeshifted / +1% to Maximum Cold Resistance while Shapeshifted
+49220	N	Flow Like Water		8% increased Attack and Cast Speed / +5 to Dexterity and Intelligence
+49340	A	Support Straps	Smith of Kitava	Body Armour grants 20% increased Strength
+49356	N	First Principle of the Hollow		20% increased Evasion Rating / 20% increased maximum Energy Shield / +5% to Cold Resistance / +5% to Lightning Resistance
+49363	K	Wildsurge Incantation		Storm and Plant Spells: / deal 50% more damage / cost 50% less / have 75% less duration
+49370	N	Morning Star		30% increased Critical Hit Chance with Flails / 20% increased Critical Damage Bonus with Flails
+49380	a	Armour Break	Warbringer	Break 25% increased Armour
+49503	a	Mana Flask Charges	Pathfinder	20% increased Mana Flask Charges gained
+49547	K	Scarred Faith		5% of Physical Damage prevented Recouped as Energy Shield per enemy Power / Energy Shield does not Recharge / You cannot Recover Energy Shield from Regeneration / You cannot Recover Energy Shield to above Armour
+49550	N	Prolonged Fury		Inherent loss of Rage is 25% slower
+49618	N	Deadly Flourish		25% increased Melee Critical Hit Chance
+49661	N	Perfectly Placed Knife		25% increased Critical Hit Chance against Bleeding Enemies / 20% chance to Aggravate Bleeding on targets you Critically Hit with Attacks
+49740	N	Shattered Crystal		60% reduced Ice Crystal Life
+49759	a	Shock Chance	Stormweaver	20% increased chance to Shock
+49769	N	Corruption Endures		7% chance to Avoid Death from Hits
+49929	N	Everlasting Bloom		30% increased Skill Effect Duration
+49984	N	Spellblade		32% increased Spell Damage while wielding a Melee Weapon / +10 to Dexterity
+50023	N	Invigorating Grandeur		Recover 1% of maximum Life per Glory consumed
+50062	N	Barrier of Venarius		20% increased maximum Energy Shield / 25% reduced Armour Break taken / Defend with 120% of Armour while not on Low Energy Shield
+50098	A	Waking Dream	Acolyte of Chayula	Grants Skill: Into the Breach
+50192	a	Life	Blood Mage	3% increased maximum Life
+50219	a	Area of Effect	Chronomancer	8% increased Area of Effect
+50239	N	Mutewind Agility		3% increased Movement Speed / +8% to Cold Resistance / +30% of Armour also applies to Cold Damage
+50253	N	Aftershocks		Slam Skills you use yourself have 30% increased Aftershock Area of Effect
+50392	N	Brute Strength		10% reduced maximum Mana / 1% increased Damage per 15 Strength
+50485	N	Zone of Control		20% increased Area of Effect of Curses / 10% increased Curse Magnitudes / Enemies you Curse are Hindered, with 15% reduced Movement Speed
+50498	N	Brain Storm		20% increased Lightning Damage / 15% increased Mana Cost Efficiency
+50562	N	Barbaric Strength		45% increased Critical Damage Bonus / 10% increased Mana Cost of Skills / +10 to Strength
+50609	N	Hard to Kill		40% increased Flask Life Recovery rate / Regenerate 0.75% of maximum Life per second
+50673	N	Avoiding Deflection		-5% to amount of Damage Prevented by Deflection / 20% increased Deflection Rating
+50687	N	Coursing Energy		40% increased Electrocute Buildup / 30% increased Shock Chance against Electrocuted Enemies
+50715	N	Frozen Limit		+1 to maximum Cold Infusions
+50795	N	Careful Aim		15% increased Accuracy Rating / 20% increased Projectile Damage
+50884	N	Primal Sundering		Damage Penetrates 12% Elemental Resistances / 8% increased Area of Effect for Attacks
+50908	N	Strength of the Deep		2% chance that if you would gain Endurance Charges, you instead gain up to maximum Endurance Charges / +1 to Maximum Endurance Charges
+50912	N	Imbibed Power		6% increased Attack Speed during any Flask Effect / 25% increased Damage during any Flask Effect
+51105	N	Spirit Bond		30% increased Totem Life / 30% increased Totem Duration
+51129	N	Pile On		30% increased effect of Fully Broken Armour
+51142	a	Mana	Lich	3% increased maximum Mana
+51169	N	Soul Bloom		15% faster start of Energy Shield Recharge
+51184	N	Raw Power		20% increased Spell Damage / +10 to Intelligence
+51213	N	Wasting		15% increased Duration of Damaging Ailments on Enemies / 30% increased Damage with Hits against Enemies affected by Ailments
+51335	N	Affliction Enforcer		40% increased Flammability Magnitude / 20% increased Freeze Buildup / 20% increased chance to Shock
+51394	N	Unimpeded		24% reduced Slowing Potency of Debuffs on You
+51446	N	Leather Bound Gauntlets		+1 to Evasion Rating per 1 Item Armour on Equipped Gloves
+51509	N	Waters of Life		Recover 2% of maximum Life when you use a Mana Flask / Mana Flasks gain 0.1 charges per Second
+51546	A	Way of the Mountain	Martial Artist	100% Surpassing chance per enemy Power to gain Mountain's Teachings on Immobilising an enemy, up to a maximum of 30 / Lose a Mountain's Teaching when you are Hit, or when you use or Sustain an Attack that benefits from Mountain's Teachings
+51602	N	Unsight		Enemies near Enemies you Mark are Blinded / Enemies you Mark cannot deal Critical Hits
+51606	N	Freedom of Movement		20% increased Evasion Rating / 10% reduced Slowing Potency of Debuffs on You / 5% reduced Movement Speed Penalty from using Skills while moving
+51690	a	Life Regeneration	Titan	Regenerate 0.5% of maximum Life per second
+51707	N	Enhanced Reflexes		20% increased Evasion Rating / Gain Deflection Rating equal to 5% of Evasion Rating / 8% increased Dexterity
+51737	a	Cooldown Recovery Rate	Witchhunter	6% increased Cooldown Recovery Rate
+51749	K	Blood Magic		You have no Mana / Skill Mana Costs Converted to Life Costs
+51820	N	Ancestral Conduits		12% increased Attack and Cast Speed if you've summoned a Totem Recently
+51850	N	Path of the Renegade		+8% to Chaos Resistance / +20% of Armour also applies to Chaos Damage
+51867	N	Finality		120% increased Damage with Hits against Enemies that are on Low Life / 5% increased Damage taken while on Low Life
+51868	N	Molten Carapace		50% increased Armour while Ignited / +2% to Maximum Fire Resistance while Ignited / 50% increased Fire Damage while Ignited
+51871	N	Immortal Thirst		15% increased maximum Energy Shield / 25% increased amount of Mana Leeched
+51891	N	Lucidity		8% of Damage is taken from Mana before Life / +15 to Intelligence
+51934	N	Invocated Efficiency		10% increased Mana Cost Efficiency / Triggered Spells deal 40% increased Spell Damage
+52068	A	Turtle Charm	Warbringer	You take 20% of damage from Blocked Hits / Maximum Block chance is 75%
+52115	N	Nurturing Nature		40% increased Mana Regeneration Rate while on Full Life
+52180	N	Trained Deflection		Prevent +6% of Damage from Deflected Hits
+52191	N	Event Horizon		53% increased Chaos Damage / Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill
+52199	N	Overexposure		30% increased Exposure Effect
+52229	N	Secrets of the Orb		Orb Skills have +1 to Limit
+52245	N	Distant Dreamer		+10% to Chaos Resistance / Gain 5% of Damage as Extra Chaos Damage / 50% reduced effect of Withered on you
+52257	N	Conductive Embrace		+10% to Lightning Resistance / +2% to Maximum Lightning Resistance if you have at least 5 Green Support Gems Socketed
+52295	a	Evasion and Energy Shield	Martial Artist	15% increased Evasion Rating / 15% increased maximum Energy Shield
+52348	N	Carved Earth		20% increased Totem Damage / 6% increased Attack and Cast Speed if you've summoned a Totem Recently
+52374	A	Unnamed Heartwood	Oracle	+1 to maximum number of Summoned Totems / Totems die 6 seconds after their Life is reduced to 0
+52392	N	Singular Purpose		5% reduced Attack Speed / 20% increased Stun Buildup / 40% increased Damage with Two Handed Weapons
+52395	M	Lucid Dreaming	Acolyte of Chayula	
+52448	A	...and Scatter Them to the Winds	Invoker	Trigger Elemental Expression on Melee Critical Hit / Grants Skill: Elemental Expression
+52568	N	Bond of the Owl		Gain 6% of Damage as Extra Cold Damage / Companions gain 12% Damage as extra Cold Damage
+52618	N	Boon of the Beast		When you Shapeshift to Human form, gain 10% increased Spell Damage per second you were Shapeshifted, up to a maximum of 80%, for 8 seconds
+52669	N	Flamekeeper		20% increased Fire Damage / 15% increased Ignite Magnitude / 30% reduced Magnitude of Ignite on you
+52684	N	Eroding Chains		Break 50% of Armour on Pinning an Enemy
+52703	A	Gore Spike	Blood Mage	1% increased Critical Damage Bonus per 50 current Life
+52764	N	Mystical Rage		Every Rage also grants 2% increased Spell Damage
+52803	N	Hale Traveller		20% increased Life Recovery from Flasks / Life Flasks gain 0.1 charges per Second
+52971	N	The Soul Meridian		Gain Deflection Rating equal to 8% of Evasion Rating / 8% faster start of Energy Shield Recharge / 10% increased Mana Cost Efficiency / 10% increased Reservation Efficiency of Minion Skills
+53030	N	Immolation		25% increased Ignite Magnitude / +10 to Strength
+53108	A	Adaptive Capability	Gemling Legionnaire	Attribute Requirements of Gems can be satisified by your highest Attribute
+53131	N	Tukohama's Brew		50% of Skill Mana costs Converted to Life Costs during any Life Flask Effect
+53150	N	Sharp Sight		5% increased Attack Speed / 30% increased Accuracy Rating against Rare or Unique Enemies
+53185	N	The Winter Owl		3% increased Evasion Rating per 10 Intelligence / Gain Accuracy Rating equal to your Intelligence / +10 to Intelligence
+53187	N	Warlord Berserker		40% reduced Presence Area of Effect / Allies in your Presence Regenerate 5 Rage per second if you have gained Rage Recently
+53265	N	Nature's Bite		20% increased Elemental Damage / 15% increased chance to inflict Ailments
+53280	a	Attack Speed	Martial Artist	4% increased Attack Speed
+53294	N	Burn Away		15% increased Fire Damage / 10% increased Ignite Magnitude / Damage Penetrates 10% Fire Resistance
+53367	N	Symbol of Defiance		Banner Skills have 30% increased Area of Effect / Banner Skills have 30% increased Duration
+53527	N	Shattering Blow		Break 50% of Armour on Heavy Stunning an Enemy
+53566	N	Run and Gun		5% reduced Movement Speed Penalty from using Skills while moving / Projectile Attacks have a 12% chance to fire two additional Projectiles while moving
+53607	N	Fortified Location		10% increased Armour and Evasion Rating per Summoned Totem in your Presence / 10% increased Attack Damage per Summoned Totem in your Presence
+53683	N	Efficient Loading		30% chance when you Reload a Crossbow to be immediate
+53762	a	Reduced Attribute Requirements	Gemling Legionnaire	Equipment and Skill Gems have 4% reduced Attribute Requirements
+53823	N	Towering Shield		25% increased Chance to Block if you've Blocked with a raised Shield Recently / 50% increased Armour, Evasion and Energy Shield from Equipped Shield
+53853	N	Backup Plan		20% increased Armour and Evasion Rating / 40% increased Evasion Rating if you have been Hit Recently / 40% increased Armour if you haven't been Hit Recently
+53910	N	Forbidden Path		5% reduced maximum Life / -10% to all Elemental Resistances / Minions Recoup 30% of Damage taken as Life / Minions Gain 20% of Elemental Damage as Extra Chaos Damage
+53921	N	Unbreaking		30% increased Stun Threshold / 30% increased Elemental Ailment Threshold
+53935	N	Briny Carapace		100% increased Stun Threshold for each time you've been Stunned Recently
+53941	N	Shimmering		10% faster start of Energy Shield Recharge / 20% increased Evasion Rating if you haven't been Hit Recently / 3% increased Movement Speed while you have Energy Shield
+54031	N	The Great Boar		+1 Life per 4 Dexterity / +1 to Stun Threshold per Dexterity / +5 to Strength
+54148	N	Smoke Inhalation		Damage Penetrates 15% Fire Resistance / 15% increased Duration of Damaging Ailments on Enemies
+54194	a	Cast Speed	Chronomancer	6% increased Cast Speed
+54289	N	Gift of the Plains		2% chance that if you would gain Power Charges, you instead gain up to / your maximum number of Power Charges / +1 to Maximum Power Charges
+54512	a	Maximum Rage	Shaman	+3 to Maximum Rage
+54640	N	Constricting		Debuffs you inflict have 5% increased Slow Magnitude / 25% increased Physical Damage
+54805	N	Hindered Capabilities		30% increased Damage with Hits against Hindered Enemies / Debuffs you inflict have 10% increased Slow Magnitude
+54814	N	Profane Commander		30% increased Presence Area of Effect / 4% increased Spirit
+54838	A	Right Where We Want Them	Tactician	Projectile Damage builds Pin / Pinned enemies cannot perform actions
+54892	a	Armour and Evasion	Tactician	15% increased Armour and Evasion Rating
+54911	N	Firestarter		80% increased Flammability Magnitude / Enemies Ignited by you have -5% to Fire Resistance
+54937	N	Vengeful Fury		Gain 5 Rage when Hit by an Enemy / Every Rage also grants 1% increased Armour
+54990	N	Bloodletting		10% chance to inflict Bleeding on Hit / 15% increased Magnitude of Bleeding you inflict
+54998	N	Protraction		20% increased Skill Effect Duration / 15% increased Duration of Damaging Ailments on Enemies
+55048	K	Pain Attunement		30% less Critical Damage Bonus when on Full Life / 30% more Critical Damage Bonus when on Low Life
+55060	N	Shrapnel		30% chance to Pierce an Enemy / Projectiles have 10% chance to Chain an additional time from terrain
+55131	N	Light on your Feet		3% increased Movement Speed / Immune to Hinder / Immune to Maim
+55135	A	Forced Outcome	Oracle	Inevitable Critical Hits
+55149	N	Pure Chaos		Gain 11% of Damage as Extra Chaos Damage
+55180	N	Relentless Fallen		3% increased Movement Speed / Minions have 20% increased Movement Speed / Minions have 8% increased Attack and Cast Speed
+55193	N	Subterfuge Mask		+1 to Evasion Rating per 1 Item Energy Shield on Equipped Helmet
+55308	N	Sling Shots		20% increased Projectile Damage / 20% increased chance to inflict Ailments with Projectiles
+55375	N	Licking Wounds		Minions have 15% increased maximum Life / 5% increased Life and Mana Regeneration Rate for each Minion in your Presence, up to a maximum of 40%
+55450	N	Rallying Form		Companions in your Presence have Onslaught while you are Shapeshifted
+55536	a	Gemling Legionnaire	Gemling Legionnaire	
+55568	N	Forthcoming		16% reduced Skill Effect Duration / 10% increased Cooldown Recovery Rate
+55582	a	Skill Gem Quality	Gemling Legionnaire	+2% to Quality of all Skills
+55611	a	Elemental Damage	Invoker	12% increased Elemental Damage
+55708	N	Electric Amplification		Damage Penetrates 18% Lightning Resistance / Gain 6% of Elemental Damage as Extra Lightning Damage
+55796	A	Predatory Instinct	Amazon	Reveal Weaknesses against Rare and Unique enemies / 50% more damage against enemies with an Open Weakness
+55817	N	Alchemical Oil		30% increased Exposure Effect
+55835	N	Exposed to the Cosmos		Damage Penetrates 18% Cold Resistance / 20% increased chance to inflict Ailments against Enemies with Exposure
+55847	N	Ice Walls		200% increased Ice Crystal Life
+56016	N	Passthrough Rounds		Projectiles Pierce enemies with Fully Broken Armour
+56063	N	Lingering Horror		23% increased Chaos Damage / 15% increased Skill Effect Duration
+56112	N	Extinguishing Exhalation		Remove Ignite when you Warcry
+56162	A	Grasping Wounds	Blood Mage	25% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead
+56237	N	Enhancing Attacks		12% increased Spell Damage for each different Non-Instant Attack you've used in the past 8 seconds
+56265	N	Throatseeker		60% increased Critical Damage Bonus / 20% reduced Critical Hit Chance
+56331	O	Choice of Life	Acolyte of Chayula	Remnants you create have 50% increased effect / Remnants can be collected from 50% further away / All Flames of Chayula that you manifest are Red
+56349	K	Chaos Inoculation		Maximum Life is 1 / Immune to Chaos Damage and Bleeding
+56366	N	Silent Shiv		5% increased Attack Speed with Daggers / 15% increased Critical Hit Chance with Daggers
+56388	N	Reinforced Rallying		+1 to maximum number of placed Banners
+56453	N	Killer Instinct		40% increased Attack Damage while on Full Life / 60% increased Attack Damage while on Low Life
+56466	N	Night's Bite		Spells Gain 12% of Damage as extra Chaos Damage
+56488	N	Glancing Deflection		10% increased Deflection Rating
+56489	A	Idolatry	Spirit Walker	Companions deal 10% increased damage per Idol in your Equipment / 2% increased Reservation Efficiency of Skills per Idol in your Equipment / -4% to all Elemental Resistances per non-Idol Augment in your Equipment
+56493	N	Agile Succession		6% increased Attack Speed / 30% increased Evasion Rating if you have Hit an Enemy Recently
+56505	a	Immobilisation Buildup	Oracle	20% increased Immobilisation buildup
+56605	K	Bulwark		Dodge Roll cannot Avoid Damage / Take 30% less Damage from Hits while Dodge Rolling
+56616	N	Desperate Times		Regenerate 1.5% of maximum Life per second while on Low Life / 40% increased Life Recovery from Flasks used when on Low Life
+56618	O	Fulminating Concoction	Pathfinder	Grants Skill: Fulminating Concoction
+56666	N	Thaumaturgic Generator		Grants Thaumaturgical Dynamism
+56714	N	Swift Flight		15% increased Projectile Speed / 20% increased Physical Damage
+56767	N	Electrifying Daze		5% chance to Daze on Hit / Gain 12% of Physical Damage as Extra Lightning Damage against Dazed Enemies
+56776	N	Cooked		60% increased Critical Damage Bonus / 25% reduced Armour, Evasion and Energy Shield
+56783	a	Area of Effect	Disciple of Varashta	8% increased Area of Effect
+56806	N	Swift Blocking		12% increased Block chance / 1% increased Movement Speed for each time you've Blocked in the past 10 seconds
+56842	a	Stun Buildup	Titan	18% increased Stun Buildup
+56857	A	Sacred Rituals	Disciple of Varashta	60% of your current Energy Shield is added to your Armour for / determining your Physical Damage Reduction from Armour
+56860	N	Resolute Reprisal		30% increased Parry Range / Your Heavy Stun buildup empties 50% faster if you've successfully Parried Recently
+56890	N	Endlessly Soaring		Shapeshift Skills have 30% increased Skill Effect Duration
+56893	N	Thicket Warding		20% chance for Charms you use to not consume Charges / Recover 5% of maximum Mana when a Charm is used
+56910	N	Battle-hardened		Hits against you have 20% reduced Critical Damage Bonus / 20% increased Armour and Evasion Rating / +5 to Strength and Dexterity
+56933	A	Druidic Champion	Shaman	Every 2 Rage also grants 1% more Spell damage
+56988	N	Electric Blood		+1% to Maximum Lightning Resistance / 50% reduced effect of Shock on you
+56997	N	Heavy Contact		Hits that Heavy Stun Enemies have Culling Strike
+56999	N	Locked On		15% increased Critical Hit Chance for Attacks / 15% increased Accuracy Rating
+57002	N	Rough Carapace		Gain Physical Thorns damage equal to 8% of maximum Life while Shapeshifted
+57047	N	Polymathy		7% increased Attributes
+57079	N	Known by All		Temporary Minion Skills have +2 to Limit of Minions summoned
+57110	N	Infused Flesh		+20 to maximum Life / 8% of Damage taken Recouped as Life
+57141	M	Brew Concoction	Pathfinder	
+57181	a	Critical Chance	Invoker	12% increased Critical Hit Chance
+57190	N	Doomsayer		Herald Skills have 25% increased Area of Effect / Herald Skills deal 30% increased Damage
+57204	N	Critical Exploit		25% increased Critical Hit Chance
+57253	O	Path of the Warrior	Pathfinder	Can Allocate Passive Skills from the Warrior's starting point / Grants 4 Passive Skill Point
+57379	N	In Your Face		40% increased Melee Damage with Hits at Close Range
+57388	N	Overwhelming Strike		15% increased Critical Hit Chance for Attacks / 20% increased Critical Damage Bonus for Attack Damage / 20% more Stun Buildup with Critical Hits
+57449	a	Area of Effect	Martial Artist	8% increased Area of Effect
+57471	N	Hunker Down		Recover 20 Life when you Block / +2% to maximum Block chance / 80% less Knockback Distance for Blocked Hits
+57513	K	Eldritch Battery		Convert 100% of maximum Energy Shield to maximum Mana / Mana Costs are Doubled
+57617	N	Shifted Strikes		30% increased Attack Damage if you have Shapeshifted to an Animal form Recently
+57785	N	Trained Turrets		25% increased Ballista Critical Damage Bonus / 20% increased Ballista Critical Hit Chance
+57805	N	Clear Space		20% increased Knockback Distance / 20% chance to Knock Enemies Back with Hits at Close Range
+57819	A	Integrated Efficiency	Gemling Legionnaire	Skills deal 20% increased Damage per Connected Red Support Gem / Skills have 6% increased Skill Speed per Connected Green Support Gem / Skills have 20% increased Critical Hit Chance per Connected Blue Support Gem
+57921	N	Wolf's Howl		30% increased Critical Hit Chance if you have Shapeshifted to an Animal form Recently
+57959	A	Coal Stoker	Smith of Kitava	Modifiers to Fire Resistance also grant Cold and Lightning Resistance at 50% of their value
+57967	N	Sturdy Mind		+30 to maximum Mana / 14% increased Mana Regeneration Rate
+58016	N	All Natural		+5% to all Elemental Resistances / 30% increased Elemental Damage
+58096	N	Lasting Incantations		20% increased Spell Damage / 15% increased Skill Effect Duration
+58149	a	Life Recovery Rate	Ritualist	10% increased Life Recovery rate
+58183	N	Blood Tearing		15% increased Magnitude of Bleeding you inflict / 25% increased Physical Damage
+58197	N	Unquenchable Iron		Gain 18% of Physical Damage as Extra Lightning Damage
+58198	N	Well of Power		20% increased Critical Damage Bonus if you've consumed a Power Charge Recently / Recover 5% of maximum Mana when you consume a Power Charge
+58215	N	Sanguimantic Rituals		Regenerate 1% of maximum Life per second / Arcane Surge grants more Life Regeneration Rate instead of Mana Regeneration Rate
+58379	O	Acidic Concoction	Pathfinder	Grants Skill: Acidic Concoction
+58397	N	Proficiency		+25 to Dexterity
+58426	N	Pocket Sand		50% increased Blind Effect
+58574	a	Reduced Mana	Ritualist	30% reduced maximum Mana
+58591	A	Enhanced Effectiveness	Gemling Legionnaire	20% less Attributes / Inherent bonuses gained from Attributes are doubled
+58646	A	Reactive Growth	Shaman	10% less Elemental Damage taken / Adapt to the highest Elemental Damage Type of each Hit you take / 10% less Damage taken of each Elemental Damage Type per matching Adaptation
+58704	A	Anvil's Weight	Warbringer	Break Armour equal to 10% of Hit Damage dealt
+58714	N	Grenadier		Grenade Skills have +1 Cooldown Use
+58747	A	Ultimate Command	Chronomancer	Grants Skill: Time Freeze
+58751	a	Energy Shield	Lich	20% increased maximum Energy Shield
+58817	N	Artillery Strike		Attack Skills have +1 to maximum number of Summoned Ballista Totems / 15% increased Area of Effect while you have a Totem
+58894	N	Dominus' Providence		+8% of Armour also applies to Elemental Damage / 10% faster start of Energy Shield Recharge / 30% reduced effect of Curses on you / Immune to Exposure
+58932	A	Eldritch Empowerment	Lich	Sacrificing Energy Shield does not interrupt Recharge / Sacrifice 5% of maximum Energy Shield when you Cast a Spell / Spells for which this Sacrifice was fully made deal 30% more Damage
+58939	N	Dispatch Foes		40% increased Critical Hit Chance if you haven't dealt a Critical Hit Recently
+59070	N	Enduring Archon		30% increased Archon Buff duration
+59208	N	Frantic Fighter		30% reduced Accuracy Rating while Surrounded / 100% increased Attack Damage while Surrounded
+59214	N	Fated End		30% increased Curse Duration / Targets Cursed by you have 50% reduced Life Regeneration Rate / Enemies you Curse cannot Recharge Energy Shield
+59263	N	Ripping Blade		25% increased Damage with Swords
+59303	N	Lucky Rabbit Foot		30% increased Damage while you have an active Charm / 6% increased Movement Speed while you have an active Charm
+59342	a	Life Leech	Blood Mage	12% increased amount of Life Leeched
+59372	A	Crushing Impacts	Titan	25% more Damage against Heavy Stunned Enemies / Your Hits are Crushing Blows
+59387	N	Infusion of Power		Gain a Power Charge when you consume an Elemental Infusion
+59433	N	Thirst for Endurance		25% chance when you gain an Endurance Charge to gain an additional Endurance Charge
+59438	N	Flow of Life		Debuffs on you expire 10% faster / 20% increased speed of Recoup Effects
+59540	A	Mountain Splitter	Titan	Every Third Slam skill that doesn't create Fissures which you use yourself causes 3 additional Aftershocks ahead and to each side of the initial area
+59541	N	Necrotised Flesh		Minions have 40% increased maximum Life / Minions have 10% reduced Life Recovery rate
+59542	O	Far Shot	Deadeye	Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach 20% after 7 metres
+59589	N	Heavy Armour		Gain Armour equal to 150% of total Strength Requirements of Equipped Boots, Gloves and Helmet
+59636	N	Open Mind		25% increased Mana Regeneration Rate
+59657	N	First Teachings of the Keeper		+5% to Fire Resistance / +5% to Chaos Resistance / Gain Deflection Rating equal to 8% of Evasion Rating / 10% faster start of Energy Shield Recharge
+59720	N	Beastial Skin		100% increased Evasion Rating from Equipped Body Armour
+59759	A	Chayula's Gift	Acolyte of Chayula	+10% to Maximum Chaos Resistance / Chaos Resistance is doubled
+59767	N	Reverberating Impact		Break 25% increased Armour / 12% increased Area of Effect for Attacks
+59781	N	Embodiment of Death		Immune to Bleeding while affected by an Archon Buff
+59822	a	Blood Mage	Blood Mage	
+59913	A	Called Shots	Deadeye	Grants Skill: Called Shots
+59938	N	Against the Elements		30% increased Elemental Ailment Threshold / 15% reduced Slowing Potency of Debuffs on You
+60014	N	Scent of Blood		3% increased Movement Speed / 20% increased Bleeding Duration / 40% chance for Attack Hits to apply Incision
+60034	N	Falcon Dive		4% increased Attack Speed / 1% increased Attack Speed per 400 Accuracy Rating, up to 20%
+60083	N	Pin and Run		30% increased Pin Buildup / 5% increased Movement Speed if you've Pinned an Enemy Recently
+60138	N	Stylebender		Hits Break 30% increased Armour on targets with Ailments / +10 to Strength / 25% increased Physical Damage
+60251	a	Chaos Damage	Acolyte of Chayula	11% increased Chaos Damage
+60269	N	Roil		10% reduced Spell Area Damage / Spell Skills have 25% increased Area of Effect
+60273	N	Hindering Obstacles		Debuffs inflicted by Hazards have 30% increased Slow Magnitude / 30% increased Hazard Immobilisation buildup
+60287	M	Implanted Gems	Gemling Legionnaire	
+60298	A	Against the Anvil	Smith of Kitava	Grants Skill: Temper Weapon
+60404	N	Perfect Opportunity		30% increased Stun Buildup / Damage with Hits is Lucky against Heavy Stunned Enemies
+60464	N	Fan the Flames		25% reduced Ignite Duration on you / 40% increased Elemental Ailment Threshold
+60619	N	Scales of the Wyvern		20% faster start of Energy Shield Recharge while Shapeshifted / 20% increased Energy Shield Recharge Rate while Shapeshifted / +1% to Maximum Lightning Resistance while Shapeshifted
+60634	A	Colossal Capacity	Titan	Carry a Chest which adds 20 Inventory Slots
+60662	a	Elemental Damage	Amazon	12% increased Elemental Damage
+60692	N	Echoing Flames		30% increased Elemental Damage if you've Ignited an Enemy Recently
+60764	N	Feathered Fletching		Increases and Reductions to Projectile Speed also apply to Damage with Bows
+60859	a	Charm Charges	Ritualist	15% increased Charm Charges gained
+60878	N	Lightning Storm		Gain 6% of Lightning damage as Extra Cold damage / 15% reduced effect of Shock on you / 15% increased Magnitude of Shock you inflict
+60913	A	Kitavan Engraving	Smith of Kitava	Body Armour grants 15% increased maximum Life
+60992	N	Nurturing Guardian		Life Recovery from your Flasks also applies to your Companions
+61026	N	Crystalline Flesh		Minions have +20% to all Elemental Resistances / Minions have +5% to all Maximum Elemental Resistances
+61027	N	Mana Blessing		+20 to maximum Mana / 20% increased Mana Regeneration Rate
+61039	A	Tantalum Alloy	Smith of Kitava	Body Armour grants +75% to Fire Resistance
+61104	N	Staggering Wounds		50% chance to Knock Back Bleeding Enemies with Hits
+61112	N	Roll and Strike		25% increased Damage with Spears / 10% increased Attack Speed with Spears
+61267	A	Mastered Darkness	Infernalist	Demonflame has no maximum
+61309	N	Redblade Discipline		+8% to Fire Resistance / 20% increased Stun Threshold / +30% of Armour also applies to Fire Damage
+61338	N	Breath of Lightning		Damage Penetrates 15% Lightning Resistance / +10 to Dexterity
+61354	N	Infernal Limit		+1 to maximum Fire Infusions
+61404	N	Equilibrium		30% increased Attack Damage if you've Cast a Spell Recently / 10% increased Cast Speed if you've Attacked Recently
+61444	N	Wasting Casts		25% increased Damage with Hits against Hindered Enemies / 15% chance to Hinder Enemies on Hit with Spells
+61461	a	Projectile Speed	Deadeye	10% increased Projectile Speed
+61586	A	Martial Master	Martial Artist	Skills can build and retain Combo regardless of Weapon Set / Gain Combo from all Attack Hits
+61601	N	True Strike		+10 to Dexterity / 20% increased Critical Hit Chance
+61703	N	Sharpened Claw		30% increased Physical Damage while Shapeshifted
+61722	a	Elemental Resistances	Shaman	+3% to all Elemental Resistances
+61741	N	Lasting Toxins		10% increased Skill Effect Duration / 40% increased Poison Duration
+61897	a	Armour and Evasion	Witchhunter	15% increased Armour and Evasion Rating
+61921	N	Storm Surge		Damage Penetrates 8% Cold Resistance / Damage Penetrates 15% Lightning Resistance
+61942	K	Lord of the Wilds		You can equip a non-Unique Sceptre while wielding a Talisman / 50% less Spirit / Non-Minion Skills have 50% less Reservation Efficiency
+61973	A	Pitiless Killer	Witchhunter	Culling Strike
+61983	A	Avatar of Evolution	Shaman	5% of Physical Damage taken as Fire Damage / 5% of Physical Damage taken as Lightning Damage / 5% of Physical Damage taken as Cold Damage / Adaptations have a duration of 5 seconds / Double Adaptation Effect
+61985	A	Heavy Snows	Stormweaver	Targets can be affected by two of your Chills at the same time / Your Chills can Slow targets by up to a maximum of 35% / 25% less Magnitude of Chill you inflict
+61991	A	Running Assault	Pathfinder	Cannot be Heavy Stunned while Sprinting / 30% less Movement Speed Penalty from using Skills while moving
+62001	N	Backstabbing		25% increased Critical Damage Bonus with Daggers
+62034	N	Prism Guard		+30% of Armour also applies to Elemental Damage
+62185	N	Rattled		+20 to maximum Mana / 50% increased Shock Duration
+62210	N	Puppet Master chance		15% increased Mana Cost Efficiency of Command Skills / +1 maximum stacks of Puppet Master
+62230	N	Patient Barrier		50% increased maximum Energy Shield / 20% slower start of Energy Shield Recharge
+62237	N	Saqawal's Talon		+5% to Cold Resistance / 25% increased Armour and Evasion Rating
+62310	N	Incendiary		60% increased Flammability Magnitude / 30% increased Damage with Hits against Burning Enemies
+62388	a	Bleed on Critical Chance	Blood Mage	15% chance to inflict Bleeding on Critical Hit
+62424	a	Critical Chance	Spirit Walker	12% increased Critical Hit Chance
+62431	N	Anticipation		Sealed Skills have 25% increased Seal gain frequency
+62439	N	Enraged Reaver		+10 to Maximum Rage while wielding an Axe
+62455	N	Bannerman		Banner Buffs linger on you for 2 seconds after you leave the Area
+62523	A	Turning of the Seasons	Shaman	Enemies in your Presence have Exposure / Gain 10% of Damage as Extra Damage of a random Element
+62609	N	Ancestral Unity		Attacks used by Totems have 4% increased Attack Speed per Summoned Totem
+62702	a	Movement Speed	Spirit Walker	2% increased Movement Speed
+62732	N	Titan's Determination		25% increased Stun Threshold / 20% increased Life Regeneration Rate while moving
+62743	A	Wild Protector	Spirit Walker	Grants Skill: Wild Protector
+62797	a	Curse Area	Lich	15% increased Area of Effect of Curses
+62803	N	Woodland Aspect		Charms applied to you have 25% increased Effect
+62804	A	Wildwood Persistence	Ritualist	10% increased Life Recovery rate per 5% missing Unreserved Life
+62887	N	Living Death		Minions have +22% to all Elemental Resistances / Minions have +3% to all Maximum Elemental Resistances
+62963	N	Flamewalker		40% reduced Magnitude of Ignite on you / Gain 15% of Damage as Extra Fire Damage while on Ignited Ground
+62984	N	Mindful Awareness		24% increased Evasion Rating / 24% increased maximum Energy Shield
+63002	a	Buff Expiry Rate	Chronomancer	Buffs on you expire 10% slower
+63031	N	Glorious Anticipation		Skills gain 1 Glory every 2 seconds for each Rare or Unique monster in your Presence
+63037	N	Sigil of Fire		30% increased Damage with Hits against Ignited Enemies
+63064	N	Mystic Stance		12% faster start of Energy Shield Recharge / 30% increased Stun Threshold while on Full Life
+63074	N	Dark Entries		+1 to Level of all Chaos Skills
+63236	A	The Soul Springs Eternal	Invoker	Meta Skills gain 35% more Energy / Meta Skills have 50% increased Reservation Efficiency
+63254	A	Stalking Panther	Amazon	Evasion Rating from Equipped Helmet, Gloves and Boots is doubled / Evasion Rating from Equipped Body Armour is halved
+63255	N	Savagery		50% increased Evasion Rating if you've consumed a Frenzy Charge Recently / +1 to Maximum Frenzy Charges
+63259	O	Motoric Implants	Gemling Legionnaire	+2 to Level of all Skills with a Dexterity requirement
+63400	N	Chakra of Elements		Gain 8% of Physical Damage as Extra Cold Damage against Shocked Enemies / Gain 8% of Physical Damage as Extra Lightning Damage against Chilled Enemies
+63401	a	Fire Resistance	Smith of Kitava	+8% to Fire Resistance
+63431	N	Leeching Toxins		30% increased Magnitude of Poison you inflict / Recover 2% of maximum Life on Killing a Poisoned Enemy
+63451	N	Cranial Impact		30% increased Stun Buildup / Gain an Endurance Charge when you Heavy Stun a Rare or Unique Enemy
+63484	a	Flammability Magnitude	Infernalist	40% increased Flammability Magnitude
+63493	a	Spirit Walker	Spirit Walker	
+63541	N	Brush Off		15% increased Armour / Prevent +15% of Damage from Deflected Critical Hits
+63579	N	Momentum		Ignore all Movement Penalties from Armour / 5% reduced Slowing Potency of Debuffs on You
+63585	N	Thunderstruck		50% increased Electrocute Buildup against Shocked Enemies / 50% increased Shock Chance against Electrocuted Enemies
+63659	N	Clever Construction		25% increased Critical Hit Chance with Traps
+63713	A	Sunder my Enemies...	Invoker	Critical Hits ignore non-negative Enemy Monster Elemental Resistances
+63739	N	Vigorous Remnants		Recover 3% of Maximum Life when you collect a Remnant
+63759	N	Stacking Toxins		Targets can be affected by +1 of your Poisons at the same time / 20% reduced Magnitude of Poison you inflict
+63830	N	Marked for Sickness		Enemies you Mark have 10% reduced Accuracy Rating / Enemies you Mark take 10% increased Damage
+63894	a	Spell Damage	Infernalist	12% increased Spell Damage
+64031	A	...and I Shall Rage	Invoker	Grants Skill: Unbound Avatar
+64046	N	Principal Infusion		30% increased Elemental Infusion duration / Remnants can be collected from 30% further away
+64050	N	Marathon Runner		12% increased Movement Speed while Sprinting
+64119	N	Rapid Reload		40% increased Crossbow Reload Speed
+64139	N	Friend to Many		Minions deal 10% increased Damage with Command Skills for each different type of Persistent Minion in your Presence
+64223	a	Energy Shield	Disciple of Varashta	20% increased maximum Energy Shield
+64239	N	Innate Rune		Adds 1 to 37 Lightning damage to Attacks
+64240	N	Battle Fever		5% increased Skill Speed / 25% increased Physical Damage
+64299	N	Bolstering Presence		Aura Skills have 12% increased Magnitudes
+64327	N	Defender's Resolve		12% increased Block chance / Your Heavy Stun buildup empties 50% faster
+64379	a	Spell Damage	Infernalist	12% increased Spell Damage
+64415	N	Shattering Daze		5% chance to Daze on Hit / Gain 12% of Physical Damage as Extra Cold Damage against Dazed Enemies
+64443	N	Impact Force		20% increased Stun Buildup / 25% increased Attack Area Damage
+64525	N	Easy Target		Your Hits cannot be Evaded by Heavy Stunned Enemies
+64543	N	Unbound Forces		40% increased Chill Duration on Enemies / 40% increased Shock Duration / 25% increased Magnitude of Chill you inflict / 25% increased Magnitude of Shock you inflict
+64591	A	Ruzhan's Trap	Disciple of Varashta	Grants Skill: Ruzhan's Trap
+64601	K	Hollow Palm Technique		Can Attack as though using a Quarterstaff while both of your hand slots are empty / Unarmed Attacks that would use an Equipped Quarterstaff's damage have: / Base Unarmed Physical damage replaced with damage based on their Skill Level / 1% more Attack Speed per 75 Item Evasion on Equipped Armour Items / +0.1% to Critical Hit Chance per 10 Item Energy Shield on Equipped Armour Items
+64650	N	Wary Dodging		Cannot be Light Stunned if you haven't been Hit Recently
+64659	N	Lasting Boons		20% reduced Slowing Potency of Debuffs on You / Buffs on you expire 10% slower
+64770	N	Morgana, the Storm Seer		+8% of Armour also applies to Elemental Damage / 10% faster start of Energy Shield Recharge / You cannot be Electrocuted / 50% reduced effect of Shock on you
+64789	a	Mana Regeneration	Stormweaver	12% increased Mana Regeneration Rate
+64851	N	Flashy Parrying		12% increased Block chance / 20% increased Parried Debuff Duration
+64962	A	Dedication to Kitava	Smith of Kitava	Body Armour grants +100% of Armour also applies to Chaos Damage
+65016	N	Intense Flames		35% increased Damage with Hits against Burning Enemies
+65023	N	Impenetrable Shell		Defend with 150% of Armour against Hits from Enemies that are further than 6m away
+65160	N	Titanic		30% increased Stun Buildup / 30% increased Stun Threshold / 5% increased Strength
+65173	A	...and Protect me from Harm	Invoker	Physical Damage Reduction from Armour is based on your combined Armour and Evasion Rating / 35% less Evasion Rating
+65193	N	Viciousness		3% increased Attack Speed per Enemy in Close Range / +10 to Dexterity
+65204	N	Overflowing Power		+2 to Maximum Power Charges
+65228	a	Attack Speed	Martial Artist	4% increased Attack Speed
+65243	N	Enveloping Presence		30% increased Presence Area of Effect / Aura Skills have 6% increased Magnitudes
+65256	N	Widespread Coverage		50% increased Hazard Area of Effect / 20% reduced Hazard Damage
+65265	N	Swift Interruption		12% increased Attack Speed if you've successfully Parried Recently / 6% increased Movement Speed if you've successfully Parried Recently
+65413	a	Spell Critical Chance	Stormweaver	12% increased Critical Hit Chance for Spells
+65468	N	Repeating Explosives		Grenades have 15% chance to activate a second time
+65518	A	Sanguine Tides	Blood Mage	Flasks do not recover Life / Gain 1 Life Flask Charge per 2% Life spent / On Hitting an Enemy while a Life Flask is at full Charges, 40% of its Charges are consumed / Gain 1% of damage as Physical damage for 5 seconds per Charge consumed this way

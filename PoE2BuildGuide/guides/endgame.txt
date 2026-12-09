@@ -1,0 +1,78 @@
+﻿; 엔드게임 요약 (PoE2 0.5 "Return of the Ancients" + 0.5.5 "Forbidden Rites" 기준) - 메모장으로 고칠 수 있습니다
+; 형식: # 제목 / - 항목 / > 회색 설명 / http 로 시작하는 줄 = 링크 / ; 무시
+; 1.0(2026-12-11)에서 엔드게임이 바뀌면 이 파일을 새로 바꾸면 됩니다.
+; 고유 명칭은 공식 한글 표기를 모르는 것이 많아 영어를 같이 적었습니다.
+
+# 한눈에 보기
+- 캠페인을 끝내면 아틀라스(Atlas, 지도 세계)에서 경로석(Waystone)으로 지도를 돌며 성장합니다.
+- 0.5부터 아틀라스 가운데에 요새(Fortress)가 있고, 방향마다 리그 메커닉 퀘스트라인(브리치·딜리리움·어비스·익스페디션·리추얼)이 배치돼 있습니다.
+- 큰 목표: 요새 진행 → 재의 중재자(Arbiter of Ash) → 15등급 지도 → 신성의 중재자(Arbiter of Divinity) 5회 처치(아틀라스 패시브 전부 해금)
+> 아틀라스 패시브는 되돌릴 수 없으니 신중하게 찍기
+
+# 1단계: 캠페인 직후
+- 지구라트(Ziggurat)의 웨이게이트(Waygate)로 첫 지도에 들어가 보스까지 돌진 → 은신처 지도 장치(Map Device) 해금
+- 도리아니(Doryani)와 패로우(Farrow)에게 말 걸어 퀘스트 시작
+- 힐다(Hilda) 야영지에서 첫 야수 계약(Beast Contract) 완료 → 포인트 1
+> 일반 지도 보스의 25%가 강력한 보스로 바뀌고, 한 등급 높은 경로석을 떨어뜨림
+
+# 2단계: 요새와 경로석 등급
+- 항상 가진 것 중 가장 높은 등급 경로석을 돌되, 목표가 없으면 보스로 바로 가기
+- 도리아니가 완료한 최고 등급보다 한 단계 낮은 경로석을 팜 → 퀘스트 구간인 6 · 11 · 14등급은 여분 사 두기
+- 요새는 퀘스트 목표까지 가장 짧은 길로:
+- 고대 관문(Ancient Gateway) → 불타는 기념비(Burning Monolith)
+- 확정 바리아로 세케마의 시련 → 3차 전직 (레벨 70 전후)
+- 동쪽 관문 Precursor Refiner, 서쪽 관문 Precursor Separator 처치 → 두 관문 열기
+- 수수께끼의 방(Enigma Chambers, 10등급 경로석 필요) → 위기의 조각(Crisis Fragment)
+- 감당되면 불타는 기념비에서 재의 중재자(Arbiter of Ash) 처치
+> 막히면 리그 메커닉으로 장비부터 맞추기
+
+# 아틀라스 패시브 포인트 얻는 곳
+- 신성의 중재자(Arbiter of Divinity) 처치 → 요새 지역 하나 자동 완료 (지역당 약 40포인트)
+- 퀘스트 보스 Kulemak · Xesht · Atziri · Bodach 등 → 각각 약 6포인트
+- 메커닉 노드 완료, 퀘스트 전용 지도
+- 초반 추천: 경로석 드롭, 감독관 서판(Overseer Tablet) 해금, 에센스, 선구자 서판(Atop the World) 등
+> 0.5.5: 강화된 신성의 중재자를 잡으면 요새의 나머지가 바로 열림
+
+# 리그 메커닉 퀘스트라인
+- 딜리리움(Delirium): 시든 버드나무(Withered Willow)에서 안개 속 보스 5마리 → 목걸이 기름부음 해금 / 이후 안개 지도 100% → 시뮬라크럼, 까마귀의 반영으로 Tangmazu
+- 어비스(Abyss): 영혼의 우물(Well of Souls) 퀘스트 → 심연 정리 → Kulemak / 화폐·Desecrated Bones·징조(Omen)
+- 브리치(Breach): 수호자의 수도원(Monastery of the Keepers) → 브리치 둥지·군락 → Xesht / 브리치 전용 장비·화폐
+- 익스페디션(Expedition): 킹스마치 폐허에서 시작 → 섬 지도들을 따라 그웨넨(Gwennen)과 보스 사냥 / 화폐·고레벨 미가공 스킬·정신 젬·경로석 상자
+- 리추얼(Ritual): 'An Audience With The King' 공물 → 무(無)의 교차점에서 연무 속의 왕 → 그 머리를 Caer Tarth 인형에 → Bodach / 고유 아이템·징조
+- 바알 사원(Vaal Temple): 바알 도시의 Architect → 사원·Atziri 방까지 길 연결 → Atziri / 바알 화폐
+> 그 메커닉 퀘스트를 하는 동안에는 같은 메커닉 서판(Tablet)은 시간만 늘어나니 빼기
+
+# 최종 보스 (피나클)
+- 재의 중재자(Arbiter of Ash): 수수께끼의 방 이후 불타는 기념비, 위기의 조각 3개(요새에서, 첫 퀘스트는 1개 이미 배치)
+- 신성의 중재자(Arbiter of Divinity): 기원의 탑(Origin Tower) 꼭대기. 여가장(Matriarch)의 기원 요람 + 족장(Patriarch)의 기원 불꽃을 기관실(Engine Room)에 → 기원의 핵(Origin Core)
+> 신성의 중재자를 총 5번 잡으면 메인 아틀라스 트리가 전부 열림
+
+# 추천 순서 (Asmodeus 가이드)
+- 1. 캠페인 끝 → 지구라트 → 힐다 첫 계약
+- 2. 요새를 수수께끼의 방까지 → 재의 중재자
+- 3. 11등급 지도에서 장비 맞추기 (지역 레벨 75 = 15등급과 장비 옵션 거의 같음)
+- 4. 도리아니 포인트, 딜리리움 1부, 어비스, 브리치
+- 5. 레벨 85+ 와 마지막 바리아 시련(4차 전직)
+- 6. 15등급 지도, 여가장·족장 전당, 신성의 중재자 → 아틀라스 패시브
+- 7. 도리아니 트리로 전당 탐색하며 신성의 중재자 5회까지 반복
+- 8. 곁가지: 리추얼, 바알 사원, 딜리리움 2부, 힐다 야수, 자도(Jado) 퀘스트, 익스페디션
+
+# 0.5.5 Forbidden Rites (현재 시즌)
+- 캠페인 모든 지역에 리추얼, 4장부터 강화된 리추얼 군집(보스 처치마다 늘어남) → 강력한 고유 아이템
+- 지도: 신성한 꽃(Sacred Bloom)을 쓰면 제한 시간 Viridian Wildwood 생성, 아즈메리 위습으로 지역 몬스터 강화(보상 증가)
+- 혼돈의 시련: 낮은 단계가 쉬워지고, 중간에 나갔다가 이어 하기 가능. 30번째 방까지 가면 큰 보상 + 시련의 대가 바로 도전
+- 어비스: 아틀라스에 협곡(Ravine)이 생기고 따라 돌면 보상 증가 + 확정 보스
+> Runes of Aldur 시즌도 같이 열려 있음
+
+# 팁
+- 떠도는 망명자(Rogue Exile)는 초반 반지·목걸이 공급원
+- 일부 아틀라스 패시브는 해당 보스를 잡아야 열림
+- 1.0(2026-12-11)에서 엔드게임이 다시 바뀔 수 있음 → 이 파일 갱신 필요
+
+# 출처
+> Asmodeus, The Ultimate Path of Exile 2 Endgame Progression Guide (Mobalytics, 2026-06-13)
+https://mobalytics.gg/poe-2/guides/endgame-progression-asmodeus
+> Endgame Changes in PoE 2 0.5 (Mobalytics)
+https://mobalytics.gg/poe-2/guides/0-5-endgame-changes
+> Path of Exile 2 0.5.5 Forbidden Rites (PCGamesN)
+https://www.pcgamesn.com/path-of-exile-2/update-forbidden-rites-league

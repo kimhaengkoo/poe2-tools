@@ -1,0 +1,450 @@
+﻿{
+  "Id": "twister-gemling-0.5.5",
+  "Name": "돌개바람 잼링 군단병",
+  "NameEn": "Twister Gemling Legionnaire",
+  "Version": "0.5.5",
+  "ClassName": "용병(Mercenary) → 잼링 군단병(Gemling Legionnaire)",
+  "Updated": "2026-11-18 정리 (가이드 2026-09~10 기준)",
+  "Summary": "소용돌이 베기(1레벨 유지)로 이동하며 3단계를 쌓고, 돌개바람을 벽·문 쪽으로 날려 튕기게 하는 빌드. 포화(Salvo) 충전이 많을수록 돌개바람 개수가 늘고, 연발 사격(Barrage)이 스킬을 반복시킴. 조련(The Taming) 반지로 모든 원소 지면 효과를 얻고, 전직 Advanced Thaumaturgy로 젬 퀄리티 추가 효과를 받는 것이 핵심.",
+  "Pros": [
+    "리그 시작부터 엔드게임까지 이어지는 강한 스타터",
+    "캠페인 필수 유니크 없음",
+    "팩을 얼려 깨뜨리는 클리어 + 좋은 단일 대상 피해",
+    "의식(Ritual) 같은 막힌 공간, 벽 근처 보스에서 특히 강함 (돌개바람이 벽에 튕김)",
+    "잼링 대체 퀄리티가 빌드 대부분을 강화"
+  ],
+  "Cons": [
+    "장비가 갖춰지기 전엔 물렁함 (회피/굴절 기준치 전까지)",
+    "버튼이 많은 빌드 (원버튼 아님)",
+    "최상위 단계는 장비·젬 퀄리티 의존도가 큼",
+    "1막은 헌트리스 버전보다 약함 (용병 시작 위치)"
+  ],
+  "Mechanics": [
+    "소용돌이 베기(Whirling Slash)는 1레벨 유지: 공격 속도 위주 무기 세트1로 빠르게 3단계를 쌓는 이동기",
+    "돌개바람(Twister): 소용돌이 베기 3단계 후 사용. 벽·문 방향으로 쏘면 계속 튕기며 다단히트",
+    "포화(Salvo) 보조: 충전이 많을수록 돌개바람이 더 많이 생성",
+    "연발 사격(Barrage): 다음 스킬을 반복 발동 → 돌개바람/얼음촉 화살과 연계",
+    "얼음촉 화살(Ice-Tipped Arrows): 돌개바람 피해를 냉기로 바꿔 빙결·냉각 지면 유발",
+    "조련(The Taming): 투사체가 모든 원소 지면 효과를 받은 것처럼 강화 → 돌개바람 상시 최대 피해",
+    "Advanced Thaumaturgy: 젬 퀄리티가 장착 스킬에 추가 효과를 부여 (잼링 핵심)"
+  ],
+  "Ascendancy": [
+    {
+      "Order": 1,
+      "Name": "미덕의 정수 (Essence of Virtue)",
+      "Effect": "스킬 미덕의 방벽(Virtuous Barrier) 획득",
+      "Note": "캠페인 첫 전직"
+    },
+    {
+      "Order": 2,
+      "Name": "이식된 젬 (Implanted Gems) → 운동 이식물 (Motoric Implants)",
+      "Effect": "민첩 요구 스킬 레벨 +2",
+      "Note": "캠페인 중 임시로 돌개바람 레벨 확보"
+    },
+    {
+      "Order": 3,
+      "Name": "고급 마석학 (Advanced Thaumaturgy)",
+      "Effect": "젬 퀄리티가 장착 스킬에 추가 효과 부여",
+      "Note": "젬 퀄리티를 올린 뒤 운동 이식물을 이걸로 교체 (가장 중요)"
+    },
+    {
+      "Order": 4,
+      "Name": "보석 박힘 (Gem Studded)",
+      "Effect": "가장 많은 보조 젬 색마다: 빨강=받는 치명타 추가 피해 없음, 파랑=스킬 비용 30% 감소, 초록=스킬 사용 중 이동 속도 감소 40% 완화",
+      "Note": "보조 젬 색 균형 맞추기"
+    },
+    {
+      "Order": 5,
+      "Name": "통합된 효율 (Integrated Efficiency)",
+      "Effect": "",
+      "Note": "남는 포인트 (가이드 기준)"
+    }
+  ],
+  "Passives": {
+    "Points": "메인 트리 123 / 무기 세트1 20 / 무기 세트2 20 (무기 세트 포인트 최대 24)",
+    "Keys": [
+      {
+        "Name": "죽음의 춤 (Dance with Death)",
+        "Type": "키스톤",
+        "Note": "무기 세트1의 보조 손이 비어 있어야 함. 세트1의 연발 사격 강화"
+      },
+      {
+        "Name": "지속되는 맹공 (Prolonged Assault)",
+        "Type": "주요 노드",
+        "Note": "초반 공격 피해 + 돌개바람 지속시간"
+      },
+      {
+        "Name": "투석 (Catapult)",
+        "Type": "주요 노드",
+        "Note": "투사체 속도 → 클리어·단일 피해 모두 상승"
+      },
+      {
+        "Name": "우박 (Hail) 및 주변 냉기 노드",
+        "Type": "주요 노드",
+        "Note": "피해의 일부를 냉기로 추가 + 동결 축적"
+      },
+      {
+        "Name": "회피 / 튕겨내기(Deflection) 군집",
+        "Type": "방어",
+        "Note": "방어는 회피·튕겨내기 먼저, 그다음 생존력"
+      },
+      {
+        "Name": "무기 세트 패시브",
+        "Type": "무기 세트",
+        "Note": "세트1 = 공격 속도, 세트2 = 돌개바람 피해 / 투사체 / 지속시간"
+      },
+      {
+        "Name": "강화된 육체 / 마석학 발전기 / 모범 (Augmented Flesh / Thaumaturgic Generator / Paragon)",
+        "Type": "기름부음(Anoint)",
+        "Note": "서로 바꿔 써도 됨. 2번의 기름부음 + 과대망상(Megalomaniac)으로 3개 조합 (nicktew)"
+      }
+    ],
+    "Notes": [
+      "능력치(힘/민첩/지능)는 보조 젬·스킬 요구치만큼만",
+      "트리 전체 배치는 아래 PoB/플래너 링크를 열어 확인 (게임 내 트리와 같이 보면 편함)"
+    ],
+    "Links": [
+      {
+        "Title": "PoB - Kevlar Peterson 엔드게임 (poe.ninja)",
+        "Url": "https://poe.ninja/poe2/pob/23dfe"
+      },
+      {
+        "Title": "PoB - Duy Nguyễn 최종 (poe.ninja)",
+        "Url": "https://poe.ninja/poe2/pob/25db1"
+      },
+      {
+        "Title": "PoB - NuuPeach (pobb.in)",
+        "Url": "https://pobb.in/w70aFlSM_WgV"
+      },
+      {
+        "Title": "Maxroll 플래너 - NuuPeach",
+        "Url": "https://maxroll.gg/poe2/planner/1gbuej0t"
+      }
+    ]
+  },
+  "Skills": [
+    {
+      "Skill": "Twister",
+      "LevelMode": "최대",
+      "Set": "2",
+      "Supports": [
+        "Elemental Armament II",
+        "Salvo",
+        "Prolonged Duration II",
+        "Projectile Acceleration",
+        "Retreat"
+      ],
+      "Note": "주력 스킬. 소용돌이 베기 3단계 후 사용"
+    },
+    {
+      "Skill": "Whirling Slash",
+      "LevelMode": "고정",
+      "Level": 1,
+      "Set": "1",
+      "Supports": [
+        "Rage",
+        "Rapid Attacks",
+        "Knockback",
+        "Blazing Critical",
+        "Rigwald's Ferocity"
+      ],
+      "Note": "1레벨 유지(레벨 올리지 않음). 이동 + 단계 쌓기"
+    },
+    {
+      "Skill": "Barrage",
+      "LevelMode": "최대",
+      "Set": "1",
+      "Supports": [
+        "Rapid Casting",
+        "Heightened Charges",
+        "Perpetual Charge",
+        "Cooldown Recovery",
+        "Prolonged Duration"
+      ],
+      "Note": "다음 스킬 반복. 큰 무리 정리·단일 대상"
+    },
+    {
+      "Skill": "Ice-Tipped Arrows",
+      "LevelMode": "최대",
+      "Set": "2",
+      "Supports": [
+        "Elemental Armament",
+        "Elemental Focus",
+        "Cooldown Recovery",
+        "Retreat",
+        "Deliberation"
+      ],
+      "Note": "돌개바람 전에 사용 → 냉기 변환, 빙결·냉각 지면"
+    },
+    {
+      "Skill": "Freezing Mark",
+      "LevelMode": "최대",
+      "Set": "1",
+      "Supports": [
+        "Prolonged Duration",
+        "Charged Mark",
+        "Efficiency"
+      ],
+      "Note": "빙결 축적 + 냉기 피해. 보스 시작 시"
+    },
+    {
+      "Skill": "Combat Frenzy",
+      "LevelMode": "최대",
+      "Set": "공통",
+      "Supports": [
+        "Charge Profusion",
+        "Precision"
+      ],
+      "Note": "격분 충전 유지 → 포화 충전"
+    },
+    {
+      "Skill": "Ghost Dance",
+      "LevelMode": "최대",
+      "Set": "공통",
+      "Supports": [
+        "Cooldown Recovery"
+      ],
+      "Note": "방어 버프"
+    },
+    {
+      "Skill": "Tame Beast",
+      "LevelMode": "최대",
+      "Set": "2",
+      "Supports": [],
+      "Note": "파괴의 경야(신발) 착용 후에는 Charge Regulation으로 교체"
+    },
+    {
+      "Skill": "War Banner",
+      "LevelMode": "최대",
+      "Set": "공통",
+      "Supports": [
+        "Prolonged Duration"
+      ],
+      "Note": "첫 정신력(Spirit) 젬. 주로 보스전"
+    },
+    {
+      "Skill": "Sniper's Mark",
+      "LevelMode": "최대",
+      "Set": "선택",
+      "Supports": [],
+      "Note": "후반 변형(snoobae85)에서 보스 시작 시 직접 시전"
+    },
+    {
+      "Skill": "Fangs of Frost",
+      "LevelMode": "최대",
+      "Set": "1",
+      "Supports": [
+        "Ice Bite"
+      ],
+      "Note": "선택. 긴 보스전에서 원소 지면 만들기 (조련 전)"
+    }
+  ],
+  "Gear": [
+    {
+      "Slot": "반지",
+      "Unique": "The Taming",
+      "Tier": "핵심",
+      "Stats": "",
+      "Note": "모든 원소 지면 효과 → 돌개바람 핵심. 초반 엔드게임 최우선. Azmerian Ranges 지도에서 Berek's Grip·Pass·Respite 3개로 제작 가능 (3개 구매가 완성품의 약 절반 가격, Travic)"
+    },
+    {
+      "Slot": "무기 세트1 창",
+      "Unique": "Skysliver",
+      "Tier": "추천",
+      "Stats": "공격 속도 높은 것 (예: 공속 30% 증가)",
+      "Note": "소용돌이 베기용. 세트1은 보조 손 비움(Dance with Death)"
+    },
+    {
+      "Slot": "무기 세트2 셉터",
+      "Unique": "Guiding Palm",
+      "Tier": "추천",
+      "Stats": "",
+      "Note": "GuyThatDies 가이드는 'of the Eye' 변형 사용 → 거래소에서 변형 확인"
+    },
+    {
+      "Slot": "신발",
+      "Unique": "Wake of Destruction",
+      "Tier": "추천",
+      "Stats": "",
+      "Note": "착용 시 짐승 길들이기 → Charge Regulation 교체 (GuyThatDies). 없으면 레어 신발"
+    },
+    {
+      "Slot": "몸통",
+      "Unique": "Morior Invictus",
+      "Tier": "후반",
+      "Stats": "",
+      "Note": "후반 변형 공통 (장착 젬 수 기반 방어)"
+    },
+    {
+      "Slot": "허리띠",
+      "Unique": "Headhunter",
+      "Tier": "후반",
+      "Stats": "",
+      "Note": "초반엔 무거운 허리띠(저항/생명력) → 헤드헌터"
+    },
+    {
+      "Slot": "무기 세트2 창",
+      "Unique": "The Ordained",
+      "Tier": "후반",
+      "Stats": "",
+      "Note": "비싼 후반 창 (animeprincess)"
+    },
+    {
+      "Slot": "허리띠(대안)",
+      "Unique": "Darkness Enthroned",
+      "Tier": "선택",
+      "Stats": "",
+      "Note": "헤드헌터 대신 쓰는 구성도 있음 (AlexL1m PoB)"
+    },
+    {
+      "Slot": "호신부",
+      "Unique": "Rite of Passage",
+      "Tier": "선택",
+      "Stats": "",
+      "Note": "여러 엔드게임 PoB에서 사용"
+    },
+    {
+      "Slot": "호신부",
+      "Unique": "Beira's Anguish",
+      "Tier": "선택",
+      "Stats": "",
+      "Note": "RNGenius PoB 등에서 사용"
+    },
+    {
+      "Slot": "플라스크",
+      "Unique": "Lavianga's Spirits",
+      "Tier": "선택",
+      "Stats": "",
+      "Note": "초반/상황에 따른 선택"
+    },
+    {
+      "Slot": "주얼",
+      "Unique": "Split Personality",
+      "Tier": "선택",
+      "Stats": "",
+      "Note": "일부 PoB에서 사용"
+    },
+    {
+      "Slot": "허리띠(사치)",
+      "Unique": "Mageblood",
+      "Tier": "사치",
+      "Stats": "",
+      "Note": "최상위 사치품"
+    },
+    {
+      "Slot": "셉터(사치)",
+      "Unique": "Sacred Flame",
+      "Tier": "사치",
+      "Stats": "",
+      "Note": "사치품"
+    },
+    {
+      "Slot": "무기 세트2 창",
+      "Unique": "",
+      "Tier": "레어",
+      "Stats": "비행 창(Flying Spear): 기본 피해 높은 것, 물리/냉기 우선. 추가 물리 > 물리 피해 % > 추가 원소 > 투사체 스킬 레벨",
+      "Note": "명을 받은 자(The Ordained) 전까지"
+    },
+    {
+      "Slot": "장갑",
+      "Unique": "",
+      "Tier": "레어",
+      "Stats": "공격 추가 피해 / 공격 속도 > 저항",
+      "Note": ""
+    },
+    {
+      "Slot": "헬멧",
+      "Unique": "",
+      "Tier": "레어",
+      "Stats": "에너지 보호막 > 저항 / 희귀도",
+      "Note": ""
+    },
+    {
+      "Slot": "몸통",
+      "Unique": "",
+      "Tier": "레어",
+      "Stats": "회피 > 저항 / 굴절",
+      "Note": "모리오르 인빅투스 전까지"
+    },
+    {
+      "Slot": "아뮬렛",
+      "Unique": "",
+      "Tier": "레어",
+      "Stats": "+투사체 스킬 레벨 > 에너지 보호막 / 전체 방어 / 저항 / 희귀도",
+      "Note": ""
+    },
+    {
+      "Slot": "반지",
+      "Unique": "",
+      "Tier": "레어",
+      "Stats": "추가 피해 > 저항 / 희귀도",
+      "Note": "조련 반대쪽 반지"
+    },
+    {
+      "Slot": "신발",
+      "Unique": "",
+      "Tier": "레어",
+      "Stats": "이동 속도 > 생명력 > 저항",
+      "Note": ""
+    },
+    {
+      "Slot": "주얼",
+      "Unique": "",
+      "Tier": "레어",
+      "Stats": "오래된 에메랄드(Time-Lost Emerald)",
+      "Note": "후반 변형. 댓글 기준 500~700+ 디바인 → 시세 조회 안 함"
+    }
+  ],
+  "RotationClear": [
+    "얼음촉 화살 켜 두기",
+    "소용돌이 베기 2~3회로 이동하며 단계 쌓기",
+    "돌개바람을 벽·문 방향으로 사용",
+    "큰 무리는 연발 사격 → 돌개바람"
+  ],
+  "RotationBoss": [
+    "동결의 징표 (후반: 저격수의 징표 직접 시전)",
+    "얼음촉 화살 → 연발 사격",
+    "소용돌이 베기 3회",
+    "전쟁 깃발",
+    "돌개바람을 보스와 근처 벽 사이로",
+    "긴 전투: 패리 → 서리의 송곳니로 원소 지면 만들기 (조련 전)"
+  ],
+  "Leveling": [
+    "[무기 세트] 세트1 = 가장 빠른 창 + 보조 손 비움 / 세트2 = 피해 높은 창 + 방패 → 1막 이후 셉터",
+    "[1막] 소용돌이 베기(격노 I, 빠른 공격 I) + 돌개바람 4레벨(퇴각 I, 원소 병기). 1막 보스는 서리의 송곳니(냉각 지면)",
+    "[정신력] 첫 정신력 젬은 전쟁 깃발(지속시간 연장)",
+    "[연발 사격] 5레벨부터 (빠른 시전, 지속시간 연장)",
+    "[2막] 얼음촉 화살 (연발 사격 다음)",
+    "[3막] 짐승 길들이기. 포화(Salvo) 획득 후 서리 연결부 대신 사용, 쓸 만한 동료를 얻으면 투사체 가속 II",
+    "[22레벨] 동결의 징표 (짐승 길들이기와 같이)",
+    "[전직] 캠페인: Essence of Virtue + Motoric Implants(임시) → 젬 퀄리티 확보 후 Advanced Thaumaturgy로 교체",
+    "[장비] 3막부터 저항·생명력 챙기기. 하늘의 편린(Skysliver)을 구하면 세트1 무기로 계속 사용",
+    "[퀘스트 보상] 영구 보상: 냉기·번개·화염 저항, 최대 생명력, 스킬 포인트, 4막 시험 저항 전부"
+  ],
+  "Sources": [
+    {
+      "Title": "animeprincess - [0.5.5] TWISTER GEMLING Legionnaire 종합 가이드",
+      "Url": "https://mobalytics.gg/poe-2/builds/animeprincess-twister-gemling-league-starter"
+    },
+    {
+      "Title": "snoobae85 - [0.5.5] Twister Gemling Legionnaire (엔드게임)",
+      "Url": "https://mobalytics.gg/poe-2/builds/twister-gemling-legionnaire"
+    },
+    {
+      "Title": "GuyThatDies - [0.5.5] Gemling Twisters (젬 구성)",
+      "Url": "https://mobalytics.gg/poe-2/builds/gemling-twisters-guythatdies"
+    },
+    {
+      "Title": "Travic - 0.5.5 Whirling Slash Twister Gemling (저예산)",
+      "Url": "https://mobalytics.gg/poe-2/profile/travic/builds/poe-2-0-55-whirling-slash-twister-gemling-blast-through-all-content"
+    },
+    {
+      "Title": "nicktew - 0.5.5 Best Twister Gemling",
+      "Url": "https://mobalytics.gg/poe-2/builds/best-0-5-twister-gemling-very-broken"
+    },
+    {
+      "Title": "Mobalytics - 잼링 군단병 전직 노드",
+      "Url": "https://mobalytics.gg/poe-2/guides/gemling-legionnaire"
+    }
+  ]
+}

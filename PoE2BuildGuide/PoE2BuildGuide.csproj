@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3A9F1C64-8E2B-4D71-B5C0-6E4D2A7F8B21}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>PoE2BuildGuide</RootNamespace>
+    <AssemblyName>PoE2BuildGuide</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <LangVersion>5</LangVersion>
+    <FileAlignment>512</FileAlignment>
+    <StartupObject>PoE2BuildGuide.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="src\App.cs" />
+    <Compile Include="src\BuildData.cs" />
+    <Compile Include="src\Campaign.cs" />
+    <Compile Include="src\DataUpdater.cs" />
+    <Compile Include="src\GameData.cs" />
+    <Compile Include="src\GemData.cs" />
+    <Compile Include="src\ImportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="src\GuideForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="src\Native.cs" />
+    <Compile Include="src\PobImporter.cs" />
+    <Compile Include="src\PriceService.cs" />
+    <Compile Include="src\Settings.cs" />
+    <Compile Include="src\TradeApi.cs" />
+    <Compile Include="src\TreeCanvas.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="src\TreeData.cs" />
+    <Compile Include="src\TreeGeo.cs" />
+    <Compile Include="src\TreeKo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- 빌드할 때 data, builds, guides 폴더를 exe 옆(bin\Debug)으로 복사 -->
+    <None Include="data\**\*.*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="builds\**\*.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="guides\**\*.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,958 @@
+Ice Nova	A	1	20
+Leap Slam	A	7	20
+Molten Crash	A	0	20
+Shield Charge	A	3	20
+Detonate Dead	A	7	20
+Volatile Dead	A	0	20
+Fire Attunement	S	1	1
+Rapid Attacks I	S	1	1
+Rapid Attacks II	S	4	1
+Rapid Attacks III	S	5	1
+Multishot I	S	1	1
+Multishot II	S	2	1
+Nova Projectiles I	S	2	1
+Projectile Acceleration I	S	1	1
+Projectile Acceleration II	S	4	1
+Projectile Acceleration III	S	5	1
+Cold Attunement	S	1	1
+Heightened Accuracy I	S	1	1
+Heightened Accuracy II	S	3	1
+Magnified Area I	S	1	1
+Magnified Area II	S	3	1
+Lightning Attunement	S	1	1
+Raise Zombie	A	5	20
+Efficiency I	S	1	1
+Efficiency II	S	4	1
+Supercritical	S	3	1
+Knockback	S	3	1
+Life Leech I	S	2	1
+Life Leech II	S	3	1
+Life Leech III	S	5	1
+Mana Leech	S	2	1
+Oisin's Oath	S	0	1
+Chaos Attunement	S	3	1
+Flicker Strike	A	13	20
+Spark	A	1	20
+Pierce I	S	1	1
+Pierce II	S	3	1
+Pierce III	S	5	1
+Spectre: {0}	A	0	20
+Frost Wall	A	9	20
+Enervating Nova	A	0	20
+Heavy Swing	S	4	1
+Rapid Casting I	S	1	1
+Rapid Casting II	S	4	1
+Rapid Casting III	S	5	1
+Temporal Chains	A	7	20
+Enfeeble	A	3	20
+Sniper's Mark	A	7	20
+Despair	A	9	20
+Lightning Warp	A	9	20
+His Vile Intrusion	A	0	20
+Armour Breaker	A	3	20
+Rain of Arrows	A	9	20
+Concentrated Area	S	1	1
+Bloodlust	S	0	1
+Firestorm	A	11	20
+Falling Thunder	A	1	20
+Power Siphon	A	0	20
+Lightning Arrow	A	1	20
+Discipline	A	0	20
+Shockwave Totem	A	3	20
+Blind I	S	2	1
+Blind II	S	5	1
+Valako's Charge	A	0	20
+Arc	A	5	20
+Arctic Armour	A	4	20
+Fire Penetration I	S	2	1
+Fire Penetration II	S	5	1
+Cold Penetration	S	2	1
+Lightning Penetration	S	2	1
+Chain I	S	1	1
+Chain II	S	2	1
+Chain III	S	5	1
+Fork	S	3	1
+Elemental Weakness	A	7	20
+Incinerate	A	9	20
+Spell Echo	S	2	1
+Elemental Army	S	1	1
+Projectile Deceleration I	S	1	1
+Projectile Deceleration II	S	3	1
+Vilenta's Propulsion	S	0	1
+Purity of Fire	A	0	20
+Purity of Ice	A	0	20
+Purity of Lightning	A	0	20
+Impurity	A	0	20
+Flameblast	A	13	20
+Barrage	A	5	20
+Ball Lightning	A	11	20
+Bone Offering	A	11	20
+Herald of Ash	A	4	20
+Herald of Ice	A	4	20
+Herald of Thunder	A	4	20
+Blasphemy	A	8	20
+Infernal Cry	A	3	20
+Ice Bite I	S	1	1
+Ice Bite II	S	3	1
+Bhatair's Vengeance	S	0	1
+Freeze	S	2	1
+Shock	S	1	1
+Shattering Spite	A	0	20
+Righteous Descent	A	0	20
+Rolling Magma	A	3	20
+Frost Bomb	A	1	20
+Orb of Storms	A	3	20
+Earthquake	A	1	20
+Contagion	A	1	20
+Wither	A	0	20
+Essence Drain	A	3	20
+Controlled Destruction	S	1	1
+Sunder	A	9	20
+Frostbolt	A	5	20
+Elemental Focus	S	3	1
+Skeletal Sniper	A	0	20
+Skeletal Reaver	A	9	20
+Skeletal Brute	A	13	20
+Skeletal Frost Mage	A	5	20
+Skeletal Storm Mage	A	11	20
+Skeletal Arsonist	A	3	20
+Skeletal Cleric	A	13	20
+Azmerian Wolf	A	0	20
+Mist Raven	A	0	20
+Spiraling Conspiracy	A	0	20
+Wildfire	S	2	1
+Bleed I	S	1	1
+Bleed II	S	3	1
+Bleed III	S	5	1
+Bleed IV	S	5	1
+Poison I	S	1	1
+Poison II	S	3	1
+Poison III	S	5	1
+Maim	S	2	1
+Immolate	S	3	1
+Lasting Shock	S	2	1
+Brutality I	S	1	1
+Brutality II	S	2	1
+Brutality III	S	5	1
+Momentum	S	2	1
+Arcane Surge	S	1	1
+Vulnerability	A	7	20
+Withering Touch	S	1	1
+Soulrend	A	0	20
+Expand	S	5	1
+Unleash	S	1	1
+Zarokh's Revolt	S	0	1
+Close Combat I	S	3	1
+Close Combat II	S	5	1
+Rage I	S	1	1
+Rage II	S	4	1
+Rage III	S	5	1
+Plague Bearer	A	4	20
+Feeding Frenzy I	S	3	1
+Feeding Frenzy II	S	4	1
+Meat Shield I	S	1	1
+Meat Shield II	S	3	1
+Brutus' Brain	S	0	1
+Infernal Legion I	S	2	1
+Infernal Legion II	S	5	1
+Infernal Legion III	S	0	1
+Siege Ballista	A	9	20
+Second Wind I	S	2	1
+Second Wind II	S	4	1
+Second Wind III	S	5	1
+Seismic Cry	A	11	20
+Earthshatter	A	7	20
+Sigil of Power	A	0	20
+Rite of Restoration	A	0	20
+Flame Wall	A	1	20
+Impending Doom	S	1	1
+Hexblast	A	11	20
+Exsanguinate	A	0	20
+Reap	A	0	20
+Lifetap	S	2	1
+Atalui's Bloodletting	S	0	1
+Behead I	S	2	1
+Behead II	S	3	1
+Einhar's Beastrite	S	0	1
+Execute I	S	1	1
+Execute II	S	4	1
+Execute III	S	5	1
+Boneshatter	A	1	20
+Eye of Winter	A	13	20
+Tornado	A	11	20
+Overcharge	S	4	1
+Lightning Conduit	A	13	20
+Galvanic Field	A	0	20
+Volcanic Fissure	A	7	20
+Rapid Assault	A	5	20
+Disengage	A	1	20
+Blood Hunt	A	7	20
+Whirling Slash	A	1	20
+Spearfield	A	5	20
+Lightning Spear	A	3	20
+Glacial Lance	A	7	20
+Whirling Assault	A	11	20
+Rolling Slam	A	1	20
+Escape Shot	A	1	20
+Supercharged Slam	A	11	20
+Wind Blast	A	3	20
+Wave of Frost	A	7	20
+Ice Strike	A	5	20
+Jagged Ground I	S	2	1
+Jagged Ground II	S	5	1
+Inexorable Critical I	S	3	1
+Inexorable Critical II	S	4	1
+Ruthless	S	0	1
+Compressed Duration I	S	1	1
+Compressed Duration II	S	3	1
+Fist of War I	S	1	1
+Fist of War II	S	3	1
+Fist of War III	S	5	1
+Prolonged Duration I	S	1	1
+Prolonged Duration II	S	3	1
+Impact Shockwave	S	1	1
+Hex Bloom	S	3	1
+Glacial Cascade	A	1	20
+Comet	A	11	20
+Consecrate	A	0	20
+Artillery Ballista	A	7	20
+Mana Tempest	A	7	20
+Killing Palm	A	1	20
+Crushing Fear	A	0	20
+Shattering Palm	A	11	20
+Volcano	A	1	20
+Wolf Pack	A	8	20
+Cackling Companions	A	0	20
+Frost Nexus	S	2	1
+Spiral Volley	A	13	20
+Maul	A	0	20
+Rend	A	0	20
+Pounce	A	3	20
+Lightning Bolt	A	0	20
+Rampage	A	11	20
+Shock Siphon	S	0	1
+Shock Conduction	S	2	1
+Shock Conduction II	S	0	1
+Deep Freeze	S	1	1
+Thunderstorm	A	5	20
+Ignite I	S	1	1
+Ignite II	S	3	1
+Ignite III	S	5	1
+Searing Flame I	S	3	1
+Searing Flame II	S	4	1
+Eternal Flame I	S	1	1
+Eternal Flame II	S	3	1
+Eternal Flame III	S	4	1
+Essence Harvest	S	3	1
+Furious Slam	A	1	20
+Ferocious Roar	A	7	20
+Cast on Elemental Ailment	A	14	20
+Cast on Melee Kill	A	0	1
+Cast on Critical	A	14	20
+Exploit Weakness	S	2	1
+Barrier Invocation	A	8	20
+Cast on Dodge	A	14	20
+Cast on Melee Stun	A	0	1
+Enraged Warcry I	S	4	1
+Enraged Warcry II	S	5	1
+Lingering Illusion	A	8	20
+Ghost Dance	A	4	20
+Ancestral Warrior Totem	A	13	20
+Spell Totem	A	7	20
+Explosive Grenade	A	1	20
+Flash Grenade	A	3	20
+Oil Grenade	A	9	20
+Gas Grenade	A	5	20
+Voltaic Grenade	A	7	20
+Pain Offering	A	5	20
+Tempest Flurry	A	5	20
+Staggering Palm	A	3	20
+Charged Staff	A	9	20
+Siphoning Strike	A	7	20
+Tempest Bell	A	3	20
+Chaos Bolt	A	0	20
+Coiling Bolts	A	0	20
+Frozen Locus	A	1	20
+Bonestorm	A	5	20
+Bone Cage	A	3	20
+Neural Overload	S	3	1
+Pinpoint Critical	S	2	1
+Perpetual Charge	S	1	1
+Corrosion	S	1	1
+Unearth	A	1	20
+Detonating Arrow	A	9	20
+Poisonburst Arrow	A	1	20
+Firebolt	A	0	20
+Toxic Growth	A	5	20
+Stormcaller Arrow	A	3	20
+Phantasmal Arrow	A	0	20
+Lightning Rod	A	1	20
+Snipe	A	3	20
+Gas Arrow	A	7	20
+Solar Orb	A	0	20
+Fireball	A	3	20
+Electrocuting Arrow	A	5	20
+Snap	A	5	20
+Perfect Strike	A	5	20
+Raise Shield	A	0	1
+Resonating Shield	A	5	20
+Mana Remnants	A	4	20
+Sanguine Revelry	A	0	20
+Magma Barrier	A	4	20
+Freezing Shards	A	0	20
+Vine Arrow	A	3	20
+Rhoa Mount	A	14	20
+Bursting Plague	S	2	1
+Decompose	A	0	20
+Fortress I	S	1	1
+Fortress II	S	3	1
+Ahn's Citadel	S	0	1
+Frostfire	S	3	1
+Stormfire	S	3	1
+Overabundance I	S	1	1
+Overabundance II	S	4	1
+Electrocute	S	2	1
+Eonyr's Thunder	S	0	1
+Raging Spirits	A	4	20
+Wind Wave	S	0	1
+Biting Frost I	S	3	1
+Biting Frost II	S	5	1
+Elemental Discharge	S	3	1
+Hourglass	S	1	1
+Fiery Death	S	2	1
+Twister	A	1	20
+Detonate Minion	A	0	1
+Explosive Spear	A	1	20
+Thunderous Leap	A	9	20
+Wind Dancer	A	4	20
+Deadly Herald	S	3	1
+Mana Flare	S	2	1
+Lockdown	S	0	1
+Stun I	S	2	1
+Stun II	S	4	1
+Stun III	S	5	1
+Mobility	S	3	1
+Pin I	S	1	1
+Pin II	S	2	1
+Pin III	S	5	1
+Ambush	S	1	1
+Profane Ritual	A	7	20
+Soul Offering	A	13	20
+Dark Effigy	A	9	20
+Bounty I	S	2	1
+Bounty II	S	4	1
+Mana Bounty	S	0	1
+Life Bounty	S	0	1
+Skeletal Warrior	A	0	20
+Minion Instability	S	2	1
+Heightened Curse	S	1	1
+Corpse Conservation	S	3	1
+Decaying Hex	S	3	1
+Focused Curse	S	2	1
+Ritualistic Curse	S	3	1
+Minion Pact I	S	1	1
+Minion Pact II	S	4	1
+Last Gasp	S	1	1
+Tecrod's Revenge	S	0	1
+Life Drain	S	1	1
+Soul Drain	S	3	1
+Grim Feast	A	4	20
+Innervate	S	1	1
+Cast on Minion Death	A	8	20
+Escalating Poison	S	1	1
+Charge Profusion I	S	1	1
+Charge Profusion II	S	5	1
+Murderous Intent	S	0	1
+Scavenged Plating	A	4	20
+Mana Drain	A	0	20
+Bone Blast	A	0	20
+Blink	A	8	20
+Black Powder Blitz	A	0	20
+Molten Blast	A	5	20
+Malice	A	0	20
+Hammer of the Gods	A	13	20
+Living Bomb	A	3	20
+Stampede	A	11	20
+Shield Wall	A	7	20
+Fortifying Cry	A	9	20
+Ember Fusillade	A	5	20
+His Scattering Calamity	A	0	20
+High Velocity Rounds	A	3	20
+Fragmentation Rounds	A	1	20
+Siege Cascade	A	13	20
+Armour Piercing Rounds	A	1	20
+Explosive Shot	A	7	20
+Incendiary Shot	A	3	20
+Rapid Shot	A	5	20
+Glacial Bolt	A	7	20
+Permafrost Bolts	A	1	20
+Hailstorm Rounds	A	11	20
+Ice Shards	A	5	20
+Plasma Blast	A	13	20
+Galvanic Shards	A	5	20
+Stormblast Bolts	A	9	20
+Shockburst Rounds	A	11	20
+Raging Cry	S	2	1
+Armour Demolisher I	S	1	1
+Armour Demolisher II	S	3	1
+Uruk's Smelting	S	0	1
+Rageforged I	S	4	1
+Rageforged II	S	5	1
+Quarterstaff Strike	A	0	20
+Mace Strike	A	0	20
+Spear Stab	A	0	20
+Spear Throw	A	0	20
+Bow Shot	A	0	20
+Crossbow Shot	A	0	20
+Grenade	A	0	20
+Life Remnants	A	0	20
+Explosive Concoction	A	0	20
+Fulminating Concoction	A	0	20
+Shattering Concoction	A	0	20
+Acidic Concoction	A	0	20
+Bleeding Concoction	A	0	20
+Meditate	A	0	20
+Elemental Storm	A	0	20
+Unbound Avatar	A	0	20
+Summon Infernal Hound	A	0	20
+Kelari's Malediction	A	0	20
+Align Fate	A	0	20
+Moment of Vulnerability	A	0	20
+Temporal Rift	A	0	20
+Time Freeze	A	0	20
+Time Snap	A	0	20
+Encase in Jade	A	0	20
+Demon Form	A	0	20
+Sorcery Ward	A	0	20
+Into the Breach	A	0	20
+Ancestral Spirits	A	0	20
+Ritual Sacrifice	A	0	20
+Blood Boil	A	0	20
+Vivid Stampede	A	0	20
+Wild Protector	A	0	20
+Hollow Form	A	0	20
+Hollow Focus	A	0	20
+Hollow Resonance	A	0	20
+Mirage Deadeye	A	0	20
+Inevitable Agony	A	0	20
+Called Shots	A	0	20
+Fire Spell on Hit	A	0	20
+Manifest Weapon	A	0	20
+Temper Weapon	A	0	20
+Supporting Fire	A	0	20
+Void Illusion	A	0	20
+Armour Explosion	S	1	1
+Stomping Ground	S	1	1
+Crescendo I	S	1	1
+Crescendo II	S	4	1
+Crescendo III	S	5	1
+Fire Exposure	S	4	1
+Lightning Exposure	S	4	1
+Cold Exposure	S	4	1
+Deadly Poison I	S	2	1
+Deadly Poison II	S	4	1
+Deep Cuts I	S	3	1
+Deep Cuts II	S	5	1
+Corrupting Cry I	S	3	1
+Corrupting Cry II	S	5	1
+Paquate's Pact	S	0	1
+Window of Opportunity I	S	1	1
+Window of Opportunity II	S	5	1
+Fire Mastery	S	5	1
+Cold Mastery	S	5	1
+Lightning Mastery	S	5	1
+Chaos Mastery	S	5	1
+Physical Mastery	S	5	1
+Minion Mastery	S	5	1
+Shockchain Arrow	A	11	20
+Vaulting Impact	A	5	20
+Storm Wave	A	7	20
+Mantra of Destruction	A	9	20
+Swift Affliction I	S	1	1
+Swift Affliction II	S	3	1
+Swift Affliction III	S	5	1
+Intense Agony	S	2	1
+Drain Ailments	S	3	1
+Chaotic Freeze	S	3	1
+Combo Finisher I	S	1	1
+Combo Finisher II	S	3	1
+Ailith's Chimes	S	0	1
+Slow Potency	S	1	1
+Precision I	S	1	1
+Precision II	S	4	1
+Clarity I	S	1	1
+Clarity II	S	4	1
+Vitality I	S	1	1
+Vitality II	S	4	1
+Herbalism I	S	2	1
+Herbalism II	S	4	1
+Cannibalism I	S	3	1
+Cannibalism II	S	4	1
+Rupture	S	3	1
+Culling Strike I	S	4	1
+Culling Strike II	S	5	1
+Spell Cascade	S	1	1
+Armour Break I	S	2	1
+Armour Break II	S	3	1
+Armour Break III	S	4	1
+Longshot I	S	2	1
+Longshot II	S	3	1
+Daze	S	0	1
+Cursed Ground	S	3	1
+Doedre's Undoing	S	0	1
+Hayoxi's Fulmination	S	0	1
+Zerphi's Infamy	S	0	1
+Helbrym's Hide	S	0	1
+Elemental Armament I	S	1	1
+Elemental Armament II	S	2	1
+Elemental Armament III	S	5	1
+Cooldown Recovery I	S	3	1
+Cooldown Recovery II	S	4	1
+Elemental Expression	A	0	20
+Ice Shot	A	9	20
+War Banner	A	4	20
+Defiance Banner	A	8	20
+Dread Banner	A	14	20
+Freezing Mark	A	7	20
+Voltaic Mark	A	7	20
+Hand of Chayula	A	9	20
+Time of Need	A	8	20
+Elemental Invocation	A	8	20
+Attrition	A	4	20
+Elemental Conflux	A	14	20
+Emergency Reload	A	11	20
+Font of Blood	S	2	1
+Font of Mana	S	2	1
+Aftershock I	S	2	1
+Aftershock II	S	4	1
+Tectonic Slams	S	2	1
+Cluster Grenade	A	13	20
+Tornado Shot	A	11	20
+Charge Regulation	A	14	20
+Holy Descent	S	5	1
+Burning Inscription	S	4	1
+Shard Scavenger	A	8	20
+Double Barrel I	S	1	1
+Double Barrel II	S	2	1
+Double Barrel III	S	5	1
+Ratha's Assault	S	0	1
+Auto Reload	S	0	1
+Ammo Conservation I	S	2	1
+Ammo Conservation II	S	4	1
+Ammo Conservation III	S	5	1
+Arjun's Medal	S	0	1
+Nimble Reload	S	4	1
+Fresh Clip I	S	2	1
+Fresh Clip II	S	4	1
+Sacrificial Lamb I	S	1	1
+Sacrificial Lamb II	S	3	1
+Overwhelming Presence	A	8	20
+Alchemist's Boon	A	14	20
+Reaper's Invocation	A	14	20
+Sacrifice	A	14	20
+Archmage	A	14	20
+Magnetic Salvo	A	13	20
+Freezing Salvo	A	3	20
+Berserk	A	14	20
+Herald of Plague	A	8	20
+Herald of Blood	A	4	20
+Withering Presence	A	4	20
+Ravenous Swarm	A	4	20
+Mirage Archer	A	8	20
+Combat Frenzy	A	8	20
+Cast on Block	A	0	20
+Curse on Block	A	0	20
+Gathering Storm	A	13	20
+Branching Fissures I	S	3	1
+Branching Fissures II	S	5	1
+Upheaval I	S	1	1
+Upheaval II	S	5	1
+Kaom's Madness	S	0	1
+Lasting Ground	S	0	1
+Ricochet I	S	2	1
+Ricochet II	S	4	1
+Urgent Totems I	S	2	1
+Urgent Totems II	S	3	1
+Urgent Totems III	S	4	1
+Long Fuse I	S	4	1
+Long Fuse II	S	5	1
+Payload	S	4	1
+Potent Exposure	S	2	1
+Reinforced Totems I	S	3	1
+Reinforced Totems II	S	5	1
+Considered Casting	S	2	1
+Wildshards I	S	3	1
+Wildshards II	S	5	1
+Sione's Temper	S	0	1
+Icicle	S	2	1
+Glacier	S	2	1
+Heft	S	5	1
+Rising Tempest	S	2	1
+Extraction	S	3	1
+Astral Projection	S	3	1
+Practiced Combo	S	3	1
+Culmination I	S	3	1
+Culmination II	S	5	1
+Expanse	S	1	1
+Excise	S	2	1
+Execrate	S	3	1
+Energy Retention	S	3	1
+Ferocity	S	0	1
+Sacrificial Offering	S	3	1
+Guatelitzi's Ablation	S	0	1
+Danse Macabre	S	2	1
+Energy Capacitor	S	3	1
+Boundless Energy I	S	2	1
+Boundless Energy II	S	4	1
+Harmonic Remnants I	S	2	1
+Harmonic Remnants II	S	3	1
+Fluke	S	3	1
+Ixchel's Torment	S	0	1
+Zenith I	S	1	1
+Zenith II	S	3	1
+Bidding I	S	2	1
+Bidding II	S	4	1
+Bidding III	S	5	1
+Commandment	S	0	1
+Adhesive Grenades I	S	2	1
+Adhesive Grenades II	S	3	1
+Retaliate I	S	2	1
+Retaliate II	S	4	1
+Salvo	S	3	1
+Cadence	S	2	1
+Volt	S	2	1
+Bone Shrapnel	S	2	1
+Alignment I	S	3	1
+Alignment II	S	4	1
+Alignment III	S	5	1
+Derange	S	4	1
+Charged Shots I	S	3	1
+Charged Shots II	S	5	1
+Profanity I	S	1	1
+Profanity II	S	5	1
+Burgeon I	S	1	1
+Burgeon II	S	4	1
+Steadfast I	S	1	1
+Steadfast II	S	3	1
+Flamepierce	S	0	1
+Freezefork	S	0	1
+Stormchain	S	0	1
+Verglas	S	3	1
+Embitter	S	2	1
+Battershout	S	1	1
+Abiding Hex	S	2	1
+Rusted Spikes	S	0	1
+Crazed Minions	S	4	1
+Spectral Volley	S	4	1
+Deathmarch	S	2	1
+Acrimony	S	2	1
+Concoct I	S	2	1
+Concoct II	S	4	1
+Ambrosia	S	2	1
+Ambrosia II	S	3	1
+Persistent Ground I	S	2	1
+Persistent Ground II	S	3	1
+Persistent Ground III	S	5	1
+Selfless Remnants	S	2	1
+Remnant Potency I	S	2	1
+Remnant Potency II	S	3	1
+Remnant Potency III	S	4	1
+Reverberate	S	0	1
+Clash	S	3	1
+Malady	S	0	1
+Syzygy	S	4	1
+Overextend	S	0	1
+Retreat I	S	1	1
+Retreat II	S	3	1
+Retreat III	S	5	1
+Pursuit I	S	1	1
+Pursuit II	S	3	1
+Pursuit III	S	5	1
+Overreach	S	2	1
+Commiserate	S	2	1
+Blindside	S	1	1
+Hit and Run	S	4	1
+Crackling Barrier	S	2	1
+Defy I	S	2	1
+Defy II	S	5	1
+Volatility	S	3	1
+Muster	S	3	1
+Hulking Minions	S	4	1
+Caltrops	S	3	1
+Haemocrystals	S	3	1
+Spar	S	0	1
+Dauntless	S	0	1
+Magnetic Remnants	S	0	1
+Ancestral Call I	S	4	1
+Ancestral Call II	S	5	1
+Quill Burst	S	3	1
+Ancestral Aid	S	0	1
+Shocking Leap	S	2	1
+Barbs I	S	3	1
+Barbs II	S	5	1
+Barbs III	S	5	1
+Arms Length	S	0	1
+Charm Bounty	S	0	1
+Thornskin I	S	2	1
+Thornskin II	S	4	1
+Mysticism I	S	2	1
+Mysticism II	S	4	1
+Direstrike I	S	2	1
+Direstrike II	S	4	1
+Upwelling I	S	2	1
+Upwelling II	S	4	1
+Warm Blooded	S	3	1
+Cool Headed	S	3	1
+Strong Hearted	S	3	1
+Untouchable	S	0	1
+Refraction I	S	2	1
+Refraction II	S	3	1
+Refraction III	S	5	1
+Cirel's Cultivation	S	0	1
+Splinter Totem I	S	3	1
+Splinter Totem II	S	5	1
+Punch Through	S	3	1
+Rip	S	3	1
+Tear	S	3	1
+Brink I	S	1	1
+Brink II	S	3	1
+Tireless	S	1	1
+Volcanic Eruption	S	2	1
+Frenzied Riposte	S	2	1
+Heightened Charges	S	2	1
+Incision	S	4	1
+Catharsis	S	2	1
+Delayed Gratification	S	2	1
+Loyalty	S	2	1
+Romira's Requital	S	0	1
+Rearm I	S	3	1
+Rearm II	S	5	1
+Delayed Reaction	S	4	1
+Gambleshot	S	3	1
+Unerring Power	S	0	1
+Impale	S	4	1
+Perfection	S	4	1
+Deliberation	S	3	1
+Short Fuse I	S	2	1
+Short Fuse II	S	4	1
+Undermine	S	0	1
+Mark for Death	S	2	1
+Mark for Death II	S	4	1
+Admixture	S	2	1
+Stoicism I	S	3	1
+Stoicism II	S	5	1
+Relentless Rage	S	0	1
+Brambleslam	S	5	1
+Inhibitor	S	2	1
+Static Shocks	S	3	1
+Hardy Totems I	S	2	1
+Hardy Totems II	S	4	1
+Tawhoa's Tending	S	0	1
+Encroaching Ground	S	2	1
+Whirlwind Lance	A	11	20
+Primal Strikes	A	9	20
+Cull The Weak	A	3	20
+Fangs of Frost	A	3	20
+Wind Serpent's Fury	A	13	20
+Rake	A	3	20
+Bloodhound's Mark	A	9	20
+Tame Beast	A	7	20
+Spear of Solaris	A	13	20
+Storm Lance	A	5	20
+Parry	A	0	1
+Elemental Sundering	A	11	20
+Companion: {0}	A	0	20
+Cast on Charm Use	A	0	20
+Trinity	A	14	20
+Trail of Caltrops	A	8	20
+Elemental Surge	A	0	20
+Chaotic Surge	A	0	20
+Thundergod's Wrath	A	0	20
+Convalescence	A	4	20
+Gemini Surge	A	0	20
+Wing Blast	A	3	20
+Bursting Fen Toad	A	0	20
+Oil Barrage	A	9	20
+Iron Ward	A	4	20
+Flame Breath	A	13	20
+Entangle	A	1	20
+Ice Fragments	A	0	20
+Shred	A	0	20
+Fury of the Mountain	A	5	20
+Cross Slash	A	7	20
+Icestorm	A	0	20
+Pinnacle of Power	A	0	1
+Requiem	A	0	20
+Lunar Assault	A	1	20
+Heart of Ice	A	0	20
+Devour	A	5	20
+Thrashing Vines	A	9	20
+Lunar Blessing	A	13	20
+Arctic Howl	A	5	20
+Living Lightning	S	2	1
+Living Lightning II	S	4	1
+Frozen Spite	S	2	1
+Electromagnetism	S	3	1
+Dominus' Grasp	S	0	1
+Flame Pillar	S	0	1
+Streamlined Rounds	S	3	1
+Perfected Endurance	S	4	1
+Enduring Impact I	S	1	1
+Enduring Impact II	S	4	1
+Crater	S	2	1
+Vanguard I	S	1	1
+Vanguard II	S	2	1
+Crystalline Shards	S	1	1
+Skittering Stone I	S	2	1
+Skittering Stone II	S	4	1
+Dialla's Desire	S	0	1
+Kalisa's Crescendo	S	0	1
+Durability	S	2	1
+Xoph's Pyre	S	0	1
+Esh's Radiance	S	0	1
+Tul's Stillness	S	0	1
+Uul-Netol's Embrace	S	0	1
+Rakiata's Flow	S	0	1
+Rigwald's Ferocity	S	0	1
+Uhtred's Exodus	S	0	1
+Uhtred's Omen	S	0	1
+Uhtred's Augury	S	0	1
+Daresso's Passion	S	0	1
+Atziri's Allure	S	0	1
+Atziri's Communion	S	0	1
+Atziri's Impatience	S	0	1
+Tacati's Ire	S	0	1
+Zarokh's Refrain	S	0	1
+Garukhan's Resolve	S	0	1
+Kurgal's Leash	S	0	1
+Kulemak's Dominion	S	0	1
+Amanamu's Tithe	S	0	1
+Varashta's Blessing	S	0	1
+Arbiter's Ignition	S	0	1
+Arakaali's Lust	S	0	1
+Tasalio's Rhythm	S	0	1
+Xibaqua's Rending	S	0	1
+Khatal's Rejuvenation	S	0	1
+Morgana's Tempest	S	0	1
+Forge Hammer	A	9	20
+Fulmination	A	0	20
+Mortar Cannon	A	11	20
+Ancestral Cry	A	13	20
+Primal Bounty	A	0	20
+Feast of Flesh	A	0	20
+Toxic Domain	A	13	20
+Spellslinger	A	0	20
+Ice-Tipped Arrows	A	5	20
+Crackling Palm	A	0	20
+Future-Past	A	0	20
+Runic Tempering	A	0	20
+His Winnowing Flame	A	0	20
+His Foul Emergence	A	0	20
+Siphon Elements	A	8	20
+Frost Darts	A	3	20
+Abyssal Apparition	A	0	20
+Creeping Chill	S	1	1
+Briarpatch	A	4	20
+Eternal Rage	A	14	20
+Savage Fury	A	4	20
+Walking Calamity	A	13	20
+The Stars Answer	A	0	20
+Apocalypse	A	0	20
+Mark of Siphoning	S	1	1
+Mark of Siphoning II	S	4	1
+Thrill of the Kill	S	1	1
+Thrill of the Kill II	S	3	1
+Exposing Cry	S	4	1
+Opening Move	S	1	1
+Accelerated Growth	S	2	1
+Accelerated Growth II	S	5	1
+Fan The Flames	S	2	1
+Fan The Flames II	S	4	1
+Coursing Current	S	1	1
+Mirror of Refraction	A	0	20
+Barkskin	A	8	20
+Feral Invocation	A	14	20
+Poison Spores	S	3	1
+Deadly Resolve	S	3	1
+Advancing Storm	S	4	1
+Echoing Cry	S	4	1
+Gorge	S	2	1
+Empowered Sparks I	S	2	1
+Controlled Hazard	S	4	1
+Brittle Armour	S	3	1
+Rending Apex	S	3	1
+Practical Magic I	S	3	1
+Practical Magic II	S	5	1
+Blazing Critical	S	4	1
+Concussive Spells	S	4	1
+Eternal Mark	S	3	1
+Catalysing Elements	S	5	1
+Nova Projectiles II	S	4	1
+Charged Mark	S	5	1
+Minion Splash I	S	2	1
+Minion Splash II	S	5	1
+Archon of Chayula	A	0	20
+Wildwood's Gifts	A	0	20
+Starborn Onslaught	A	0	20
+Azmerian Swarms	A	0	20
+Harbinger of Madness	A	0	20
+Soaring Midnight	A	0	20
+Spirit Vessel	A	0	20
+Her Declaration	S	0	1
+Prototype Seventeen	S	0	1
+Seraph's Heart	S	0	1
+Uhtred's Rite	S	0	1
+Trickster's Shard	S	0	1
+Arbiter's Reach	S	0	1
+Tangmazu's Thurible	S	0	1
+Midnight Zenith	A	0	20
+Esh's Prowess	S	0	1
+Breachlord's Rift	S	0	1
+Breachlord's Amalgam	S	0	1
+Vruun's Aftermath	S	0	1
+Vruun's Inevitability	S	0	1
+Uhtred's Constellation	S	0	1
+Medved's Felling	S	0	1
+Vorana's Siege	S	0	1
+Styrn's Mountain	S	0	1
+Styrn's Ferocity	S	0	1
+Catha's Brilliance	S	0	1
+Morrigan's Insight	S	0	1
+Tul's Avalanche	S	0	1
+Virtuous Barrier	A	0	20
+Concussive Runes	S	0	1
+Leylines	A	0	20
+Frostflame Nova	A	0	20
+Hollow Shell	A	0	20
+Molten Shower	A	0	20
+Runic Infusion	S	0	1
+Runeforged Blades	S	0	1
+Powered by Verisium	A	0	20
+Refutation	A	0	20
+Repulsion	A	0	20
+Triskelion Cascade	A	0	20
+Gelid Palm	A	0	20
+Skyfall	A	0	20
+Detonate Living	A	0	20
+Animus Exchange	A	0	20
+Bitter Dead	A	0	20
+Eternal March	A	0	20
+Grim Pillars	A	0	20
+Verisium Manifestations	A	0	20
+Remnants of Kalguur	A	0	20
+Wardbound Minions	A	0	20
+Runic Extraction	S	0	1
+Fragments Of The Past	A	0	20
+Conductive Runes	A	0	20
+Herald of the Royal Queen	A	0	20
+Animus Splinters	A	0	20
+Scouring Flame	S	0	1
+Runic Reprieve	A	0	20
+Fist Of Kalguur	S	0	1
+Voltaic Barrier	A	0	20
+Healing Runes	S	0	1
+Olroth's Conviction	S	0	1
+Explosive Transmutation	A	0	20
+Rain of Blades	A	0	20
+Olroth's Hubris	S	0	1
+Smash to Smithereens	A	0	20

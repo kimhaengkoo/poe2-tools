@@ -1,0 +1,126 @@
+# 캠페인 자동 데이터 (Path of Building PoE2 저장소 WorldAreas.lua / QuestRewards.lua 에서 생성). 직접 고치지 마세요
+D	2026-11-10
+Z	G1_town	1	15	Clearfell Encampment	
+Z	G1_1	1	1	The Riverbank	The Bloated Miller
+Z	G1_2	1	2	Clearfell	Beira of the Rotten Pack
+Z	G1_3	1	3	Mud Burrow	The Devourer
+Z	G1_4	1	4	The Grelwood	The Brambleghast
+Z	G1_5	1	5	The Red Vale	The Rust King
+Z	G1_6	1	6	The Grim Tangle	The Rotten Druid
+Z	G1_7	1	7	Cemetery of the Eternals	Lachlann of Endless Lament
+Z	G1_8	1	8	Mausoleum of the Praetor	Draven, the Eternal Praetor
+Z	G1_9	1	8	Tomb of the Consort	Asinia, the Praetor's Consort
+Z	G1_10	1	15	Root Hollow	The Rotten Druid
+Z	G1_11	1	10	Hunting Grounds	The Crowbell
+Z	G1_12	1	11	Freythorn	
+Z	G1_13_1	1	12	Ogham Farmlands	
+Z	G1_13_2	1	13	Ogham Village	The Executioner
+Z	G1_14	1	14	The Manor Ramparts	
+Z	G1_15	1	15	Ogham Manor	Candlemass, the Living Rite;Count Geonor
+Z	G2_town	2	32	The Ardura Caravan	
+Z	G2_1	2	16	Vastiri Outskirts	Rathbreaker
+Z	G2_2	2	19	Traitor's Passage	Balbala, the Traitor
+Z	G2_3	2	20	The Halani Gates	Jamanra, the Risen King
+Z	G2_3a	2	20	The Halani Gates	
+Z	G2_3s	2	20	The Halani Gates	
+Z	G2_4_1	2	21	Keth	Kabala, Constrictor Queen
+Z	G2_4_2	2	22	The Lost City	
+Z	G2_4_3	2	23	Buried Shrines	Azarian, the Forsaken Son
+Z	G2_5_1	2	21	Mastodon Badlands	
+Z	G2_5_2	2	22	The Bone Pits	Ekbab, Ancient Steed
+Z	G2_6	2	21	Valley of the Titans	
+Z	G2_7	2	22	The Titan Grotto	Zalmarath, the Colossus
+Z	G2_8	2	28	Deshar	
+Z	G2_8a	2	28	Deshar	
+Z	G2_9_1	2	29	Path of Mourning	
+Z	G2_9_2	2	30	The Spires of Deshar	Tor Gul, the Defiler
+Z	G2_10_1	2	17	Mawdun Quarry	
+Z	G2_10_2	2	18	Mawdun Mine	Rudja, the Dread Engineer
+Z	G2_11	2	30	The Dreadnought's Wake	
+Z	G2_12	2	31	Dreadnought	Jamanra, the Abomination
+Z	G2_13	2	22	Trial of the Sekhemas	
+Z	G3_town	3	44	Ziggurat Encampment	
+Z	G3_1	3	33	Sandswept Marsh	Rootdredge
+Z	G3_2_1	3	35	Infested Barrens	
+Z	G3_2_2	3	39	The Matlan Waterways	
+Z	G3_3	3	34	Jungle Ruins	Mighty Silverfist
+Z	G3_4	3	35	The Venom Crypts	
+Z	G3_5	3	36	Chimeral Wetlands	Xyclucian, the Chimera
+Z	G3_6_1	3	37	Jiquani's Machinarium	Blackjaw, the Remnant
+Z	G3_6_2	3	38	Jiquani's Sanctum	Zicoatl, Warden of the Core
+Z	G3_7	3	40	The Azak Bog	Ignagduk, the Bog Witch
+Z	G3_8	3	40	The Drowned City	
+Z	G3_9	3	41	The Molten Vault	Mektul, the Forgemaster
+Z	G3_10	3	38	The Trial of Chaos	Uxmal, the Beastlord;Chetza, the Feathered Plague;Bahlak, the Sky Seer;The Trialmaster
+Z	G3_10_Airlock	3	38	The Temple of Chaos	
+Z	G3_11	3	41	Apex of Filth	The Queen of Filth
+Z	G3_12	3	42	Temple of Kopec	Ketzuli, High Priest of the Sun
+Z	G3_14	3	43	Utzaal	Viper Napuatzi
+Z	G3_15	3	43	Library of Kamasa	
+Z	G3_16	3	44	Aggorat	
+Z	G3_17	3	45	The Black Chambers	Doryani, Royal Thaumaturge;Doryani's Triumph
+Z	G4_town	4	53	Kingsmarch	
+Z	G4_1_1	4	46	Isle of Kin	The Blind Beast
+Z	G4_1_2	4	47	Volcanic Warrens	Krutog, Lord of Kin
+Z	G4_2_1	4	46	Kedge Bay	
+Z	G4_2_2	4	47	Journey's End	Captain Hartlin
+Z	G4_3_1	4	46	Whakapanu Island	Great White One
+Z	G4_3_2	4	47	Singing Caverns	Diamora, Song of Death
+Z	G4_4_1	4	46	Eye of Hinekora	
+Z	G4_4_2	4	47	Halls of the Dead	Yama The White
+Z	G4_4_3	4	51	Trial of the Ancestors	
+Z	G4_5_1	4	46	Abandoned Prison	
+Z	G4_5_2	4	47	Solitary Confinement	The Prisoner
+Z	G4_7	4	46	Shrike Island	Scourge of the Skies
+Z	G4_8a	4	52	Arastas	
+Z	G4_8b	4	52	Arastas	Torvian, Hand of the Saviour
+Z	G4_9_	4	53	Isle of Decay	
+Z	G4_10	4	52	The Excavation	Benedictus, First Herald of Utopia
+Z	G4_11_1a	4	53	Ngakanu	
+Z	G4_11_1b	4	53	Ngakanu	
+Z	G4_11_2	4	53	Heart of the Tribe	Tavakai, the Chieftain
+Z	G4_13	4	53	Plunder's Point	
+Z	G4_14	4	53	Brinerot Cove	
+Z	P1_Town	6	64	The Refuge	
+Z	P1_1	6	54	Scorched Farmlands	Heldra of the Black Pyre;Isolde of the White Shroud
+Z	P1_2	6	54	Stones of Serle	Siora, Blade of the Mists
+Z	P1_3	6	55	The Blackwood	
+Z	P1_4	6	55	Holten	Sigbert of the Sullied Oath;Godwin of the Shattered Creed
+Z	P1_5	6	56	Wolvenhold	Oswin, the Dread Warden
+Z	P1_6	6	56	Holten Estate	Thane Wulfric;Lady Elswyth
+Z	P2_Town	6	64	The Khari Bazaar	
+Z	P2_1	6	54	The Khari Crossing	Akthi, the Final Sting;Anundr, the Sandworm
+Z	P2_2	6	55	Pools of Khatal	
+Z	P2_3	6	55	Sel Khari Sanctuary	Elzarah, the Cobra Lord
+Z	P2_5	6	56	The Galai Gates	Vornas, the Fell Flame
+Z	P2_6	6	56	Qimah	
+Z	P2_7	6	56	Qimah Reservoir	Azmadi, the Faridun Prince
+Z	P3_Town	6	64	The Glade	
+Z	P3_1	6	54	Ashen Forest	
+Z	P3_2	6	54	Kriar Village	Lythara, the Wayward Spear
+Z	P3_3	6	55	Glacial Tarn	Rakkar, the Frozen Talon
+Z	P3_4	6	55	Howling Caves	The Abominable Yeti
+Z	P3_5	6	56	Kriar Peaks	
+Z	P3_6	6	56	Etched Ravine	Stormgore, the Guardian
+Z	P3_7	6	56	The Cuachic Vault	Zelina, Blood Priestess;Zolin, Blood Priest
+R	1	Clearfell	Beira	+10% to Cold Resistance
+R	1	Hunting Grounds	Crowbell	+2 Weapon Set Passive Skill Points
+R	1	Freythorn	King In The Mists	+30 to Spirit
+R	1	Ogham Farmlands	Una's Lute	+2 Weapon Set Passive Skill Points
+R	1	Ogham Manor	Candlemass	+20 to maximum Life
+R	2	Keth	Kabala	+2 Weapon Set Passive Skill Points
+R	2	Deshar	The Final Letter	+2 Weapon Set Passive Skill Points
+R	2	Spires of Deshar	Sisters of Garukhan Shrine	+10% to Lightning Resistance
+R	3	Jungle Ruins	Mighty Silverfist	+2 Weapon Set Passive Skill Points
+R	3	Azak Bog	Ignagduk	+30 to Spirit
+R	3	Jiquani's Machinarium	Blackjaw	+10% to Fire Resistance
+R	3	Aggorat	Blood Sacrifice	+2 Weapon Set Passive Skill Points
+R	4	Isle Of Kin	Blind Beast	+2 Weapon Set Passive Skill Points
+R	4	Eye of Hinekora	Silent Hall	5% increased Maximum Mana
+R	4	Trial Of The Ancestors	Hinekora	+2 Weapon Set Passive Skill Points
+R	5	Wolvenhold	Oswin	+2 Weapon Set Passive Skill Points
+R	5	Khari Bazaar	Clearing The Way	+2 Weapon Set Passive Skill Points
+R	5	Khari Crossing	Molten Shrine	5% increased maximum Life
+R	5	Kriar Village	Lythara	+40 to Spirit
+R	5	Howling Caves	Abominable Yeti	+2 Weapon Set Passive Skill Points
+R	6	Kingsmarch	Siege Of Oriath	+2 Weapon Set Passive Skill Points
