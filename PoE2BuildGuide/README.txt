@@ -166,6 +166,13 @@ PoB 가져오기는 PoB에 적힌 젬 레벨이 5 이하면 "고정", 나머지�
     관심 지점(노랑)·시드에 따라 반대편(회색 점선)·따라갈 벽(하늘색)·추천 경로(점선 화살표)
     지형은 무작위라 "대체로 이런 경향"을 그린 간단한 도식. 메모장으로 고치면 오버레이에 바로 반영
 
+5-4. 맨 위 배너
+  창 맨 위에 배너(최대 2칸). 누르면 연결된 주소가 브라우저로 열림
+  내용은 링크가드 앱과 같은 원격 설정 파일(ads.json, GitHub Gist)에서 받아 옴: 창을 열 때 1시간마다 확인
+  - pc1 / pc2 칸이 있으면 그것을, 없으면 링크가드의 home / result 칸을 그대로 씀 (같은 배너는 한 번만)
+  - 인터넷이 안 되면 지난번에 받아 둔 것(data\banner) 사용
+  배너 우클릭: 새로고침 / 숨기기 (다시 켜기: settings.ini ShowBanner=true)
+
 6. 게임 데이터 갱신 (한글 이름·스탯)
 -------------------------------------
 data\ko, data\en 의 stats.ndjson / items.ndjson 는 Exiled Exchange 2(MIT) 데이터입니다.
@@ -209,6 +216,7 @@ Cookie=                    거래소가 로그인을 요구할 때만 POESESSID=
   ZoneLog.cs       게임 로그로 지금 지역 알아내기
   ActOverlayForm.cs 게임 위 액트 오버레이 창
   MiniMap.cs       길찾기 도식 그리기 (guides\minimaps.txt)
+  Banner.cs        맨 위 배너 (ads.json)
   PriceService.cs  고유 아이템 시세, 환율, 캐시, 요청 제한 대기
   TradeApi.cs      거래소 API (search / fetch / exchange)
   GameData.cs      EE2 데이터 로드

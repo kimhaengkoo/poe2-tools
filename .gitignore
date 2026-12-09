@@ -19,3 +19,6 @@ PoE2BuildGuide/builds/*.json
 
 # 다른 사람이 만든 액트 오버레이(german2339)는 각자 받아서 넣음
 PoE2BuildGuide/act-overlay/
+
+# 배너 저장본
+**/data/banner/

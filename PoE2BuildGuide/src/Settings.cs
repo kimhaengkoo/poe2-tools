@@ -27,7 +27,9 @@ namespace PoE2BuildGuide
         public bool ActOverlayOn = false;    // 게임 위 액트 오버레이 켜기
         public string ActOverlayBounds = ""; // 오버레이 위치·크기 x,y,w,h
         public int ActOverlayOpacity = 80;   // 오버레이 투명도(%) 30~100
-        public string ActLogPath = "";       // 게임 로그 파일/폴더. 비우면 자동 (KakaoClient.txt / Client.txt) // 막별 진행 단계 "막:단계,..." (그 단계 앞까지 완료)
+        public string ActLogPath = "";
+        public bool ShowBanner = true;       // 창 맨 위 배너
+        public string BannerUrl = "";        // 배너 설정 파일(ads.json) 주소. 비우면 링크가드와 같은 주소       // 게임 로그 파일/폴더. 비우면 자동 (KakaoClient.txt / Client.txt) // 막별 진행 단계 "막:단계,..." (그 단계 앞까지 완료)
 
         public static string BaseDir
         {
@@ -87,6 +89,8 @@ namespace PoE2BuildGuide
             if (kv.TryGetValue("ActOverlayBounds", out v)) s.ActOverlayBounds = v.Trim();
             if (kv.TryGetValue("ActOverlayOpacity", out v)) int.TryParse(v, out s.ActOverlayOpacity);
             if (kv.TryGetValue("ActLogPath", out v)) s.ActLogPath = v.Trim();
+            if (kv.TryGetValue("ShowBanner", out v)) s.ShowBanner = ParseBool(v, true);
+            if (kv.TryGetValue("BannerUrl", out v)) s.BannerUrl = v.Trim();
             if (s.ActOverlayOpacity < 30 || s.ActOverlayOpacity > 100) s.ActOverlayOpacity = 80;
             if (s.Opacity < 50 || s.Opacity > 100) s.Opacity = 96;
             if (s.CacheMinutes < 0) s.CacheMinutes = 10;
@@ -137,6 +141,9 @@ namespace PoE2BuildGuide
             sb.AppendLine("ActOverlayOpacity=" + ActOverlayOpacity);
             sb.AppendLine("; 게임 로그 파일 또는 폴더 (비우면 자동: ...\\logs\\KakaoClient.txt / Client.txt)");
             sb.AppendLine("ActLogPath=" + ActLogPath);
+            sb.AppendLine("; 창 맨 위 배너 (false면 숨김), 배너 설정 파일 주소(비우면 기본)");
+            sb.AppendLine("ShowBanner=" + (ShowBanner ? "true" : "false"));
+            sb.AppendLine("BannerUrl=" + BannerUrl);
             sb.AppendLine("; 창 위치(자동 저장)");
             sb.AppendLine("WindowBounds=" + WindowBounds);
             try { File.WriteAllText(FilePath, sb.ToString(), new UTF8Encoding(true)); }

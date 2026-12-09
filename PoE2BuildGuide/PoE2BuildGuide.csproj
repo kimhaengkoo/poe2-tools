@@ -41,6 +41,7 @@
   <ItemGroup>
     <Compile Include="src\ActOverlayForm.cs" />
     <Compile Include="src\App.cs" />
+    <Compile Include="src\Banner.cs" />
     <Compile Include="src\BuildData.cs" />
     <Compile Include="src\BuildExport.cs" />
     <Compile Include="src\Campaign.cs" />

@@ -278,6 +278,8 @@ namespace PoE2BuildGuide
             Controls.Add(content);
             Controls.Add(tabBar);
             Controls.Add(header);
+            BuildBannerBar();
+            Controls.Add(bannerBar); // 마지막에 넣어야 맨 위
 
             KeyDown += delegate(object sender, KeyEventArgs e)
             {
@@ -291,6 +293,103 @@ namespace PoE2BuildGuide
         }
 
         // ---------------- [액트 진행] 탭: 막 선택 → 단계별로 순서대로 ----------------
+
+        // ---------------- 맨 위 배너 (Banner.cs, 링크가드와 같은 ads.json) ----------------
+
+        private FlowLayoutPanel bannerBar;
+        private DateTime bannerLoaded = DateTime.MinValue;
+        private bool bannerLoading;
+        private const int BannerHeight = 64;
+
+        private void BuildBannerBar()
+        {
+            bannerBar = new FlowLayoutPanel();
+            bannerBar.Dock = DockStyle.Top;
+            bannerBar.Height = BannerHeight + 6;
+            bannerBar.BackColor = BgColor;
+            bannerBar.Padding = new Padding(4, 3, 4, 3);
+            bannerBar.WrapContents = false;
+            bannerBar.Visible = false;
+            bannerBar.MouseDown += Drag_MouseDown;
+            bannerBar.MouseMove += Drag_MouseMove;
+            ContextMenuStrip m = new ContextMenuStrip();
+            m.Items.Add("배너 새로고침", null, delegate { LoadBanners(true); });
+            m.Items.Add("배너 숨기기 (settings.ini ShowBanner=true 로 다시 켜기)", null, delegate
+            {
+                settings.ShowBanner = false;
+                settings.Save();
+                bannerBar.Visible = false;
+            });
+            bannerBar.ContextMenuStrip = m;
+            VisibleChanged += delegate { if (Visible) LoadBanners(false); };
+            LoadBanners(false);
+        }
+
+        // 처음 열 때 + 1시간마다 (창을 열 때 확인)
+        private async void LoadBanners(bool force)
+        {
+            if (bannerLoading || !settings.ShowBanner) return;
+            if (!force && (DateTime.Now - bannerLoaded).TotalMinutes < 60) return;
+            bannerLoading = true;
+            try
+            {
+                List<BannerItem> items = await System.Threading.Tasks.Task.Run(() => Banners.Load(settings));
+                bannerLoaded = DateTime.Now;
+                ShowBanners(items);
+            }
+            catch { }
+            finally { bannerLoading = false; }
+        }
+
+        private void ShowBanners(List<BannerItem> items)
+        {
+            foreach (Control c in bannerBar.Controls) c.Dispose();
+            bannerBar.Controls.Clear();
+            foreach (BannerItem b in items)
+            {
+                Control c;
+                if (b.Type == "image" && b.Image != null)
+                {
+                    PictureBox pb = new PictureBox();
+                    int w = (int)Math.Round(BannerHeight * (double)b.Image.Width / Math.Max(1, b.Image.Height));
+                    pb.Size = new Size(Math.Min(w, 420), BannerHeight);
+                    pb.SizeMode = PictureBoxSizeMode.Zoom;
+                    pb.Image = b.Image;
+                    c = pb;
+                }
+                else
+                {
+                    Label l = new Label();
+                    l.AutoSize = false;
+                    l.Size = new Size(300, BannerHeight);
+                    l.BackColor = PanelColor;
+                    l.ForeColor = TextColor;
+                    l.Padding = new Padding(8, 6, 8, 6);
+                    l.Text = (b.Title.Length > 0 ? b.Title + "\n" : "") + b.Text;
+                    c = l;
+                }
+                c.Margin = new Padding(0, 0, 8, 0);
+                string link = b.Link;
+                if (Banners.IsSafeLink(link))
+                {
+                    c.Cursor = Cursors.Hand;
+                    c.Click += delegate { try { Process.Start(link); } catch { } };
+                }
+                tips.SetToolTip(c, "광고" + (b.Advertiser.Length > 0 ? " · " + b.Advertiser : "") + (link.Length > 0 ? "\n" + link : ""));
+                c.ContextMenuStrip = bannerBar.ContextMenuStrip;
+                bannerBar.Controls.Add(c);
+            }
+            if (items.Count > 0)
+            {
+                Label ad = new Label();
+                ad.AutoSize = true;
+                ad.Text = "광고";
+                ad.ForeColor = DimColor;
+                ad.Margin = new Padding(0, 2, 0, 0);
+                bannerBar.Controls.Add(ad);
+            }
+            bannerBar.Visible = items.Count > 0 && settings.ShowBanner;
+        }
 
         // ---------------- 게임 위 액트 오버레이 (ActOverlayForm + ZoneLog) ----------------
 
