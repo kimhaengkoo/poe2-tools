@@ -45,6 +45,7 @@
             지역 레벨·영구 보상은 Path of Building 데이터(data\campaign_auto.tsv)로 [데이터 갱신] 때 최신화
             1.0에서 새 막이 생기면 진행 설명 없이 "N장 (자동 데이터)"로 지역·레벨·보스가 먼저 나옴
             진행 설명은 guides\campaign.txt (0.5 기준, [내용 편집]으로 메모장 수정)
+            [액트 오버레이 켜기] = 저먼스플랙스(german2339)의 액트 1~4 오버레이 실행 (아래 5-3)
 엔드게임    캠페인 이후 할 일 요약: 요새·경로석 등급·아틀라스 포인트·리그 퀘스트라인·최종 보스·추천 순서
             내용은 guides\endgame.txt (0.5 / 0.5.5 기준, 메모장 수정 가능)
 
@@ -139,6 +140,22 @@ PoB 가져오기는 PoB에 적힌 젬 레벨이 5 이하면 "고정", 나머지�
 젬 최소 레벨·단계 정보: data\gems.tsv (Path of Building 데이터, [데이터 갱신] 버튼으로 같이 최신화)
 
 
+5-2. 게임에 보내기 (게임 안 빌드 플래너)
+  창 위 [게임에 보내기] → 지금 빌드를 게임의 빌드 플래너 파일(.build)로 저장
+  저장 위치: 문서\My Games\Path of Exile 2\BuildPlanner\빌드이름.build
+  게임에서: 패시브 트리(P) → 왼쪽 위 파란 빌드 플래너 아이콘 → 빌드 선택 → 트리에 찍을 경로 표시
+  들어가는 것: 패시브(무기 세트 1·2 구분), 전직, 스킬 젬 + 보조 젬(레벨 고정/최대, 메모), 부위별 핵심 고유 아이템, 요약·운영
+  - 패시브는 트리 정보가 있는 빌드만 (PoB 가져오기로 만든 빌드, 또는 [PoB 링크에서 트리 불러오기] 후)
+  - 게임 ID 표: data\tree\버전.ids (없으면 자동 생성), data\gem_ids.tsv ([데이터 갱신] 때 같이 최신화)
+  - 게임 쪽 형식은 GGG 문서 기준 "버전 1 실험판"이라 패치로 바뀔 수 있음
+
+5-3. 액트 오버레이 (다른 사람이 만든 도구 연결)
+  저먼스플랙스(german2339)의 "PoE2 액트 1~4 오버레이"를 실행만 해 주는 버튼 (이 프로그램에 포함되지 않음)
+  https://github.com/german2339/poe2_act1_4_overlay/releases/latest 에서 ZIP을 받아
+  이 프로그램 폴더의 act-overlay 폴더에 압축을 풀면 [액트 오버레이 켜기]·트레이 메뉴로 실행됩니다
+  다른 곳에 풀었다면 settings.ini 의 ActOverlay= 에 run_overlay_kr.bat 경로를 적으세요
+  (게임 로그로 지역을 자동 인식하고 지역별 길찾기 도식·보상을 보여 줌. 사용법은 그 도구의 README_KR.txt)
+
 6. 게임 데이터 갱신 (한글 이름·스탯)
 -------------------------------------
 data\ko, data\en 의 stats.ndjson / items.ndjson 는 Exiled Exchange 2(MIT) 데이터입니다.
@@ -178,6 +195,7 @@ Cookie=                    거래소가 로그인을 요구할 때만 POESESSID=
   TreeCanvas.cs    트리 그림 화면 (확대/이동/마우스 정보)
   TreeKo.cs        패시브 노드 이름·효과 한글화 (공식 데이터 + ko_extra.tsv)
   ImportForm.cs    [PoB 가져오기] 창
+  BuildExport.cs   [게임에 보내기] (.build 파일 만들기)
   PriceService.cs  고유 아이템 시세, 환율, 캐시, 요청 제한 대기
   TradeApi.cs      거래소 API (search / fetch / exchange)
   GameData.cs      EE2 데이터 로드

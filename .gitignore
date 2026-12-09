@@ -16,3 +16,6 @@ settings.ini
 # 직접 가져온 빌드는 올리지 않음 (예시 빌드만 저장소에 포함)
 PoE2BuildGuide/builds/*.json
 !PoE2BuildGuide/builds/twister-gemling-0.5.5.json
+
+# 다른 사람이 만든 액트 오버레이(german2339)는 각자 받아서 넣음
+PoE2BuildGuide/act-overlay/

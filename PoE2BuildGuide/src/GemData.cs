@@ -109,11 +109,16 @@ namespace PoE2BuildGuide
                 lua = sr.ReadToEnd().Replace("\r\n", "\n");
 
             StringBuilder sb = new StringBuilder();
+            StringBuilder ids = new StringBuilder(); // 게임 빌드 플래너용: 이름 → 게임 ID (gem_ids.tsv)
             HashSet<string> seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            HashSet<string> seenIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             foreach (Match m in BlockRx.Matches(lua))
             {
                 string b = m.Groups[1].Value;
                 string name = Field(b, "name"), tier = Field(b, "Tier");
+                Match km = Regex.Match(m.Value, @"\[""([^""]+)""\] = \{");
+                if (!string.IsNullOrEmpty(name) && km.Success && seenIds.Add(name))
+                    ids.Append(name).Append('\t').Append(km.Groups[1].Value).Append('\t').Append(Field(b, "gemFamily") ?? "").Append('\n');
                 if (string.IsNullOrEmpty(name) || tier == null || !seen.Add(name)) continue;
                 string type = Field(b, "gemType") == "Support" ? "S" : "A";
                 string max = Field(b, "naturalMaxLevel") ?? "20";
@@ -124,7 +129,15 @@ namespace PoE2BuildGuide
             File.WriteAllText(tmp, sb.ToString(), new UTF8Encoding(false));
             if (File.Exists(FilePath)) File.Delete(FilePath);
             File.Move(tmp, FilePath);
+            if (seenIds.Count >= 100)
+            {
+                string idPath = BuildExport.GemIdsPath, idTmp = idPath + ".new";
+                File.WriteAllText(idTmp, ids.ToString(), new UTF8Encoding(false));
+                if (File.Exists(idPath)) File.Delete(idPath);
+                File.Move(idTmp, idPath);
+            }
             Reset();
+            BuildExport.Reset();
             return seen.Count;
         }
     }

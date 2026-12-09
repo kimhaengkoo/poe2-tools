@@ -1,0 +1,961 @@
+Ice Nova	Metadata/Items/Gems/SkillGemIceNova	
+Leap Slam	Metadata/Items/Gems/SkillGemLeapSlam	
+Molten Crash	Metadata/Items/Gems/SkillGemMoltenCrash	
+Shield Charge	Metadata/Items/Gems/SkillGemShieldCharge	
+Detonate Dead	Metadata/Items/Gems/SkillGemDetonateDead	
+Volatile Dead	Metadata/Items/Gems/SkillGemVolatileDead	
+Fire Attunement	Metadata/Items/Gems/SkillGemAddedFireDamageSupport	Fire Attunement
+Rapid Attacks I	Metadata/Items/Gems/SkillGemRapidAttacksSupport	Rapid Attacks
+Rapid Attacks II	Metadata/Items/Gems/SkillGemRapidAttacksSupportTwo	Rapid Attacks
+Rapid Attacks III	Metadata/Items/Gems/SkillGemRapidAttacksSupportThree	Rapid Attacks
+Multishot I	Metadata/Items/Gems/SkillGemMultishotSupport	Additional Projectiles
+Multishot II	Metadata/Items/Gems/SkillGemMultishotSupportTwo	Additional Projectiles
+Nova Projectiles I	Metadata/Items/Gems/SkillGemNovaProjectilesSupport	Nova Projectiles
+Projectile Acceleration I	Metadata/Items/Gems/SkillGemProjectileAccelerationSupport	Projectile Speed
+Projectile Acceleration II	Metadata/Items/Gems/SkillGemProjectileAccelerationSupportTwo	Projectile Speed
+Projectile Acceleration III	Metadata/Items/Gems/SkillGemProjectileAccelerationSupportThree	Projectile Speed
+Cold Attunement	Metadata/Items/Gems/SkillGemAddedColdDamageSupport	Cold Attunement
+Heightened Accuracy I	Metadata/Items/Gems/SkillGemHeightenedAccuracySupport	Heightened Accuracy
+Heightened Accuracy II	Metadata/Items/Gems/SkillGemHeightenedAccuracySupportTwo	Heightened Accuracy
+Magnified Area I	Metadata/Items/Gems/SkillGemMagnifiedAreaSupport	Increased Area of Effect
+Magnified Area II	Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo	Increased Area of Effect
+Lightning Attunement	Metadata/Items/Gems/SkillGemAddedLightningDamageSupport	Lightning Attunement
+Raise Zombie	Metadata/Items/Gems/SkillGemRaiseZombie	
+Efficiency I	Metadata/Items/Gems/SkillGemEfficiencySupport	Efficiency
+Efficiency II	Metadata/Items/Gems/SkillGemEfficiencySupportTwo	Efficiency
+Supercritical	Metadata/Items/Gems/SkillGemIncreasedCriticalDamageSupport	Supercritical
+Knockback	Metadata/Items/Gems/SkillGemKnockbackSupport	Knockback
+Life Leech I	Metadata/Items/Gems/SkillGemLifeLeechSupport	Life Leech
+Life Leech II	Metadata/Items/Gems/SkillGemLifeLeechSupportTwo	Life Leech
+Life Leech III	Metadata/Items/Gems/SkillGemLifeLeechSupportThree	Life Leech
+Mana Leech	Metadata/Items/Gems/SkillGemManaLeechSupport	Mana Leech
+Oisin's Oath	Metadata/Items/Gems/SkillGemOisinsOathSupport	Mana Leech
+Chaos Attunement	Metadata/Items/Gems/SkillGemAddedChaosDamageSupport	Chaos Attunement
+Flicker Strike	Metadata/Items/Gems/SkillGemFlickerStrike	
+Spark	Metadata/Items/Gems/SkillGemSpark	
+Pierce I	Metadata/Items/Gems/SkillGemPierceSupport	Pierce
+Pierce II	Metadata/Items/Gems/SkillGemPierceSupportTwo	Pierce
+Pierce III	Metadata/Items/Gems/SkillGemPierceSupportThree	Pierce
+Spectre: {0}	Metadata/Items/Gems/SkillGemSummonSpectre	
+Frost Wall	Metadata/Items/Gems/SkillGemFrostWall	
+Enervating Nova	Metadata/Items/Gems/SkillGemEnervatingNova	
+Heavy Swing	Metadata/Items/Gems/SkillGemMeleePhysicalDamageSupport	Heavy Swing
+Rapid Casting I	Metadata/Items/Gems/SkillGemRapidCastingSupport	Rapid Casting
+Rapid Casting II	Metadata/Items/Gems/SkillGemRapidCastingSupportTwo	Rapid Casting
+Rapid Casting III	Metadata/Items/Gems/SkillGemRapidCastingSupportThree	Rapid Casting
+Temporal Chains	Metadata/Items/Gems/SkillGemTemporalChains	
+Enfeeble	Metadata/Items/Gems/SkillGemEnfeeble	
+Sniper's Mark	Metadata/Items/Gems/SkillGemSnipersMark	
+Despair	Metadata/Items/Gems/SkillGemDespair	
+Lightning Warp	Metadata/Items/Gems/SkillGemLightningWarp	
+His Vile Intrusion	Metadata/Items/Gems/SkillGemVileDisruption	
+Armour Breaker	Metadata/Items/Gems/SkillGemArmourBreaker	
+Rain of Arrows	Metadata/Items/Gems/SkillGemRainOfArrows	
+Concentrated Area	Metadata/Items/Gems/SkillGemConcentratedAreaSupport	Concentrated Area
+Bloodlust	Metadata/Items/Gems/SkillGemBloodlustSupport	Bloodlust
+Firestorm	Metadata/Items/Gems/SkillGemFirestorm	
+Falling Thunder	Metadata/Items/Gems/SkillGemFallingThunder	
+Power Siphon	Metadata/Items/Gems/SkillGemPowerSiphon	
+Lightning Arrow	Metadata/Items/Gems/SkillGemLightningArrow	
+Discipline	Metadata/Items/Gems/SkillGemDiscipline	
+Shockwave Totem	Metadata/Items/Gems/SkillGemShockwaveTotem	
+Blind I	Metadata/Items/Gems/SkillGemBlindSupport	Blind
+Blind II	Metadata/Items/Gems/SkillGemBlindSupportTwo	Blind
+Valako's Charge	Metadata/Items/Gems/SkillGemValakosCharge	
+Arc	Metadata/Items/Gems/SkillGemArc	
+Arctic Armour	Metadata/Items/Gems/SkillGemArcticArmour	
+Fire Penetration I	Metadata/Items/Gems/SkillGemFirePenetrationSupport	Fire Penetration
+Fire Penetration II	Metadata/Items/Gems/SkillGemFirePenetrationSupportTwo	Fire Penetration
+Cold Penetration	Metadata/Items/Gems/SkillGemColdPenetrationSupport	Cold Penetration
+Lightning Penetration	Metadata/Items/Gems/SkillGemLightningPenetrationSupport	Lightning Penetration
+Chain I	Metadata/Items/Gems/SkillGemChainSupport	Chain
+Chain II	Metadata/Items/Gems/SkillGemChainSupportTwo	Chain
+Chain III	Metadata/Items/Gems/SkillGemChainSupportThree	Chain
+Fork	Metadata/Items/Gems/SkillGemForkSupport	Fork
+Elemental Weakness	Metadata/Items/Gems/SkillGemElementalWeakness	
+Incinerate	Metadata/Items/Gems/SkillGemIncinerate	
+Spell Echo	Metadata/Items/Gems/SkillGemSpellEchoSupport	Spell Echo
+Elemental Army	Metadata/Items/Gems/SkillGemElementalArmySupport	Elemental Army
+Projectile Deceleration I	Metadata/Items/Gems/SkillGemProjectileDecelerationSupport	Projectile Speed
+Projectile Deceleration II	Metadata/Items/Gems/SkillGemProjectileDecelerationSupportTwo	Projectile Speed
+Vilenta's Propulsion	Metadata/Items/Gems/SkillGemVilentasPropulsionSupport	Projectile Speed
+Purity of Fire	Metadata/Items/Gems/SkillGemPurityOfFire	
+Purity of Ice	Metadata/Items/Gems/SkillGemPurityOfIce	
+Purity of Lightning	Metadata/Items/Gems/SkillGemPurityOfLightning	
+Impurity	Metadata/Items/Gems/SkillGemImpurity	
+Flameblast	Metadata/Items/Gems/SkillGemFlameblast	
+Barrage	Metadata/Items/Gems/SkillGemBarrage	
+Ball Lightning	Metadata/Items/Gems/SkillGemBallLightning	
+Bone Offering	Metadata/Items/Gems/SkillGemBoneOffering	
+Herald of Ash	Metadata/Items/Gems/SkillGemHeraldOfAsh	
+Herald of Ice	Metadata/Items/Gems/SkillGemHeraldOfIce	
+Herald of Thunder	Metadata/Items/Gems/SkillGemHeraldOfThunder	
+Blasphemy	Metadata/Items/Gems/SkillGemBlasphemy	
+Infernal Cry	Metadata/Items/Gems/SkillGemInfernallCry	
+Ice Bite I	Metadata/Items/Gems/SkillGemIceBiteSupport	Ice Bite
+Ice Bite II	Metadata/Items/Gems/SkillGemIceBiteSupportTwo	Ice Bite
+Bhatair's Vengeance	Metadata/Items/Gems/SkillGemBhatairsVengeanceSupport	Ice Bite
+Freeze	Metadata/Items/Gems/SkillGemFreezeSupport	Freeze
+Shock	Metadata/Items/Gems/SkillGemShockSupport	Shock
+Shattering Spite	Metadata/Items/Gems/SkillGemShatteringSpite	
+Righteous Descent	Metadata/Items/Gems/SkillGemRighteousDescent	
+Rolling Magma	Metadata/Items/Gems/SkillGemRollingMagma	
+Frost Bomb	Metadata/Items/Gems/SkillGemFrostBomb	
+Orb of Storms	Metadata/Items/Gems/SkillGemOrbOfStorms	
+Earthquake	Metadata/Items/Gems/SkillGemEarthquake	
+Contagion	Metadata/Items/Gems/SkillGemContagion	
+Wither	Metadata/Items/Gems/SkillGemWither	
+Essence Drain	Metadata/Items/Gems/SkillGemEssenceDrain	
+Controlled Destruction	Metadata/Items/Gems/SkillGemControlledDestructionSupport	Controlled Destruction
+Sunder	Metadata/Items/Gems/SkillGemSunder	
+Frostbolt	Metadata/Items/Gems/SkillGemFrostBolt	
+Elemental Focus	Metadata/Items/Gems/SkillGemElementalFocusSupport	Elemental Focus
+Skeletal Sniper	Metadata/Items/Gems/SkillGemSkeletalSniper	
+Skeletal Reaver	Metadata/Items/Gems/SkillGemSkeletalReaver	
+Skeletal Brute	Metadata/Items/Gems/SkillGemSkeletalBrute	
+Skeletal Frost Mage	Metadata/Items/Gems/SkillGemSkeletalFrostMage	
+Skeletal Storm Mage	Metadata/Items/Gems/SkillGemSkeletalStormMage	
+Skeletal Arsonist	Metadata/Items/Gems/SkillGemSkeletalArsonist	
+Skeletal Cleric	Metadata/Items/Gems/SkillGemSkeletalCleric	
+Azmerian Wolf	Metadata/Items/Gems/SkillGemAzmerianWolf	
+Mist Raven	Metadata/Items/Gems/SkillGemMistRaven	
+Spiraling Conspiracy	Metadata/Items/Gems/SkillGemSpiralingConspiracy	
+Wildfire	Metadata/Items/Gems/SkillGemWildfireSupport	Wildfire
+Bleed I	Metadata/Items/Gems/SkillGemBleedSupport	Bleed
+Bleed II	Metadata/Items/Gems/SkillGemBleedSupportTwo	Bleed
+Bleed III	Metadata/Items/Gems/SkillGemBleedSupportThree	Bleed
+Bleed IV	Metadata/Items/Gems/SkillGemBleedSupportFour	Bleed
+Poison I	Metadata/Items/Gems/SkillGemPoisonSupport	Poison
+Poison II	Metadata/Items/Gems/SkillGemPoisonSupportTwo	Poison
+Poison III	Metadata/Items/Gems/SkillGemPoisonSupportThree	Poison
+Maim	Metadata/Items/Gems/SkillGemMaimSupport	Maim
+Immolate	Metadata/Items/Gems/SkillGemImmolateSupport	Immolate
+Lasting Shock	Metadata/Items/Gems/SkillGemLastingShockSupport	Lasting Shock
+Brutality I	Metadata/Items/Gems/SkillGemBrutalitySupport	Brutality
+Brutality II	Metadata/Items/Gems/SkillGemBrutalitySupportTwo	Brutality
+Brutality III	Metadata/Items/Gems/SkillGemBrutalitySupportThree	Brutality
+Momentum	Metadata/Items/Gems/SkillGemMomentumSupport	Momentum
+Arcane Surge	Metadata/Items/Gems/SkillGemArcaneSurgeSupport	Arcane Surge
+Vulnerability	Metadata/Items/Gems/SkillGemVulnerability	
+Withering Touch	Metadata/Items/Gems/SkillGemWitheringTouchSupport	Withering Touch
+Soulrend	Metadata/Items/Gems/SkillGemSoulrend	
+Expand	Metadata/Items/Gems/SkillGemExpandSupport	Seal, Increased Area of Effect
+Unleash	Metadata/Items/Gems/SkillGemUnleashSupport	Seal
+Zarokh's Revolt	Metadata/Items/Gems/SkillGemZarokhsRevoltSupport	Seal
+Close Combat I	Metadata/Items/Gems/SkillGemCloseCombatSupport	Close Combat
+Close Combat II	Metadata/Items/Gems/SkillGemCloseCombatSupportTwo	Close Combat
+Rage I	Metadata/Items/Gems/SkillGemRageSupport	Rage
+Rage II	Metadata/Items/Gems/SkillGemRageSupportTwo	Rage
+Rage III	Metadata/Items/Gems/SkillGemRageSupportThree	Rage
+Plague Bearer	Metadata/Items/Gems/SkillGemPlagueBearer	
+Feeding Frenzy I	Metadata/Items/Gems/SkillGemFeedingFrenzySupport	Feeding Frenzy
+Feeding Frenzy II	Metadata/Items/Gems/SkillGemFeedingFrenzySupportTwo	Feeding Frenzy
+Meat Shield I	Metadata/Items/Gems/SkillGemMeatShieldSupport	Meat Shield
+Meat Shield II	Metadata/Items/Gems/SkillGemMeatShieldSupportTwo	Meat Shield
+Brutus' Brain	Metadata/Items/Gems/SkillGemBrutusBrainSupport	Meat Shield
+Infernal Legion I	Metadata/Items/Gems/SkillGemInfernalLegionSupport	Infernal Legion
+Infernal Legion II	Metadata/Items/Gems/SkillGemInfernalLegionSupportTwo	Infernal Legion
+Infernal Legion III	Metadata/Items/Gems/SkillGemInfernalLegionSupportThree	Infernal Legion
+Siege Ballista	Metadata/Items/Gems/SkillGemSiegeBallista	
+Second Wind I	Metadata/Items/Gems/SkillGemSecondWindSupport	Second Wind
+Second Wind II	Metadata/Items/Gems/SkillGemSecondWindSupportTwo	Second Wind
+Second Wind III	Metadata/Items/Gems/SkillGemSecondWindSupportThree	Second Wind
+Seismic Cry	Metadata/Items/Gems/SkillGemSeismicCry	
+Earthshatter	Metadata/Items/Gems/SkillGemEarthshatter	
+Sigil of Power	Metadata/Items/Gems/SkillGemSigilOfPower	
+Rite of Restoration	Metadata/Items/Gems/SkillGemSigilOfLife	
+Flame Wall	Metadata/Items/Gems/SkillGemFlameWall	
+Impending Doom	Metadata/Items/Gems/SkillGemImpendingDoomSupport	Impending Doom
+Hexblast	Metadata/Items/Gems/SkillGemHexblast	
+Exsanguinate	Metadata/Items/Gems/SkillGemExsanguinate	
+Reap	Metadata/Items/Gems/SkillGemReap	
+Lifetap	Metadata/Items/Gems/SkillGemBloodMagicSupport	Lifetap
+Atalui's Bloodletting	Metadata/Items/Gems/SkillGemAtaluiBloodlettingSupport	Lifetap
+Behead I	Metadata/Items/Gems/SkillGemBeheadSupport	Behead
+Behead II	Metadata/Items/Gems/SkillGemBeheadSupportTwo	Behead
+Einhar's Beastrite	Metadata/Items/Gems/SkillGemEinharsBeastriteSupport	Behead
+Execute I	Metadata/Items/Gems/SkillGemExecuteSupport	Execute
+Execute II	Metadata/Items/Gems/SkillGemExecuteSupportTwo	Execute
+Execute III	Metadata/Items/Gems/SkillGemExecuteSupportThree	Execute
+Boneshatter	Metadata/Items/Gems/SkillGemBoneshatter	
+Eye of Winter	Metadata/Items/Gems/SkillGemEyeOfWinter	
+Tornado	Metadata/Items/Gems/SkillGemTornado	
+Overcharge	Metadata/Items/Gems/SkillGemOverchargeSupport	Overcharge
+Lightning Conduit	Metadata/Items/Gems/SkillGemLightningConduit	
+Galvanic Field	Metadata/Items/Gems/SkillGemGalvanicField	
+Volcanic Fissure	Metadata/Items/Gems/SkillGemVolcanicFissure	
+Rapid Assault	Metadata/Items/Gems/SkillGemRapidAssault	
+Disengage	Metadata/Items/Gems/SkillGemDisengage	
+Blood Hunt	Metadata/Items/Gems/SkillGemBloodHunt	
+Whirling Slash	Metadata/Items/Gems/SkillGemWhirlingSlash	
+Spearfield	Metadata/Items/Gems/SkillGemSpearfield	
+Lightning Spear	Metadata/Items/Gems/SkillGemLightningSpear	
+Glacial Lance	Metadata/Items/Gems/SkillGemGlacialLance	
+Whirling Assault	Metadata/Items/Gems/SkillGemWhirlingAssault	
+Rolling Slam	Metadata/Items/Gems/SkillGemRollingSlam	
+Escape Shot	Metadata/Items/Gems/SkillGemEscapeShot	
+Supercharged Slam	Metadata/Items/Gems/SkillGemSuperchargedSlam	
+Wind Blast	Metadata/Items/Gems/SkillGemWindBlast	
+Wave of Frost	Metadata/Items/Gems/SkillGemWaveOfFrost	
+Ice Strike	Metadata/Items/Gems/SkillGemIceStrike	
+Jagged Ground I	Metadata/Items/Gems/SkillGemJaggedGroundSupport	Jagged Ground
+Jagged Ground II	Metadata/Items/Gems/SkillGemJaggedGroundSupportTwo	Jagged Ground
+Inexorable Critical I	Metadata/Items/Gems/SkillGemInevitableCriticalsSupport	Inexorable Critical
+Inexorable Critical II	Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo	Inexorable Critical
+Ruthless	Metadata/Items/Gems/SkillGemRuthlessSupport	Ruthless
+Compressed Duration I	Metadata/Items/Gems/SkillGemCompressedDurationSupport	Compressed Duration
+Compressed Duration II	Metadata/Items/Gems/SkillGemCompressedDurationSupportTwo	Compressed Duration
+Fist of War I	Metadata/Items/Gems/SkillGemFistOfWarSupport	Fist of War
+Fist of War II	Metadata/Items/Gems/SkillGemFistOfWarSupportTwo	Fist of War
+Fist of War III	Metadata/Items/Gems/SkillGemFistOfWarSupportThree	Fist of War
+Prolonged Duration I	Metadata/Items/Gems/SkillGemProlongedDurationSupport	Prolonged Duration
+Prolonged Duration II	Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo	Prolonged Duration
+Impact Shockwave	Metadata/Items/Gems/SkillGemImpactShockwaveSupport	Impact Shockwave
+Hex Bloom	Metadata/Items/Gems/SkillGemHexBloomSupport	Hex Bloom
+Glacial Cascade	Metadata/Items/Gems/SkillGemGlacialCascade	
+Comet	Metadata/Items/Gems/SkillGemComet	
+Consecrate	Metadata/Items/Gems/SkillGemStaffConsecrate	
+Artillery Ballista	Metadata/Items/Gems/SkillGemArtilleryBallista	
+Mana Tempest	Metadata/Items/Gems/SkillGemManaTempest	
+Killing Palm	Metadata/Items/Gems/SkillGemKillingPalm	
+Crushing Fear	Metadata/Items/Gems/SkillGemCrushingFear	
+Shattering Palm	Metadata/Items/Gems/SkillGemShatteringPalm	
+Volcano	Metadata/Items/Gems/SkillGemVolcano	
+Wolf Pack	Metadata/Items/Gems/SkillGemWolfPack	
+Cackling Companions	Metadata/Items/Gems/SkillGemHyenaCackle	
+Frost Nexus	Metadata/Items/Gems/SkillGemChillingIceSupport	Frost Nexus
+Spiral Volley	Metadata/Items/Gems/SkillGemSpiralVolley	
+Maul	Metadata/Items/Gems/SkillGemBearMaul	
+Rend	Metadata/Items/Gems/SkillGemWyvernRend	
+Pounce	Metadata/Items/Gems/SkillGemWolfPounce	
+Lightning Bolt	Metadata/Items/Gems/SkillGemLightningBolt	
+Rampage	Metadata/Items/Gems/SkillGemBearRampage	
+Shock Siphon	Metadata/Items/Gems/SkillGemEnergyShieldOnShockKillSupport	Shock Siphon
+Shock Conduction	Metadata/Items/Gems/SkillGemShockConductionSupport	Shock Conduction
+Shock Conduction II	Metadata/Items/Gems/SkillGemShockConductionSupportTwo	Shock Conduction
+Deep Freeze	Metadata/Items/Gems/SkillGemLastingFrostSupport	Deep Freeze
+Thunderstorm	Metadata/Items/Gems/SkillGemThunderstorm	
+Ignite I	Metadata/Items/Gems/SkillGemIgniteSupport	Ignite
+Ignite II	Metadata/Items/Gems/SkillGemIgniteSupportTwo	Ignite
+Ignite III	Metadata/Items/Gems/SkillGemIgniteSupportThree	Ignite
+Searing Flame I	Metadata/Items/Gems/SkillGemDeadlyIgnitesSupport	Searing Flame
+Searing Flame II	Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportTwo	Searing Flame
+Eternal Flame I	Metadata/Items/Gems/SkillGemIgniteDurationSupport	Eternal Flame
+Eternal Flame II	Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo	Eternal Flame
+Eternal Flame III	Metadata/Items/Gems/SkillGemIgniteDurationSupportThree	Eternal Flame
+Essence Harvest	Metadata/Items/Gems/SkillGemEssenceHarvestSupport	Essence Harvest
+Furious Slam	Metadata/Items/Gems/SkillGemFuriousSlam	
+Ferocious Roar	Metadata/Items/Gems/SkillGemFerociousRoar	
+Cast on Elemental Ailment	Metadata/Items/Gems/SkillGemCastOnElementalAilment	
+Cast on Melee Kill	Metadata/Items/Gems/SkillGemCastOnMeleeKill	
+Cast on Critical	Metadata/Items/Gems/SkillGemCastOnCriticalStrike	
+Exploit Weakness	Metadata/Items/Gems/SkillGemExploitWeaknessSupport	Exploit Weakness
+Barrier Invocation	Metadata/Items/Gems/SkillGemBarrierInvocation	
+Cast on Dodge	Metadata/Items/Gems/SkillGemCastOnDodge	
+Cast on Melee Stun	Metadata/Items/Gems/SkillGemCastOnMeleeStun	
+Enraged Warcry I	Metadata/Items/Gems/SkillGemEnragedWarcrySupport	Enraged Warcry
+Enraged Warcry II	Metadata/Items/Gems/SkillGemEnragedWarcrySupportTwo	Enraged Warcry
+Lingering Illusion	Metadata/Items/Gems/SkillGemLingeringIllusion	
+Ghost Dance	Metadata/Items/Gems/SkillGemGhostDance	
+Ancestral Warrior Totem	Metadata/Items/Gems/SkillGemAncestralWarriorTotem	
+Spell Totem	Metadata/Items/Gems/SkillGemMetaSpellTotem	
+Explosive Grenade	Metadata/Items/Gems/SkillGemExplosiveGrenade	
+Flash Grenade	Metadata/Items/Gems/SkillGemFlashGrenade	
+Oil Grenade	Metadata/Items/Gems/SkillGemOilGrenade	
+Gas Grenade	Metadata/Items/Gems/SkillGemToxicGrenade	
+Voltaic Grenade	Metadata/Items/Gems/SkillGemShockGrenade	
+Pain Offering	Metadata/Items/Gems/SkillGemPainOffering	
+Tempest Flurry	Metadata/Items/Gems/SkillGemTempestFlurry	
+Staggering Palm	Metadata/Items/Gems/SkillGemStaggeringPalm	
+Charged Staff	Metadata/Items/Gems/SkillGemChargedStaff	
+Siphoning Strike	Metadata/Items/Gems/SkillGemSiphoningStrike	
+Tempest Bell	Metadata/Items/Gems/SkillGemTempestBell	
+Chaos Bolt	Metadata/Items/Gems/SkillGemChaosbolt	
+Coiling Bolts	Metadata/Items/Gems/SkillGemCoilingBolts	
+Frozen Locus	Metadata/Items/Gems/SkillGemFrozenLocus	
+Bonestorm	Metadata/Items/Gems/SkillGemBonestorm	
+Bone Cage	Metadata/Items/Gems/SkillGemBoneCage	
+Neural Overload	Metadata/Items/Gems/SkillGemNeuralOverload	Electrocute
+Pinpoint Critical	Metadata/Items/Gems/SkillGemPinpointCritical	Pinpoint Critical
+Perpetual Charge	Metadata/Items/Gems/SkillGemPerpetualCharge	Perpetual Charge
+Corrosion	Metadata/Items/Gems/SkillGemCorrosion	Corrosion
+Unearth	Metadata/Items/Gems/SkillGemUnearth	
+Detonating Arrow	Metadata/Items/Gems/SkillGemDetonatingArrow	
+Poisonburst Arrow	Metadata/Items/Gems/SkillGemPoisonBurstArrow	
+Firebolt	Metadata/Items/Gems/SkillGemFirebolt	
+Toxic Growth	Metadata/Items/Gems/SkillGemToxicGrowth	
+Stormcaller Arrow	Metadata/Items/Gems/SkillGemStormcallerArrow	
+Phantasmal Arrow	Metadata/Items/Gems/SkillGemPhantasmalArrowPlayer	
+Lightning Rod	Metadata/Items/Gems/SkillGemLightningRod	
+Snipe	Metadata/Items/Gems/SkillGemSnipe	
+Gas Arrow	Metadata/Items/Gems/SkillGemGasArrow	
+Solar Orb	Metadata/Items/Gems/SkillGemSolarOrb	
+Fireball	Metadata/Items/Gems/SkillGemFireball	
+Electrocuting Arrow	Metadata/Items/Gems/SkillGemElectrocutingArrow	
+Snap	Metadata/Items/Gems/SkillGemSnap	
+Perfect Strike	Metadata/Items/Gems/SkillGemPerfectStrike	
+Raise Shield	Metadata/Items/Gems/SkillGemShieldBlock	
+Resonating Shield	Metadata/Items/Gems/SkillGemResonatingShield	
+Mana Remnants	Metadata/Items/Gems/SkillGemManaRemnants	
+Sanguine Revelry	Metadata/Items/Gems/SkillGemSanguineRevelry	
+Magma Barrier	Metadata/Items/Gems/SkillGemMagmaBarrier	
+Freezing Shards	Metadata/Items/Gems/SkillGemFreezingShards	
+Vine Arrow	Metadata/Items/Gems/SkillGemVineArrow	
+Rhoa Mount	Metadata/Items/Gems/SkillGemRhoaMount	
+Bursting Plague	Metadata/Items/Gems/SkillGemSupportBurstingPlague	Bursting Plague
+Decompose	Metadata/Items/Gems/SkillGemCorpseCloud	
+Fortress I	Metadata/Items/Gems/SkillGemWallFortress	Fortress
+Fortress II	Metadata/Items/Gems/SkillGemWallFortressTwo	Fortress
+Ahn's Citadel	Metadata/Items/Gems/SkillGemAhnsCitadelSupport	Fortress
+Frostfire	Metadata/Items/Gems/SkillGemFrostfireSupport	Frostfire
+Stormfire	Metadata/Items/Gems/SkillGemStormfireSupport	Stormfire
+Overabundance I	Metadata/Items/Gems/SkillGemIncreaseLimitSupport	Overabundance
+Overabundance II	Metadata/Items/Gems/SkillGemIncreaseLimitSupportTwo	Overabundance
+Electrocute	Metadata/Items/Gems/SkillGemElectrocuteSupport	Electrocute
+Eonyr's Thunder	Metadata/Items/Gems/SkillGemEonyrsThunderSupport	Electrocute
+Raging Spirits	Metadata/Items/Gems/SkillGemRagingSpirits	
+Wind Wave	Metadata/Items/Gems/SkillGemKnockbackWaveSupport	Wind Wave
+Biting Frost I	Metadata/Items/Gems/SkillGemBitingFrostSupport	Biting Frost
+Biting Frost II	Metadata/Items/Gems/SkillGemBitingFrostSupportTwo	Biting Frost
+Elemental Discharge	Metadata/Items/Gems/SkillGemElementalDischarge	Elemental Discharge
+Hourglass	Metadata/Items/Gems/SkillGemHourglassSupport	Grants Cooldown
+Fiery Death	Metadata/Items/Gems/SkillGemFieryDeathSupport	Fiery Death
+Twister	Metadata/Items/Gems/SkillGemTwister	
+Detonate Minion	Metadata/Items/Gems/SkillGemDetonateMinion	
+Explosive Spear	Metadata/Items/Gems/SkillGemExplosiveSpear	
+Thunderous Leap	Metadata/Items/Gems/SkillGemThunderousLeap	
+Wind Dancer	Metadata/Items/Gems/SkillGemWindDancer	
+Deadly Herald	Metadata/Items/Gems/SkillGemDeadlyHeraldsSupport	Deadly Heralds
+Mana Flare	Metadata/Items/Gems/SkillGemManaFlareSupport	Mana Flare
+Lockdown	Metadata/Items/Gems/SkillGemLockdownSupport	Lockdown
+Stun I	Metadata/Items/Gems/SkillGemStunSupport	Stun
+Stun II	Metadata/Items/Gems/SkillGemStunSupportTwo	Stun
+Stun III	Metadata/Items/Gems/SkillGemStunSupportThree	Stun
+Mobility	Metadata/Items/Gems/SkillGemMobilitySupport	Mobility
+Pin I	Metadata/Items/Gems/SkillGemPinSupport	Pin
+Pin II	Metadata/Items/Gems/SkillGemPinSupportTwo	Pin
+Pin III	Metadata/Items/Gems/SkillGemPinSupportThree	Pin
+Ambush	Metadata/Items/Gems/SkillGemAmbushSupport	Ambush
+Profane Ritual	Metadata/Items/Gems/SkillGemProfaneRitual	
+Soul Offering	Metadata/Items/Gems/SkillGemSoulOffering	
+Dark Effigy	Metadata/Items/Gems/SkillGemDarkEffigy	
+Bounty I	Metadata/Items/Gems/SkillGemBountySupport	Bounty
+Bounty II	Metadata/Items/Gems/SkillGemBountySupportTwo	Bounty
+Mana Bounty	Metadata/Items/Gems/SkillGemManaFlaskSupport	Bounty
+Life Bounty	Metadata/Items/Gems/SkillGemLifeFlaskSupport	Bounty
+Skeletal Warrior	Metadata/Items/Gems/SkillGemSkeletalWarrior	
+Minion Instability	Metadata/Items/Gems/SkillGemMinionInstabilitySupport	Minion Instability
+Heightened Curse	Metadata/Items/Gems/SkillGemCurseEffectSupport	Heightened Curse
+Corpse Conservation	Metadata/Items/Gems/SkillGemCorpseConservationSupport	Corpse Conservation
+Decaying Hex	Metadata/Items/Gems/SkillGemDecayingHexSupport	Decaying Hex
+Focused Curse	Metadata/Items/Gems/SkillGemFocusedCurseSupport	Focused Curse
+Ritualistic Curse	Metadata/Items/Gems/SkillGemRitualisticCurseSupport	Ritualistic Curse
+Minion Pact I	Metadata/Items/Gems/SkillGemMinionPactSupport	Minion Pact
+Minion Pact II	Metadata/Items/Gems/SkillGemMinionPactSupportTwo	Minion Pact
+Last Gasp	Metadata/Items/Gems/SkillGemLastGaspSupport	Last Gasp
+Tecrod's Revenge	Metadata/Items/Gems/SkillGemTecrodsRevengeSupport	Last Gasp
+Life Drain	Metadata/Items/Gems/SkillGemLifeOnCullSupport	Life Drain
+Soul Drain	Metadata/Items/Gems/SkillGemManaOnCullSupport	Soul Drain
+Grim Feast	Metadata/Items/Gems/SkillGemGrimFeast	
+Innervate	Metadata/Items/Gems/SkillGemInnervateSupport	Innervate
+Cast on Minion Death	Metadata/Items/Gems/SkillGemCastOnMinionDeath	
+Escalating Poison	Metadata/Items/Gems/SkillGemEscalatingPoisonSupport	Escalating Poison
+Charge Profusion I	Metadata/Items/Gems/SkillGemChargeProfusionSupport	Charge Profusion
+Charge Profusion II	Metadata/Items/Gems/SkillGemChargeProfusionSupportTwo	Charge Profusion
+Murderous Intent	Metadata/Items/Gems/SkillGemEmpoweredCullSupport	Murderous Intent
+Scavenged Plating	Metadata/Items/Gems/SkillGemScavengedPlating	
+Mana Drain	Metadata/Items/Gems/SkillGemManaDrain	
+Bone Blast	Metadata/Items/Gems/SkillGemBoneBlast	
+Blink	Metadata/Items/Gems/SkillGemBlinkReservation	
+Black Powder Blitz	Metadata/Items/Gems/SkillGemBlackPowderBlitzReservation	
+Molten Blast	Metadata/Items/Gems/SkillGemMoltenBlast	
+Malice	Metadata/Items/Gems/SkillGemMalice	
+Hammer of the Gods	Metadata/Items/Gems/SkillGemHammerOfTheGods	
+Living Bomb	Metadata/Items/Gems/SkillGemLivingBombPlayer	
+Stampede	Metadata/Items/Gems/SkillGemStampede	
+Shield Wall	Metadata/Items/Gems/SkillGemShieldWall	
+Fortifying Cry	Metadata/Items/Gems/SkillGemFortifyingCry	
+Ember Fusillade	Metadata/Items/Gems/SkillGemEmberFusillade	
+His Scattering Calamity	Metadata/Items/Gems/SkillGemScatteringCalamity	
+High Velocity Rounds	Metadata/Items/Gems/SkillGemHighVelocityRounds	
+Fragmentation Rounds	Metadata/Items/Gems/SkillGemFragmentationRounds	
+Siege Cascade	Metadata/Items/Gems/SkillGemSiegeCascade	
+Armour Piercing Rounds	Metadata/Items/Gems/SkillGemArmourPiercingRounds	
+Explosive Shot	Metadata/Items/Gems/SkillGemExplosiveShot	
+Incendiary Shot	Metadata/Items/Gems/SkillGemIncendiaryShot	
+Rapid Shot	Metadata/Items/Gems/SkillGemRapidShot	
+Glacial Bolt	Metadata/Items/Gems/SkillGemGlacialBolt	
+Permafrost Bolts	Metadata/Items/Gems/SkillGemPermafrostBolts	
+Hailstorm Rounds	Metadata/Items/Gems/SkillGemHailstormRounds	
+Ice Shards	Metadata/Items/Gems/SkillGemIceShards	
+Plasma Blast	Metadata/Items/Gems/SkillGemPlasmaBlast	
+Galvanic Shards	Metadata/Items/Gems/SkillGemGalvanicShards	
+Stormblast Bolts	Metadata/Items/Gems/SkillGemStormblastBolts	
+Shockburst Rounds	Metadata/Items/Gems/SkillGemShockburstRounds	
+Raging Cry	Metadata/Items/Gems/SkillGemRagingCrySupport	Raging Cry
+Armour Demolisher I	Metadata/Items/Gems/SkillGemArmourDemolisherSupport	Armour Demolisher
+Armour Demolisher II	Metadata/Items/Gems/SkillGemArmourDemolisherSupportTwo	Armour Demolisher
+Uruk's Smelting	Metadata/Items/Gems/SkillGemUruksSmeltingSupport	Armour Demolisher
+Rageforged I	Metadata/Items/Gems/SkillGemRageforgedSupport	Rageforged
+Rageforged II	Metadata/Items/Gems/SkillGemRageforgedSupportTwo	Rageforged
+Quarterstaff Strike	Metadata/Items/Gems/SkillGemPlayerDefaultQuarterstaff	
+Mace Strike	Metadata/Items/Gems/SkillGemPlayerDefault1HMace	
+Spear Stab	Metadata/Items/Gems/SkillGemPlayerDefaultSpear	
+Spear Throw	Metadata/Items/Gems/SkillGemPlayerDefaultSpearThrow	
+Bow Shot	Metadata/Items/Gems/SkillGemPlayerDefaultBow	
+Crossbow Shot	Metadata/Items/Gems/SkillGemPlayerDefaultCrossbow	
+Grenade	Metadata/Items/Gems/SkillGemPlayerDefaultGrenadeLauncher	
+Life Remnants	Metadata/Items/Gems/SkillGemAscendancyLifeRemnants	
+Explosive Concoction	Metadata/Items/Gems/SkillGemAscendancyExplosiveConcoction	
+Fulminating Concoction	Metadata/Items/Gems/SkillGemAscendancyFulminatingConcoction	
+Shattering Concoction	Metadata/Items/Gems/SkillGemAscendancyShatteringConcoction	
+Acidic Concoction	Metadata/Items/Gems/SkillGemAscendancyPoisonousConcoction	
+Bleeding Concoction	Metadata/Items/Gems/SkillGemAscendancyBleedingConcoction	
+Meditate	Metadata/Items/Gems/SkillGemAscendancyMeditate	
+Elemental Storm	Metadata/Items/Gems/SkillGemAscendancyElementalStorm	
+Unbound Avatar	Metadata/Items/Gems/SkillGemAscendancyUnboundAvatar	
+Summon Infernal Hound	Metadata/Items/Gems/SkillGemAscendancySummonInfernalHound	
+Navira, the Last Mirage	Metadata/Items/Gems/SkillGemAscendancySummonWaterDjinn	
+Ruzhan, the Blazing Sword	Metadata/Items/Gems/SkillGemAscendancySummonFireDjinn	
+Kelari, the Tainted Sands	Metadata/Items/Gems/SkillGemAscendancySummonSandDjinn	
+Kelari's Malediction	Metadata/Items/Gems/SkillGemAscendancyCorpseBeetles	
+Align Fate	Metadata/Items/Gems/SkillGemAscendancyAlignFate	
+Moment of Vulnerability	Metadata/Items/Gems/SkillGemAscendancyMomentOfVulnerability	
+Temporal Rift	Metadata/Items/Gems/SkillGemTemporalRift	
+Time Freeze	Metadata/Items/Gems/SkillGemTimeFreeze	
+Time Snap	Metadata/Items/Gems/SkillGemTimeSnap	
+Encase in Jade	Metadata/Items/Gems/SkillGemAscendancyEncasedInJade	
+Demon Form	Metadata/Items/Gems/SkillGemDemonForm	
+Sorcery Ward	Metadata/Items/Gems/SkillGemSorceryWard	
+Into the Breach	Metadata/Items/Gems/SkillGemIntoTheBreach	
+Ancestral Spirits	Metadata/Items/Gems/SkillGemAncestralSpriits	
+Ritual Sacrifice	Metadata/Items/Gems/SkillGemRitualSacrifice	
+Blood Boil	Metadata/Items/Gems/SkillGemBloodBoil	
+Vivid Stampede	Metadata/Items/Gems/SkillGemVividStampede	
+Wild Protector	Metadata/Items/Gems/SkillGemWildProtector	
+Hollow Form	Metadata/Items/Gems/SkillGemHollowForm	
+Hollow Focus	Metadata/Items/Gems/SkillGemHollowFocus	
+Hollow Resonance	Metadata/Items/Gems/SkillGemHollowResonance	
+Mirage Deadeye	Metadata/Items/Gems/SkillGemMirageDeadeye	
+Inevitable Agony	Metadata/Items/Gems/SkillGemInevitableAgony	
+Called Shots	Metadata/Items/Gems/SkillGemMetaDeadeyeMarks	
+Fire Spell on Hit	Metadata/Items/Gems/SkillGemCastFireSpellOnHit	
+Manifest Weapon	Metadata/Items/Gems/SkillGemManifestWeapon	
+Temper Weapon	Metadata/Items/Gems/SkillGemTemperWeapon	
+Supporting Fire	Metadata/Items/Gems/SkillGemSupportingFire	
+Void Illusion	Metadata/Items/Gems/SkillGemVoidIllusion	
+Armour Explosion	Metadata/Items/Gems/SkillGemArmourExplosionSupport	Armour Explosion
+Stomping Ground	Metadata/Items/Gems/SkillGemStompingGroundSupport	Stomping Ground
+Crescendo I	Metadata/Items/Gems/SkillGemCrescendoSupport	Crescendo
+Crescendo II	Metadata/Items/Gems/SkillGemCrescendoSupportTwo	Crescendo
+Crescendo III	Metadata/Items/Gems/SkillGemCrescendoSupportThree	Crescendo
+Fire Exposure	Metadata/Items/Gems/SkillGemFireExposureSupport	Fire Exposure
+Lightning Exposure	Metadata/Items/Gems/SkillGemLightningExposureSupport	Lightning Exposure
+Cold Exposure	Metadata/Items/Gems/SkillGemColdExposureSupport	Cold Exposure
+Deadly Poison I	Metadata/Items/Gems/SkillGemDeadlyPoisonSupport	Deadly Poison
+Deadly Poison II	Metadata/Items/Gems/SkillGemDeadlyPoisonSupportTwo	Deadly Poison
+Deep Cuts I	Metadata/Items/Gems/SkillGemDeepCutsSupport	Deep Cuts
+Deep Cuts II	Metadata/Items/Gems/SkillGemDeepCutsSupportTwo	Deep Cuts
+Corrupting Cry I	Metadata/Items/Gems/SkillGemCorruptingCrySupport	Corrupting Cry
+Corrupting Cry II	Metadata/Items/Gems/SkillGemCorruptingCrySupportTwo	Corrupting Cry
+Paquate's Pact	Metadata/Items/Gems/SkillGemCorruptingCrySupportThree	Corrupting Cry
+Window of Opportunity I	Metadata/Items/Gems/SkillGemWindowOfOpportunitySupport	Window of Opportunity
+Window of Opportunity II	Metadata/Items/Gems/SkillGemWindowOfOpportunitySupportTwo	Window of Opportunity
+Fire Mastery	Metadata/Items/Gems/SkillGemFireMasterySupport	Mastery
+Cold Mastery	Metadata/Items/Gems/SkillGemColdMasterySupport	Mastery
+Lightning Mastery	Metadata/Items/Gems/SkillGemLightningMasterySupport	Mastery
+Chaos Mastery	Metadata/Items/Gems/SkillGemChaosMasterySupport	Mastery
+Physical Mastery	Metadata/Items/Gems/SkillGemPhysicalMasterySupport	Mastery
+Minion Mastery	Metadata/Items/Gems/SkillGemMinionMasterySupport	Mastery
+Shockchain Arrow	Metadata/Items/Gems/SkillGemShockchainArrow	
+Vaulting Impact	Metadata/Items/Gems/SkillGemVaultingImpact	
+Storm Wave	Metadata/Items/Gems/SkillGemStormWave	
+Mantra of Destruction	Metadata/Items/Gems/SkillGemMantraOfDestruction	
+Swift Affliction I	Metadata/Items/Gems/SkillGemSwiftAfflictionSupport	Swift Affliction
+Swift Affliction II	Metadata/Items/Gems/SkillGemSwiftAfflictionSupportTwo	Swift Affliction
+Swift Affliction III	Metadata/Items/Gems/SkillGemSwiftAfflictionSupportThree	Swift Affliction
+Intense Agony	Metadata/Items/Gems/SkillGemIntenseAgonySupport	Intense Agony
+Drain Ailments	Metadata/Items/Gems/SkillGemDrainedAilmentSupport	Drain Ailments
+Chaotic Freeze	Metadata/Items/Gems/SkillGemChaoticFreezeSupport	Chaotic Freeze
+Combo Finisher I	Metadata/Items/Gems/SkillGemComboFinisherSupport	Combo Finisher
+Combo Finisher II	Metadata/Items/Gems/SkillGemComboFinisherSupportTwo	Combo Finisher
+Ailith's Chimes	Metadata/Items/Gems/SkillGemAilithLineageSupport	Ailith's Chimes
+Slow Potency	Metadata/Items/Gems/SkillGemSlowPotencySupport	Encumbrance
+Precision I	Metadata/Items/Gems/SkillGemPrecisionSupport	Precision
+Precision II	Metadata/Items/Gems/SkillGemPrecisionSupportTwo	Precision
+Clarity I	Metadata/Items/Gems/SkillGemClaritySupport	Clarity
+Clarity II	Metadata/Items/Gems/SkillGemClaritySupportTwo	Clarity
+Vitality I	Metadata/Items/Gems/SkillGemVitalitySupport	Vitality
+Vitality II	Metadata/Items/Gems/SkillGemVitalitySupportTwo	Vitality
+Herbalism I	Metadata/Items/Gems/SkillGemHerbalismSupport	Herbalism
+Herbalism II	Metadata/Items/Gems/SkillGemHerbalismSupportTwo	Herbalism
+Cannibalism I	Metadata/Items/Gems/SkillGemCannibalismSupport	Cannibalism
+Cannibalism II	Metadata/Items/Gems/SkillGemCannibalismSupportTwo	Cannibalism
+Rupture	Metadata/Items/Gems/SkillGemRuptureSupport	Rupture
+Culling Strike I	Metadata/Items/Gems/SkillGemCullingStrikeSupport	Culling Strike
+Culling Strike II	Metadata/Items/Gems/SkillGemCullingStrikeSupportTwo	Culling Strike
+Spell Cascade	Metadata/Items/Gems/SkillGemSpellCascadeSupport	Spell Cascade
+Armour Break I	Metadata/Items/Gems/SkillGemArmourBreakSupport	Armour Break
+Armour Break II	Metadata/Items/Gems/SkillGemArmourBreakSupportTwo	Armour Break
+Armour Break III	Metadata/Items/Gems/SkillGemArmourBreakSupportThree	Armour Break
+Longshot I	Metadata/Items/Gems/SkillGemFarCombatSupport	Longshot
+Longshot II	Metadata/Items/Gems/SkillGemFarCombatSupportTwo	Longshot
+Daze	Metadata/Items/Gems/SkillGemDazeSupport	Discombobulate
+Cursed Ground	Metadata/Items/Gems/SkillGemCursedGroundSupport	Cursed Ground
+Doedre's Undoing	Metadata/Items/Gems/SkillGemDoedresUndoingSupport	Cursed Ground
+Hayoxi's Fulmination	Metadata/Items/Gems/SkillGemHayoxisFulminationSupport	Cursed Ground
+Zerphi's Infamy	Metadata/Items/Gems/SkillGemZerphisLegacySupport	Zerphi's Legacy
+Helbrym's Hide	Metadata/Items/Gems/SkillGemHelbrymsHideSupport	Helbrym's Hide
+Elemental Armament I	Metadata/Items/Gems/SkillGemElementalArmamentSupport	Elemental Armament
+Elemental Armament II	Metadata/Items/Gems/SkillGemElementalArmamentSupportTwo	Elemental Armament
+Elemental Armament III	Metadata/Items/Gems/SkillGemElementalArmamentSupportThree	Elemental Armament
+Cooldown Recovery I	Metadata/Items/Gems/SkillGemCooldownRecoverySupport	Cooldown Recovery
+Cooldown Recovery II	Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo	Cooldown Recovery
+Elemental Expression	Metadata/Items/Gems/SkillGemAscendancyElementalExpression	
+Ice Shot	Metadata/Items/Gems/SkillGemIceShot	
+War Banner	Metadata/Items/Gems/SkillGemWarBanner	
+Defiance Banner	Metadata/Items/Gems/SkillGemDefianceBanner	
+Dread Banner	Metadata/Items/Gems/SkillGemDreadBanner	
+Freezing Mark	Metadata/Items/Gems/SkillGemFreezingMark	
+Voltaic Mark	Metadata/Items/Gems/SkillGemVoltaicMark	
+Hand of Chayula	Metadata/Items/Gems/SkillGemHandOfChayula	
+Time of Need	Metadata/Items/Gems/SkillGemTimeOfNeed	
+Elemental Invocation	Metadata/Items/Gems/SkillGemElementalInvocation	
+Attrition	Metadata/Items/Gems/SkillGemAttrition	
+Elemental Conflux	Metadata/Items/Gems/SkillGemElementalConflux	
+Emergency Reload	Metadata/Items/Gems/SkillGemEmergencyReload	
+Font of Blood	Metadata/Items/Gems/SkillGemBloodFountainSupport	Font
+Font of Mana	Metadata/Items/Gems/SkillGemManaFountainSupport	Font
+Aftershock I	Metadata/Items/Gems/SkillGemAftershockChanceSupport	Aftershock
+Aftershock II	Metadata/Items/Gems/SkillGemAftershockChanceSupportTwo	Aftershock
+Tectonic Slams	Metadata/Items/Gems/SkillGemSlamAftershocksSupport	Aftershock
+Cluster Grenade	Metadata/Items/Gems/SkillGemClusterGrenade	
+Tornado Shot	Metadata/Items/Gems/SkillGemTornadoShot	
+Charge Regulation	Metadata/Items/Gems/SkillGemChargeRegulation	
+Holy Descent	Metadata/Items/Gems/SkillGemHolyDescentSupport	Holy Descent
+Burning Inscription	Metadata/Items/Gems/SkillGemBurningRunesSupport	Burning Inscription
+Shard Scavenger	Metadata/Items/Gems/SkillGemShardScavenger	
+Double Barrel I	Metadata/Items/Gems/SkillGemDoubleBarrelSupport	Double Barrel
+Double Barrel II	Metadata/Items/Gems/SkillGemDoubleBarrelSupportTwo	Double Barrel
+Double Barrel III	Metadata/Items/Gems/SkillGemDoubleBarrelSupportThree	Double Barrel
+Ratha's Assault	Metadata/Items/Gems/SkillGemCombatReloadSupport	Double Barrel, Rapid Attacks
+Auto Reload	Metadata/Items/Gems/SkillGemAutoReloadSupport	Auto Reload
+Ammo Conservation I	Metadata/Items/Gems/SkillGemAmmoConservationSupport	Ammo Conservation
+Ammo Conservation II	Metadata/Items/Gems/SkillGemAmmoConservationSupportTwo	Ammo Conservation
+Ammo Conservation III	Metadata/Items/Gems/SkillGemAmmoConservationSupportThree	Ammo Conservation
+Arjun's Medal	Metadata/Items/Gems/SkillGemAmmoConservationSupportFour	Ammo Conservation
+Nimble Reload	Metadata/Items/Gems/SkillGemNimbleReloadSupport	Nimble Reload
+Fresh Clip I	Metadata/Items/Gems/SkillGemFreshClipSupport	Fresh Clip
+Fresh Clip II	Metadata/Items/Gems/SkillGemFreshClipSupportTwo	Fresh Clip
+Sacrificial Lamb I	Metadata/Items/Gems/SkillGemSacrificialLambSupport	Sacrificial Lamb
+Sacrificial Lamb II	Metadata/Items/Gems/SkillGemSacrificialLambSupportTwo	Sacrificial Lamb
+Overwhelming Presence	Metadata/Items/Gems/SkillGemOverwhelmingPresence	
+Alchemist's Boon	Metadata/Items/Gems/SkillGemAlchemistsBoon	
+Reaper's Invocation	Metadata/Items/Gems/SkillGemReapersInvocation	
+Sacrifice	Metadata/Items/Gems/SkillGemSacrifice	
+Archmage	Metadata/Items/Gems/SkillGemArchmage	
+Magnetic Salvo	Metadata/Items/Gems/SkillGemMagneticSalvo	
+Freezing Salvo	Metadata/Items/Gems/SkillGemFreezingSalvo	
+Berserk	Metadata/Items/Gems/SkillGemBerserk	
+Herald of Plague	Metadata/Items/Gems/SkillGemHeraldOfPlague	
+Herald of Blood	Metadata/Items/Gems/SkillGemHeraldOfBlood	
+Withering Presence	Metadata/Items/Gems/SkillGemWitheringPresence	
+Ravenous Swarm	Metadata/Items/Gems/SkillGemRavenousSwarm	
+Mirage Archer	Metadata/Items/Gems/SkillGemMirageArcher	
+Combat Frenzy	Metadata/Items/Gems/SkillGemCombatFrenzy	
+Cast on Block	Metadata/Items/Gems/SkillGemCastOnBlock	
+Curse on Block	Metadata/Items/Gems/SkillGemCastCurseOnBlock	
+Gathering Storm	Metadata/Items/Gems/SkillGemGatheringStorm	
+Branching Fissures I	Metadata/Items/Gems/SkillGemBranchingFissuresSupport	Fissures
+Branching Fissures II	Metadata/Items/Gems/SkillGemBranchingFissuresSupportTwo	Fissures
+Upheaval I	Metadata/Items/Gems/SkillGemUpheavalSupport	Fissures
+Upheaval II	Metadata/Items/Gems/SkillGemUpheavalSupportTwo	Fissures
+Kaom's Madness	Metadata/Items/Gems/SkillGemKaomsMadnessSupport	Fissures
+Lasting Ground	Metadata/Items/Gems/SkillGemLastingGroundSupport	Lasting Ground
+Ricochet I	Metadata/Items/Gems/SkillGemTerrainChainSupport	Ricochet
+Ricochet II	Metadata/Items/Gems/SkillGemTerrainChainSupportTwo	Ricochet
+Urgent Totems I	Metadata/Items/Gems/SkillGemUrgentTotemsSupport	Urgent Totems
+Urgent Totems II	Metadata/Items/Gems/SkillGemUrgentTotemsSupportTwo	Urgent Totems
+Urgent Totems III	Metadata/Items/Gems/SkillGemUrgentTotemsSupportThree	Urgent Totems
+Long Fuse I	Metadata/Items/Gems/SkillGemLongFuseSupport	Long Fuse
+Long Fuse II	Metadata/Items/Gems/SkillGemLongFuseSupportTwo	Long Fuse
+Payload	Metadata/Items/Gems/SkillGemPayloadSupport	Payload
+Potent Exposure	Metadata/Items/Gems/SkillGemPotentExposureSupport	Potent Exposure
+Reinforced Totems I	Metadata/Items/Gems/SkillGemReinforcedTotemsSupport	Reinforced Totems
+Reinforced Totems II	Metadata/Items/Gems/SkillGemReinforcedTotemsSupportTwo	Reinforced Totems
+Considered Casting	Metadata/Items/Gems/SkillGemConsideredCastingSupport	Considered Casting
+Wildshards I	Metadata/Items/Gems/SkillGemWildshardsSupport	Additional Projectiles
+Wildshards II	Metadata/Items/Gems/SkillGemWildshardsSupportTwo	Additional Projectiles
+Sione's Temper	Metadata/Items/Gems/SkillGemWildshardsSupportThree	Additional Projectiles
+Icicle	Metadata/Items/Gems/SkillGemIcicleSupport	Icicle
+Glacier	Metadata/Items/Gems/SkillGemGlacierSupport	Glacier
+Heft	Metadata/Items/Gems/SkillGemHeftSupport	Heft
+Rising Tempest	Metadata/Items/Gems/SkillGemTempestuousTempoSupport	Rising Tempest
+Extraction	Metadata/Items/Gems/SkillGemExtractionSupport	Extraction
+Astral Projection	Metadata/Items/Gems/SkillGemAstralProjectionSupport	Astral Projection
+Practiced Combo	Metadata/Items/Gems/SkillGemPracticedComboSupport	Practiced Combo
+Culmination I	Metadata/Items/Gems/SkillGemCulminationSupport	Culmination
+Culmination II	Metadata/Items/Gems/SkillGemCulminationSupportTwo	Culmination
+Expanse	Metadata/Items/Gems/SkillGemExpanseSupport	Grants Cooldown
+Excise	Metadata/Items/Gems/SkillGemExciseSupport	Grants Cooldown
+Execrate	Metadata/Items/Gems/SkillGemExecrateSupport	Grants Cooldown
+Energy Retention	Metadata/Items/Gems/SkillGemEnergyRetentionSupport	Energy Retention
+Ferocity	Metadata/Items/Gems/SkillGemFerocitySupport	Ferocity
+Sacrificial Offering	Metadata/Items/Gems/SkillGemSacrificialOfferingSupport	Sacrificial Offering
+Guatelitzi's Ablation	Metadata/Items/Gems/SkillGemGuatelitzisAblationSupport	Sacrificial Offering
+Danse Macabre	Metadata/Items/Gems/SkillGemDanseMacabreSupport	Danse Macabre
+Energy Capacitor	Metadata/Items/Gems/SkillGemEnergyCapacitorSupport	Energy Capacitor
+Boundless Energy I	Metadata/Items/Gems/SkillGemBoundlessEnergySupport	Boundless Energy
+Boundless Energy II	Metadata/Items/Gems/SkillGemBoundlessEnergySupportTwo	Boundless Energy
+Harmonic Remnants I	Metadata/Items/Gems/SkillGemFleetingRemnantsSupport	Harmonic Remnants
+Harmonic Remnants II	Metadata/Items/Gems/SkillGemFleetingRemnantsSupportTwo	Harmonic Remnants
+Fluke	Metadata/Items/Gems/SkillGemFlukeSupport	Fluke
+Ixchel's Torment	Metadata/Items/Gems/SkillGemFlukeSupportTwo	Fluke
+Zenith I	Metadata/Items/Gems/SkillGemZenithSupport	Zenith
+Zenith II	Metadata/Items/Gems/SkillGemZenithSupportTwo	Zenith
+Bidding I	Metadata/Items/Gems/SkillGemBiddingSupport	Bidding
+Bidding II	Metadata/Items/Gems/SkillGemBiddingSupportTwo	Bidding
+Bidding III	Metadata/Items/Gems/SkillGemBiddingSupportThree	Bidding
+Commandment	Metadata/Items/Gems/SkillGemCommandmentSupport	Commandment
+Adhesive Grenades I	Metadata/Items/Gems/SkillGemAdhesiveGrenadesSupport	Adhesive Grenades
+Adhesive Grenades II	Metadata/Items/Gems/SkillGemAdhesiveGrenadesSupportTwo	Adhesive Grenades
+Retaliate I	Metadata/Items/Gems/SkillGemRetaliateSupport	Retaliate
+Retaliate II	Metadata/Items/Gems/SkillGemRetaliateSupportTwo	Retaliate
+Salvo	Metadata/Items/Gems/SkillGemSalvoSupport	Additional Projectiles, Seal
+Cadence	Metadata/Items/Gems/SkillGemCadenceSupport	Cadence
+Volt	Metadata/Items/Gems/SkillGemVoltSupport	Volt
+Bone Shrapnel	Metadata/Items/Gems/SkillGemBoneShrapnelSupport	Bone Shrapnel
+Alignment I	Metadata/Items/Gems/SkillGemAlignmentSupport	Alignment
+Alignment II	Metadata/Items/Gems/SkillGemAlignmentSupportTwo	Alignment
+Alignment III	Metadata/Items/Gems/SkillGemAlignmentSupportThree	Alignment, Additional Projectiles
+Derange	Metadata/Items/Gems/SkillGemDerangeSupport	Derange
+Charged Shots I	Metadata/Items/Gems/SkillGemChargedShotsSupport	Charged Shots
+Charged Shots II	Metadata/Items/Gems/SkillGemChargedShotsSupportTwo	Charged Shots
+Profanity I	Metadata/Items/Gems/SkillGemProfanitySupport	Profanity
+Profanity II	Metadata/Items/Gems/SkillGemProfanitySupportTwo	Profanity
+Burgeon I	Metadata/Items/Gems/SkillGemBurgeonSupport	Burgeon
+Burgeon II	Metadata/Items/Gems/SkillGemBurgeonSupportTwo	Burgeon
+Steadfast I	Metadata/Items/Gems/SkillGemSteadfastSupport	Steadfast
+Steadfast II	Metadata/Items/Gems/SkillGemSteadfastSupportTwo	Steadfast
+Flamepierce	Metadata/Items/Gems/SkillGemFlamepierceSupport	Flamepierce
+Freezefork	Metadata/Items/Gems/SkillGemFreezeForkSupport	Freezefork
+Stormchain	Metadata/Items/Gems/SkillGemStormchainSupport	Stormchain
+Verglas	Metadata/Items/Gems/SkillGemVerglasSupport	Verglas
+Embitter	Metadata/Items/Gems/SkillGemEmbitterSupport	Embitter
+Battershout	Metadata/Items/Gems/SkillGemBattershoutSupport	Battershout
+Abiding Hex	Metadata/Items/Gems/SkillGemAbidingHexSupport	Abiding Hex
+Rusted Spikes	Metadata/Items/Gems/SkillGemRustedSpikesSupport	Rusted Spikes
+Crazed Minions	Metadata/Items/Gems/SkillGemCrazedMinionsSupport	Crazed Minions
+Spectral Volley	Metadata/Items/Gems/SkillGemSpectralVolleySupport	Spectral Volley
+Deathmarch	Metadata/Items/Gems/SkillGemDeathmarchSupport	Deathmarch
+Acrimony	Metadata/Items/Gems/SkillGemAcrimonySupport	Acrimony
+Concoct I	Metadata/Items/Gems/SkillGemConcoctSupport	Concoct
+Concoct II	Metadata/Items/Gems/SkillGemConcoctSupportTwo	Concoct
+Ambrosia	Metadata/Items/Gems/SkillGemAmbrosiaSupport	Ambrosia
+Ambrosia II	Metadata/Items/Gems/SkillGemAmbrosiaSupportTwo	Ambrosia
+Persistent Ground I	Metadata/Items/Gems/SkillGemPersistentGroundSupport	Persistent Ground
+Persistent Ground II	Metadata/Items/Gems/SkillGemPersistentGroundSupportTwo	Persistent Ground
+Persistent Ground III	Metadata/Items/Gems/SkillGemPersistentGroundSupportThree	Persistent Ground
+Selfless Remnants	Metadata/Items/Gems/SkillGemSelflessRemnantsSupport	Selfless Remnants
+Remnant Potency I	Metadata/Items/Gems/SkillGemRemnantPotencySupport	Remnant Potency
+Remnant Potency II	Metadata/Items/Gems/SkillGemRemnantPotencySupportTwo	Remnant Potency
+Remnant Potency III	Metadata/Items/Gems/SkillGemRemnantPotencySupportThree	Remnant Potency
+Reverberate	Metadata/Items/Gems/SkillGemReverberateSupport	Reverberate
+Clash	Metadata/Items/Gems/SkillGemClashSupport	Clash
+Malady	Metadata/Items/Gems/SkillGemMaladySupport	Malady
+Syzygy	Metadata/Items/Gems/SkillGemSyzygySupport	Syzygy
+Overextend	Metadata/Items/Gems/SkillGemOverextendSupport	Overextend
+Retreat I	Metadata/Items/Gems/SkillGemRetreatSupport	Retreat
+Retreat II	Metadata/Items/Gems/SkillGemRetreatSupportTwo	Retreat
+Retreat III	Metadata/Items/Gems/SkillGemRetreatSupportThree	Retreat
+Pursuit I	Metadata/Items/Gems/SkillGemPursuitSupport	Pursuit
+Pursuit II	Metadata/Items/Gems/SkillGemPursuitSupportTwo	Pursuit
+Pursuit III	Metadata/Items/Gems/SkillGemPursuitSupportThree	Pursuit
+Overreach	Metadata/Items/Gems/SkillGemOverreachSupport	Increased Area of Effect
+Commiserate	Metadata/Items/Gems/SkillGemCommiserateSupport	Commiserate
+Blindside	Metadata/Items/Gems/SkillGemBlindsideSupport	Blindside
+Hit and Run	Metadata/Items/Gems/SkillGemHitAndRunSupport	Hit and Run
+Crackling Barrier	Metadata/Items/Gems/SkillGemCracklingBarrierSupport	Crackling Barrier
+Defy I	Metadata/Items/Gems/SkillGemDefySupport	Defy
+Defy II	Metadata/Items/Gems/SkillGemDefySupportTwo	Defy
+Volatility	Metadata/Items/Gems/SkillGemVolatilitySupport	Volatility
+Muster	Metadata/Items/Gems/SkillGemMusterSupport	Muster
+Hulking Minions	Metadata/Items/Gems/SkillGemHulkingMinionsSupport	Hulking Minions
+Caltrops	Metadata/Items/Gems/SkillGemCaltropsSupport	Caltrops
+Haemocrystals	Metadata/Items/Gems/SkillGemHaemocrystalsSupport	Haemocrystals
+Spar	Metadata/Items/Gems/SkillGemSparSupport	Spar
+Dauntless	Metadata/Items/Gems/SkillGemDauntlessSupport	Dauntless
+Magnetic Remnants	Metadata/Items/Gems/SkillGemMagneticRemnantsSupport	Magnetism
+Ancestral Call I	Metadata/Items/Gems/SkillGemAncestralCallSupport	Ancestral Call
+Ancestral Call II	Metadata/Items/Gems/SkillGemAncestralCallSupportTwo	Ancestral Call
+Quill Burst	Metadata/Items/Gems/SkillGemQuillburstSupport	Quill Burst
+Ancestral Aid	Metadata/Items/Gems/SkillGemAncestralAidSupport	Ancestral Call
+Shocking Leap	Metadata/Items/Gems/SkillGemShockingLeapSupport	Shocking Leap
+Barbs I	Metadata/Items/Gems/SkillGemBarbsSupport	Barbs
+Barbs II	Metadata/Items/Gems/SkillGemBarbsSupportTwo	Barbs
+Barbs III	Metadata/Items/Gems/SkillGemBarbsSupportThree	Barbs
+Arms Length	Metadata/Items/Gems/SkillGemArmsLengthSupport	Arms' Length
+Charm Bounty	Metadata/Items/Gems/SkillGemCharmBountySupport	Bounty
+Thornskin I	Metadata/Items/Gems/SkillGemThornskinSupport	Thornskin
+Thornskin II	Metadata/Items/Gems/SkillGemThornskinSupportTwo	Thornskin
+Mysticism I	Metadata/Items/Gems/SkillGemMysticismSupport	Mysticism
+Mysticism II	Metadata/Items/Gems/SkillGemMysticismSupportTwo	Mysticism
+Direstrike I	Metadata/Items/Gems/SkillGemDirestrikeSupport	Direstrike
+Direstrike II	Metadata/Items/Gems/SkillGemDirestrikeSupportTwo	Direstrike
+Upwelling I	Metadata/Items/Gems/SkillGemUpwellingSupport	Upwellling
+Upwelling II	Metadata/Items/Gems/SkillGemUpwellingSupportTwo	Upwellling
+Warm Blooded	Metadata/Items/Gems/SkillGemWarmBloodedSupport	Warm Blooded
+Cool Headed	Metadata/Items/Gems/SkillGemCoolHeadedSupport	Cool Headed
+Strong Hearted	Metadata/Items/Gems/SkillGemStrongHeartedSupport	Strong Hearted
+Untouchable	Metadata/Items/Gems/SkillGemUntouchableSupport	Untouchable
+Refraction I	Metadata/Items/Gems/SkillGemRefractionSupport	Refraction
+Refraction II	Metadata/Items/Gems/SkillGemRefractionSupportTwo	Refraction
+Refraction III	Metadata/Items/Gems/SkillGemRefractionSupportThree	Refraction
+Cirel's Cultivation	Metadata/Items/Gems/SkillGemCirelsCultivationSupport	Totemic Control
+Splinter Totem I	Metadata/Items/Gems/SkillGemSplinteringTotemSupport	Totemic Control
+Splinter Totem II	Metadata/Items/Gems/SkillGemSplinteringTotemSupportTwo	Totemic Control
+Punch Through	Metadata/Items/Gems/SkillGemPunchThroughSupport	Punch Through
+Rip	Metadata/Items/Gems/SkillGemRipSupport	Rip
+Tear	Metadata/Items/Gems/SkillGemTearSupport	Tear
+Brink I	Metadata/Items/Gems/SkillGemBrinkSupport	Brink
+Brink II	Metadata/Items/Gems/SkillGemBrinkSupportTwo	Brink
+Tireless	Metadata/Items/Gems/SkillGemTirelessSupport	Tireless
+Volcanic Eruption	Metadata/Items/Gems/SkillGemVolcanicEruptionSupport	Volcanic Eruption
+Frenzied Riposte	Metadata/Items/Gems/SkillGemFrenziedRiposteSupport	Retort
+Heightened Charges	Metadata/Items/Gems/SkillGemHeightenedChargesSupport	Twofold
+Incision	Metadata/Items/Gems/SkillGemIncisionSupport	Incision
+Catharsis	Metadata/Items/Gems/SkillGemCatharsisSupport	Catharsis
+Delayed Gratification	Metadata/Items/Gems/SkillGemDelayedGratificationSupport	Delayed Gratification
+Loyalty	Metadata/Items/Gems/SkillGemLoyaltySupport	Loyalty
+Romira's Requital	Metadata/Items/Gems/SkillGemRomirasRequitalSupport	Loyalty
+Rearm I	Metadata/Items/Gems/SkillGemRearmSupport	Rearm
+Rearm II	Metadata/Items/Gems/SkillGemRearmSupportTwo	Rearm
+Delayed Reaction	Metadata/Items/Gems/SkillGemDelayedReactionSupport	Delayed Reaction
+Gambleshot	Metadata/Items/Gems/SkillGemGambleshotSupport	Gambleshot
+Unerring Power	Metadata/Items/Gems/SkillGemUnerringPowerSupport	Unerring Power
+Impale	Metadata/Items/Gems/SkillGemImpaleSupport	Impale
+Perfection	Metadata/Items/Gems/SkillGemPerfectionSupport	Perfection
+Deliberation	Metadata/Items/Gems/SkillGemDeliberationSupport	Deliberation
+Short Fuse I	Metadata/Items/Gems/SkillGemShortFuseSupport	Short Fuse
+Short Fuse II	Metadata/Items/Gems/SkillGemShortFuseSupportTwo	Short Fuse
+Undermine	Metadata/Items/Gems/SkillGemUndermineSupport	Undermine
+Mark for Death	Metadata/Items/Gems/SkillGemMarkForDeathSupport	Mark for Death
+Mark for Death II	Metadata/Items/Gems/SkillGemMarkForDeathSupportTwo	Mark for Death
+Admixture	Metadata/Items/Gems/SkillGemAdmixtureSupport	Admixture
+Stoicism I	Metadata/Items/Gems/SkillGemStoicismSupport	Stoicism
+Stoicism II	Metadata/Items/Gems/SkillGemStoicismSupportTwo	Stoicism
+Relentless Rage	Metadata/Items/Gems/SkillGemRelentlessRageSupport	Relentless Rage
+Brambleslam	Metadata/Items/Gems/SkillGemBrambleslamSupport	Brambleslam
+Inhibitor	Metadata/Items/Gems/SkillGemChargeInhibitionSupport	Inhibitor
+Static Shocks	Metadata/Items/Gems/SkillGemStaticShocksSupport	Static Shocks
+Hardy Totems I	Metadata/Items/Gems/SkillGemHardyTotemsSupport	Hardy Totems
+Hardy Totems II	Metadata/Items/Gems/SkillGemHardyTotemsSupportTwo	Hardy Totems
+Tawhoa's Tending	Metadata/Items/Gems/SkillGemHardyTotemsSupportThree	Hardy Totems
+Encroaching Ground	Metadata/Items/Gems/SkillGemEncroachingGroundSupport	Encroaching Ground
+Whirlwind Lance	Metadata/Items/Gems/SkillGemWhirlwindLance	
+Primal Strikes	Metadata/Items/Gems/SkillGemPrimalStrikes	
+Cull The Weak	Metadata/Items/Gems/SkillGemCullTheWeak	
+Fangs of Frost	Metadata/Items/Gems/SkillGemFangsOfFrost	
+Wind Serpent's Fury	Metadata/Items/Gems/SkillGemWindSerpentsFury	
+Rake	Metadata/Items/Gems/SkillGemRake	
+Bloodhound's Mark	Metadata/Items/Gems/SkillGemBloodhoundsMark	
+Tame Beast	Metadata/Items/Gems/SkillGemTameBeast	
+Spear of Solaris	Metadata/Items/Gems/SkillGemSpearOfSolaris	
+Storm Lance	Metadata/Items/Gems/SkillGemStormLance	
+Parry	Metadata/Items/Gems/SkillGemParry	
+Elemental Sundering	Metadata/Items/Gems/SkillGemElementalSundering	
+Companion: {0}	Metadata/Items/Gems/SkillGemSummonBeast	
+Cast on Charm Use	Metadata/Items/Gems/SkillGemCastOnCharmUse	
+Trinity	Metadata/Items/Gems/SkillGemTrinity	
+Trail of Caltrops	Metadata/Items/Gems/SkillGemTrailOfCaltrops	
+Elemental Surge	Metadata/Items/Gems/SkillGemAscendancyTriggerElementalSurge	
+Chaotic Surge	Metadata/Items/Gems/SkillGemChaosSpearTriggerChaosSurge	
+Thundergod's Wrath	Metadata/Items/Gems/SkillGemCastLightningSpellOnHit	
+Convalescence	Metadata/Items/Gems/SkillGemConvalescence	
+Gemini Surge	Metadata/Items/Gems/SkillGemGeminiSurge	
+Wing Blast	Metadata/Items/Gems/SkillGemWingBlast	
+Bursting Fen Toad	Metadata/Items/Gems/SkillGemExplodingPoisonToad	
+Oil Barrage	Metadata/Items/Gems/SkillGemOilBarrage	
+Iron Ward	Metadata/Items/Gems/SkillGemIronWard	
+Flame Breath	Metadata/Items/Gems/SkillGemWyvernFlameBreath	
+Entangle	Metadata/Items/Gems/SkillGemEntangle	
+Ice Fragments	Metadata/Items/Gems/SkillGemIceFragments	
+Shred	Metadata/Items/Gems/SkillGemWolfShred	
+Fury of the Mountain	Metadata/Items/Gems/SkillGemBearFuryOfTheMountain	
+Cross Slash	Metadata/Items/Gems/SkillGemWolfCrossSlash	
+Icestorm	Metadata/Items/Gems/SkillGemIcestorm	
+Pinnacle of Power	Metadata/Items/Gems/SkillGemPinnacleOfPower	
+Requiem	Metadata/Items/Gems/SkillGemCrossbowRequiem	
+Lunar Assault	Metadata/Items/Gems/SkillGemLunarAssault	
+Heart of Ice	Metadata/Items/Gems/SkillGemHeartOfIce	
+Devour	Metadata/Items/Gems/SkillGemWyvernDevour	
+Thrashing Vines	Metadata/Items/Gems/SkillGemThrashingVines	
+Lunar Blessing	Metadata/Items/Gems/SkillGemWolfLunarBlessing	
+Arctic Howl	Metadata/Items/Gems/SkillGemWolfArcticHowl	
+Living Lightning	Metadata/Items/Gems/SkillGemLivingLightningSupport	Living Lightning
+Living Lightning II	Metadata/Items/Gems/SkillGemLivingLightningSupportTwo	Living Lightning
+Frozen Spite	Metadata/Items/Gems/SkillGemFrozenSpiteSupport	Frozen Spite
+Electromagnetism	Metadata/Items/Gems/SkillGemShockingRiftSupport	Electromagnetism
+Dominus' Grasp	Metadata/Items/Gems/SkillGemPietysMercySupport	Dominus' Grasp
+Flame Pillar	Metadata/Items/Gems/SkillGemFlamePillarSupport	Flame Pillar
+Streamlined Rounds	Metadata/Items/Gems/SkillGemStreamlinedRoundsSupport	Streamlined Rounds
+Perfected Endurance	Metadata/Items/Gems/SkillGemPerfectEnduranceSupport	Perfected Endurance
+Enduring Impact I	Metadata/Items/Gems/SkillGemHeavyStunEnduranceSupportOne	Enduring Impact
+Enduring Impact II	Metadata/Items/Gems/SkillGemHeavyStunEnduranceSupportTwo	Enduring Impact
+Crater	Metadata/Items/Gems/SkillGemCraterSupport	Crater
+Vanguard I	Metadata/Items/Gems/SkillGemVanguardSupport	Vanguard
+Vanguard II	Metadata/Items/Gems/SkillGemVanguardSupportTwo	Vanguard
+Crystalline Shards	Metadata/Items/Gems/SkillGemCrystallineShardsSupport	Crystalline Shards
+Skittering Stone I	Metadata/Items/Gems/SkillGemSkitteringStoneSupport	Skittering Stone
+Skittering Stone II	Metadata/Items/Gems/SkillGemSkitteringStoneSupportTwo	Skittering Stone
+Dialla's Desire	Metadata/Items/Gems/SkillGemDiallasDesireSupport	Dialla's Desire
+Kalisa's Crescendo	Metadata/Items/Gems/SkillGemKalisasCrescendoSupport	Kalisa's Crescendo
+Durability	Metadata/Items/Gems/SkillGemDurabilitySupport	Durability
+Xoph's Pyre	Metadata/Items/Gems/SkillGemXophsPyreSupport	Breachlord
+Esh's Radiance	Metadata/Items/Gems/SkillGemEshsRadianceSupport	Breachlord
+Tul's Stillness	Metadata/Items/Gems/SkillGemTulsStillnessSupport	Breachlord
+Uul-Netol's Embrace	Metadata/Items/Gems/SkillGemUulNetolsEmbraceSupport	Breachlord
+Rakiata's Flow	Metadata/Items/Gems/SkillGemRakiatasFlowSupport	Rakiata's Flow
+Rigwald's Ferocity	Metadata/Items/Gems/SkillGemRigwaldsFerocitySupport	Rigwald's Ferocity
+Uhtred's Exodus	Metadata/Items/Gems/SkillGemUhtredExodusSupport	Uhtred of Kalguur
+Uhtred's Omen	Metadata/Items/Gems/SkillGemUhtredOmenSupport	Uhtred of Kalguur
+Uhtred's Augury	Metadata/Items/Gems/SkillGemUhtredAugurySupport	Uhtred of Kalguur
+Daresso's Passion	Metadata/Items/Gems/SkillGemDaressosPassionSupport	Daresso's Passion
+Atziri's Allure	Metadata/Items/Gems/SkillGemAtzirisAllureSupport	Atziri's Allure
+Atziri's Communion	Metadata/Items/Gems/SkillGemAtzirisCommunionSupport	Atziri's Communion
+Atziri's Impatience	Metadata/Items/Gems/SkillGemAtzirisImpatienceSupport	Cooldown Recovery
+Tacati's Ire	Metadata/Items/Gems/SkillGemTacatisIreSupport	Tacati's Ire
+Zarokh's Refrain	Metadata/Items/Gems/SkillGemZarokhsRefrainSupport	Spell Echo
+Garukhan's Resolve	Metadata/Items/Gems/SkillGemGarukhansResolveSupport	Garukhan's Resolve
+Kurgal's Leash	Metadata/Items/Gems/SkillGemKurgalsLeashSupport	Blackblood
+Kulemak's Dominion	Metadata/Items/Gems/SkillGemKulemaksDominionSupport	Kulemak's Dominion
+Amanamu's Tithe	Metadata/Items/Gems/SkillGemAmanamusTitheSupport	Amanamu's Tithe
+Varashta's Blessing	Metadata/Items/Gems/SkillGemVarashtasBlessingSupport	Varashta's Blessing
+Arbiter's Ignition	Metadata/Items/Gems/SkillGemArbitersIngitionSupport	Arbiter's Ignition
+Arakaali's Lust	Metadata/Items/Gems/SkillGemArakaalisLustSupport	Arakaali's Lust
+Tasalio's Rhythm	Metadata/Items/Gems/SkillGemTasaliosRhythmSupport	Perfection
+Xibaqua's Rending	Metadata/Items/Gems/SkillGemXibaquasRendingSupport	Xibaqua's Rending
+Khatal's Rejuvenation	Metadata/Items/Gems/SkillGemKhatalsRejuvenationSupport	Khatal's Rejuvenation
+Morgana's Tempest	Metadata/Items/Gems/SkillGemMorganasTempestSupport	Advancing Storm, Overabundance
+Forge Hammer	Metadata/Items/Gems/SkillGemForgeHammer	
+Fulmination	Metadata/Items/Gems/SkillGemFulmination	
+Mortar Cannon	Metadata/Items/Gems/SkillGemMortarCannon	
+Ancestral Cry	Metadata/Items/Gems/SkillGemAncestralCry	
+Primal Bounty	Metadata/Items/Gems/SkillGemPrimalBounty	
+Feast of Flesh	Metadata/Items/Gems/SkillGemFeastOfFlesh	
+Toxic Domain	Metadata/Items/Gems/SkillGemToxicDomain	
+Spellslinger	Metadata/Items/Gems/SkillGemSpellslinger	
+Ice-Tipped Arrows	Metadata/Items/Gems/SkillGemIceTippedArrows	
+Crackling Palm	Metadata/Items/Gems/SkillGemCracklingPalm	
+Future-Past	Metadata/Items/Gems/SkillGemFuturePast	
+Runic Tempering	Metadata/Items/Gems/SkillGemRunicTempering	
+His Winnowing Flame	Metadata/Items/Gems/SkillGemHisWinnowingFlame	
+His Foul Emergence	Metadata/Items/Gems/SkillGemHisFoulEmergence	
+Siphon Elements	Metadata/Items/Gems/SkillGemSiphonElements	
+Frost Darts	Metadata/Items/Gems/SkillGemFrostDarts	
+Abyssal Apparition	Metadata/Items/Gems/SkillGemTriggeredAbyssalApparition	
+Creeping Chill	Metadata/Items/Gems/SkillGemCreepingChillSupport	Creeping Chill
+Briarpatch	Metadata/Items/Gems/SkillGemBriarpatch	
+Eternal Rage	Metadata/Items/Gems/SkillGemEternalRage	
+Savage Fury	Metadata/Items/Gems/SkillGemSavageFury	
+Walking Calamity	Metadata/Items/Gems/SkillGemWalkingCalamity	
+The Stars Answer	Metadata/Items/Gems/SkillGemTheStarsAnswer	
+Apocalypse	Metadata/Items/Gems/SkillGemApocalypse	
+Mark of Siphoning	Metadata/Items/Gems/SkillGemMarkOfSiphoningSupport	Mark of Siphoning
+Mark of Siphoning II	Metadata/Items/Gems/SkillGemMarkOfSiphoningSupportTwo	Mark of Siphoning
+Thrill of the Kill	Metadata/Items/Gems/SkillGemThrillOfTheKillSupport	Thrill of the Kill
+Thrill of the Kill II	Metadata/Items/Gems/SkillGemThrillOfTheKillSupportTwo	Thrill of the Kill
+Exposing Cry	Metadata/Items/Gems/SkillGemExposingCrySupport	Exposing Cry
+Opening Move	Metadata/Items/Gems/SkillGemOpeningMoveSupport	Opening Move
+Accelerated Growth	Metadata/Items/Gems/SkillGemExplosiveGrowthSupport	Accelerated Growth
+Accelerated Growth II	Metadata/Items/Gems/SkillGemExplosiveGrowthSupportTwo	Accelerated Growth
+Fan The Flames	Metadata/Items/Gems/SkillGemFanTheFlamesSupport	Fan The Flames
+Fan The Flames II	Metadata/Items/Gems/SkillGemFanTheFlamesSupportTwo	Fan The Flames
+Coursing Current	Metadata/Items/Gems/SkillGemDeadlyCurrentSupport	Coursing Current
+Mirror of Refraction	Metadata/Items/Gems/SkillGemMirrorOfRefraction	
+Barkskin	Metadata/Items/Gems/SkillGemBarkskin	
+Feral Invocation	Metadata/Items/Gems/SkillGemFeralInvocation	
+Poison Spores	Metadata/Items/Gems/SkillGemPoisonSporesSupport	Poison Spores
+Deadly Resolve	Metadata/Items/Gems/SkillGemDangerousResolveSupport	Deadly Resolve
+Advancing Storm	Metadata/Items/Gems/SkillGemAdvancingStormSupport	Advancing Storm
+Echoing Cry	Metadata/Items/Gems/SkillGemEchoingCrySupport	Echoing Cry
+Gorge	Metadata/Items/Gems/SkillGemGorgeSupport	Gorge
+Empowered Sparks I	Metadata/Items/Gems/SkillGemEmpoweredSparksSupport	Empowered Sparks
+Controlled Hazard	Metadata/Items/Gems/SkillGemControlledHazardSupport	Delayed Reaction
+Brittle Armour	Metadata/Items/Gems/SkillGemBrittleArmourSupport	Armour Break
+Rending Apex	Metadata/Items/Gems/SkillGemRendingApexSupport	Rending Apex
+Practical Magic I	Metadata/Items/Gems/SkillGemPracticalMagicSupport	Practical Magic
+Practical Magic II	Metadata/Items/Gems/SkillGemPracticalMagicSupportTwo	Practical Magic
+Blazing Critical	Metadata/Items/Gems/SkillGemBlazingCriticalSupport	Blazing Critical
+Concussive Spells	Metadata/Items/Gems/SkillGemConcussiveSpellsSupport	Concussive Spells
+Eternal Mark	Metadata/Items/Gems/SkillGemEternalMarkSupport	Eternal Mark
+Catalysing Elements	Metadata/Items/Gems/SkillGemCatalysingElementsSupport	Elemental Discharge
+Nova Projectiles II	Metadata/Items/Gems/SkillGemNovaProjectilesTwoSupport	Additional Projectiles, Nova Projectiles
+Charged Mark	Metadata/Items/Gems/SkillGemChargedMarkSupport	Charged Mark
+Minion Splash I	Metadata/Items/Gems/SkillGemMinionMeleeSplashSupport	Minion Area of Effect
+Minion Splash II	Metadata/Items/Gems/SkillGemMinionMeleeSplashSupportTwo	Minion Area of Effect
+Archon of Chayula	Metadata/Items/Gems/SkillGemArchonOfChayula	
+Wildwood's Gifts	Metadata/Items/Gems/SkillGemAncientGifts	
+Starborn Onslaught	Metadata/Items/Gems/SkillGemStarbornOnslaught	
+Azmerian Swarms	Metadata/Items/Gems/SkillGemAzmerianSwarm	
+Harbinger of Madness	Metadata/Items/Gems/SkillGemHarbingerOfMadness	
+Soaring Midnight	Metadata/Items/Gems/SkillGemNightfallShieldThrow	
+Spirit Vessel	Metadata/Items/Gems/SkillGemSpiritVessel	
+Her Declaration	Metadata/Items/Gems/SkillGemHerDeclarationSupport	Her Declaration
+Prototype Seventeen	Metadata/Items/Gems/SkillGemPrototypeSeventeenSupport	Prototype
+Seraph's Heart	Metadata/Items/Gems/SkillGemSeraphsHeartSupport	Seraph's Heart
+Uhtred's Rite	Metadata/Items/Gems/SkillGemUhtredsRiteSupport	Uhtred's Rite
+Trickster's Shard	Metadata/Items/Gems/SkillGemTrickstersShardSupport	Spell Echo
+Arbiter's Reach	Metadata/Items/Gems/SkillGemArbitersReachSupport	Arbiter's Reach
+Tangmazu's Thurible	Metadata/Items/Gems/SkillGemTangmazusThuribleSupport	Hulking Minions
+Midnight Zenith	Metadata/Items/Gems/SkillGemMidnightStar	
+Esh's Prowess	Metadata/Items/Gems/SkillGemEshsProwessSupport	Mastery
+Breachlord's Rift	Metadata/Items/Gems/SkillGemBreachlordsRiftSupport	Armour Break
+Breachlord's Amalgam	Metadata/Items/Gems/SkillGemBreachlordsAmalgamSupport	Grants Cooldown
+Vruun's Aftermath	Metadata/Items/Gems/SkillGemVruunsAftermathSupport	Vruun's Aftermath
+Vruun's Inevitability	Metadata/Items/Gems/SkillGemVruunsInevitabilitySupport	Increased Area of Effect
+Uhtred's Constellation	Metadata/Items/Gems/SkillGemUhtredsConstellationSupport	Second Wind
+Medved's Felling	Metadata/Items/Gems/SkillGemMedvedsFellingSupport	Rage
+Vorana's Siege	Metadata/Items/Gems/SkillGemVoranasSiegeSupport	Increased Area of Effect, Concentrated Area
+Styrn's Mountain	Metadata/Items/Gems/SkillGemStyrnsMountainSupport	Styrn's Mountain
+Styrn's Ferocity	Metadata/Items/Gems/SkillGemStyrnsFerocitySupport	Armour Break
+Catha's Brilliance	Metadata/Items/Gems/SkillGemCathasBrillianceSupport	Infernal Legion
+Morrigan's Insight	Metadata/Items/Gems/SkillGemMorrigansInsightSupport	Biting Frost
+Tul's Avalanche	Metadata/Items/Gems/SkillGemTulsAvalancheSupport	Spell Echo, Seal
+Virtuous Barrier	Metadata/Items/Gems/SkillGemAscendancyGemlingVirtuousBarrier	
+Concussive Runes	Metadata/Items/Gems/SkillGemConcussiveRunesSupport	Concussive Runes
+Leylines	Metadata/Items/Gems/SkillGemLeylines	
+Frostflame Nova	Metadata/Items/Gems/SkillGemFrostflameNova	
+Hollow Shell	Metadata/Items/Gems/SkillGemHollowShell	
+Molten Shower	Metadata/Items/Gems/SkillGemMoltenShower	
+Runic Infusion	Metadata/Items/Gems/SkillGemRunicInfusionSupport	Runic Infusion
+Runeforged Blades	Metadata/Items/Gems/SkillGemRuneforgedBladesSupport	
+Powered by Verisium	Metadata/Items/Gems/SkillGemPoweredByVerisium	
+Refutation	Metadata/Items/Gems/SkillGemRefutation	
+Repulsion	Metadata/Items/Gems/SkillGemRepulsion	
+Triskelion Cascade	Metadata/Items/Gems/SkillGemTriskelionCascade	
+Gelid Palm	Metadata/Items/Gems/SkillGemGelidPalm	
+Skyfall	Metadata/Items/Gems/SkillGemSkyfall	
+Detonate Living	Metadata/Items/Gems/SkillGemDetonateLiving	
+Animus Exchange	Metadata/Items/Gems/SkillGemAnimusExchange	
+Bitter Dead	Metadata/Items/Gems/SkillGemBitterDead	
+Eternal March	Metadata/Items/Gems/SkillGemEternalMarch	
+Grim Pillars	Metadata/Items/Gems/SkillGemGrimPillars	
+Verisium Manifestations	Metadata/Items/Gems/SkillGemVerisiumManifestation	
+Remnants of Kalguur	Metadata/Items/Gems/SkillGemRemnantsOfKalguur	
+Wardbound Minions	Metadata/Items/Gems/SkillGemWardboundMinions	
+Runic Extraction	Metadata/Items/Gems/SkillGemRunicExtractionSupport	Runic Extraction
+Fragments Of The Past	Metadata/Items/Gems/SkillGemFragmentsOfThePast	
+Conductive Runes	Metadata/Items/Gems/SkillGemConductiveRunes	
+Herald of the Royal Queen	Metadata/Items/Gems/SkillGemUniqueAtziriHerald	
+Animus Splinters	Metadata/Items/Gems/SkillGemAnimusSplinters	
+Scouring Flame	Metadata/Items/Gems/SkillGemScouringFlame	Searing Flame
+Runic Reprieve	Metadata/Items/Gems/SkillGemRunicReprieve	
+Fist Of Kalguur	Metadata/Items/Gems/SkillGemFistOfKalguurSupport	Fist of War
+Voltaic Barrier	Metadata/Items/Gems/SkillGemVoltaicBarrier	
+Healing Runes	Metadata/Items/Gems/SkillGemHealingRunesSupport	Healing Runes
+Olroth's Conviction	Metadata/Items/Gems/SkillGemOlrothsConvictionSupport	Olroth's Conviction
+Explosive Transmutation	Metadata/Items/Gems/SkillGemExplosiveTransmutation	
+Rain of Blades	Metadata/Items/Gems/SkillGemRainOfBlades	
+Olroth's Hubris	Metadata/Items/Gems/SkillGemOlrothsHubrisSupport	Runic Infusion
+Smash to Smithereens	Metadata/Items/Gems/SkillGemSmashToSmithereens	

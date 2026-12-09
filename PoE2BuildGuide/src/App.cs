@@ -67,6 +67,7 @@ namespace PoE2BuildGuide
             menu.Items.Add(new ToolStripMenuItem("빌드 창 열기/닫기 (Alt+" + settings.Hotkey + ")", null, delegate { guide.Toggle(); }));
             menu.Items.Add(new ToolStripMenuItem("창 위치 초기화 (화면 오른쪽 위로)", null, delegate { guide.ResetWindowPosition(); }));
             menu.Items.Add(new ToolStripMenuItem("PoB 코드로 빌드 추가", null, delegate { guide.OpenImport(); }));
+            menu.Items.Add(new ToolStripMenuItem("액트 오버레이 켜기 (german2339)", null, delegate { guide.LaunchActOverlay(); }));
             menu.Items.Add(new ToolStripMenuItem("빌드 파일 다시 읽기", null, delegate { LoadBuilds(); }));
             menu.Items.Add(new ToolStripMenuItem("게임 데이터 업데이트 확인", null, delegate { guide.UpdateData(true); }));
             menu.Items.Add(new ToolStripSeparator());

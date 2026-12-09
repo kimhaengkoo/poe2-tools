@@ -41,6 +41,7 @@
   <ItemGroup>
     <Compile Include="src\App.cs" />
     <Compile Include="src\BuildData.cs" />
+    <Compile Include="src\BuildExport.cs" />
     <Compile Include="src\Campaign.cs" />
     <Compile Include="src\DataUpdater.cs" />
     <Compile Include="src\GameData.cs" />

@@ -31,7 +31,7 @@ namespace PoE2BuildGuide
         private Label lblTitle, lblSub, lblSearch;
         private ComboBox cboBuild;
         private TextBox txtSearch;
-        private Button btnClose, btnData, btnImport;
+        private Button btnClose, btnData, btnImport, btnSendGame;
         private bool updatingData;
         private ToolTip tips = new ToolTip();
         public Action<string> Notify;   // 트레이 알림 (App에서 연결)
@@ -182,7 +182,7 @@ namespace PoE2BuildGuide
             txtSearch.ForeColor = TextColor;
             txtSearch.BorderStyle = BorderStyle.FixedSingle;
             txtSearch.Location = new Point(360, 53);
-            txtSearch.Width = 220;
+            txtSearch.Width = 200;
             txtSearch.TextChanged += delegate { ApplySearch(); };
 
             btnClose = FlatButton("✕");
@@ -201,14 +201,21 @@ namespace PoE2BuildGuide
             btnImport.Location = new Point(header.Width - 212, 52);
             btnImport.Click += delegate { OpenImport(); };
             tips.SetToolTip(btnImport, "Path of Building 코드나 링크로 새 빌드 만들기");
+
+            btnSendGame = FlatButton("게임에 보내기");
+            btnSendGame.Size = new Size(104, 24);
+            btnSendGame.Location = new Point(header.Width - 320, 52);
+            btnSendGame.Click += delegate { SendToGame(); };
+            tips.SetToolTip(btnSendGame, "이 빌드를 게임 안 빌드 플래너(.build 파일)로 내보내기\n게임: 패시브 트리(P) → 왼쪽 위 파란 빌드 플래너 아이콘");
             UpdateDataTip();
 
-            header.Controls.AddRange(new Control[] { lblTitle, lblSub, cboBuild, lblSearch, txtSearch, btnClose, btnData, btnImport });
+            header.Controls.AddRange(new Control[] { lblTitle, lblSub, cboBuild, lblSearch, txtSearch, btnClose, btnData, btnImport, btnSendGame });
             header.Resize += delegate
             {
                 btnClose.Left = header.Width - 36;
                 btnData.Left = header.Width - 104;
                 btnImport.Left = header.Width - 212;
+                btnSendGame.Left = header.Width - 320;
                 lblTitle.Width = Math.Max(100, header.Width - 60);
                 lblSub.Width = Math.Max(100, header.Width - 60);
             };
@@ -283,6 +290,88 @@ namespace PoE2BuildGuide
         }
 
         // ---------------- [액트 진행] 탭: 막 선택 → 단계별로 순서대로 ----------------
+
+        // ---------------- 액트 오버레이 (german2339/poe2_act1_4_overlay) ----------------
+        // 다른 사람이 만든 도구라 이 프로그램에 포함하지 않고, 설치된 것을 실행만 함
+
+        public const string ActOverlayPage = "https://github.com/german2339/poe2_act1_4_overlay/releases/latest";
+
+        public string ActOverlayPath()
+        {
+            string p = settings.ActOverlay;
+            if (string.IsNullOrEmpty(p)) p = System.IO.Path.Combine(System.IO.Path.Combine(Settings.BaseDir, "act-overlay"), "run_overlay_kr.bat");
+            else if (!System.IO.Path.IsPathRooted(p)) p = System.IO.Path.Combine(Settings.BaseDir, p);
+            return p;
+        }
+
+        public void LaunchActOverlay()
+        {
+            string p = ActOverlayPath();
+            if (System.IO.File.Exists(p))
+            {
+                try
+                {
+                    ProcessStartInfo psi = new ProcessStartInfo(p);
+                    psi.WorkingDirectory = System.IO.Path.GetDirectoryName(p);
+                    psi.UseShellExecute = true;
+                    Process.Start(psi);
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(this, "액트 오버레이 실행 실패: " + ex.Message, "액트 오버레이", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                }
+                return;
+            }
+            DialogResult r = MessageBox.Show(this,
+                "액트 오버레이가 설치되어 있지 않습니다.\n\n" +
+                "다운로드 페이지에서 ZIP을 받아 아래 폴더에 압축을 풀면 이 버튼으로 실행됩니다.\n" +
+                System.IO.Path.GetDirectoryName(p) + "\n\n" +
+                "(다른 위치에 풀었다면 settings.ini의 ActOverlay= 에 run_overlay_kr.bat 경로를 적으세요)\n\n" +
+                "다운로드 페이지를 열까요?",
+                "액트 오버레이", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
+            if (r == DialogResult.Yes)
+            {
+                try { Process.Start(ActOverlayPage); } catch { }
+            }
+        }
+
+        // ---------------- 게임 빌드 플래너로 보내기 ----------------
+
+        private async void SendToGame()
+        {
+            if (cur == null) return;
+            BuildGuide b = cur;
+            btnSendGame.Enabled = false;
+            string old = btnSendGame.Text;
+            btnSendGame.Text = "보내는 중...";
+            try
+            {
+                BuildExportResult r = await System.Threading.Tasks.Task.Run(() => BuildExport.Export(b));
+                StringBuilder sb = new StringBuilder();
+                sb.Append("게임 빌드 플래너에 저장했습니다.\n").Append(r.Path).Append("\n\n");
+                sb.Append("패시브 ").Append(r.Passives).Append("개");
+                if (r.WeaponSetPassives > 0) sb.Append(" (무기 세트 ").Append(r.WeaponSetPassives).Append("개 포함)");
+                if (!string.IsNullOrEmpty(r.Ascendancy)) sb.Append(", 전직 ").Append(r.Ascendancy);
+                sb.Append("\n스킬 ").Append(r.Skills).Append("개, 보조 젬 ").Append(r.Supports).Append("개, 장비 ").Append(r.Items).Append("칸\n");
+                foreach (string n in r.Notes) sb.Append("\n• ").Append(n);
+                if (r.Missing.Count > 0)
+                {
+                    sb.Append("\n\n게임 ID를 못 찾아 빠진 것:");
+                    foreach (string m in r.Missing) sb.Append("\n  - ").Append(m);
+                }
+                sb.Append("\n\n게임에서: 패시브 트리(P) → 왼쪽 위 파란 빌드 플래너 아이콘 → \"").Append(b.Name).Append("\" 선택");
+                MessageBox.Show(this, sb.ToString(), "게임에 보내기", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(this, "게임에 보내기 실패: " + ex.Message, "게임에 보내기", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            finally
+            {
+                btnSendGame.Text = old;
+                btnSendGame.Enabled = true;
+            }
+        }
 
         // ---------------- 운영 / 레벨링 직접 편집 ----------------
         // [편집] → 글상자에서 고치고 [저장] → 지금 빌드의 json 파일(builds\*.json)에 저장
@@ -505,7 +594,8 @@ namespace PoE2BuildGuide
             Button btnReset = FlatButton("이 막 처음부터");
             Button btnEdit = FlatButton("내용 편집");
             Button btnReload = FlatButton("다시 읽기");
-            foreach (Button b in new[] { btnPrev, btnNext, btnReset, btnEdit, btnReload })
+            Button btnOverlay = FlatButton("액트 오버레이 켜기");
+            foreach (Button b in new[] { btnPrev, btnNext, btnReset, btnEdit, btnReload, btnOverlay })
             {
                 b.AutoSize = true;
                 b.Height = 26;
@@ -523,11 +613,15 @@ namespace PoE2BuildGuide
                 try { System.Diagnostics.Process.Start("notepad.exe", "\"" + CampaignGuide.FilePath + "\""); } catch { }
             };
             btnReload.Click += delegate { LoadCampaign(); };
+            btnOverlay.BackColor = Color.FromArgb(60, 90, 70);
+            tips.SetToolTip(btnOverlay, "저먼스플랙스(german2339)의 액트 1~4 지역 자동 인식 오버레이 실행\n(지역별 길찾기 도식·보상, 게임 로그로 지역 자동 전환)");
+            btnOverlay.Click += delegate { LaunchActOverlay(); };
             bar.Controls.Add(btnPrev);
             bar.Controls.Add(btnNext);
             bar.Controls.Add(btnReset);
             bar.Controls.Add(btnEdit);
             bar.Controls.Add(btnReload);
+            bar.Controls.Add(btnOverlay);
 
             lblProgress = new Label();
             lblProgress.AutoSize = true;
