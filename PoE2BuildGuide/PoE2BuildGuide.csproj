@@ -53,6 +53,7 @@
     <Compile Include="src\GuideForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="src\MiniMap.cs" />
     <Compile Include="src\Native.cs" />
     <Compile Include="src\PobImporter.cs" />
     <Compile Include="src\PriceService.cs" />

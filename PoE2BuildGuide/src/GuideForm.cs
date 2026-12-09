@@ -459,6 +459,7 @@ namespace PoE2BuildGuide
                 string name = ovScene.Length > 0 ? ovScene : ovZoneId;
                 l.Add(new OvLine("지금 지역 (가이드에 없음)", OvDim, false) { Small = true });
                 l.Add(new OvLine(name + (ovZoneLevel > 0 ? "  Lv" + ovZoneLevel : ""), OvGold, true));
+                if (MiniMaps.Get(ovZoneId) != null) l.Add(new OvLine("", OvText, false) { MapId = ovZoneId });
                 AutoZone z;
                 if (campaign.AutoData != null && campaign.AutoData.Zones.TryGetValue(ovZoneId, out z) && z.Bosses.Count > 0)
                     l.Add(new OvLine("보스: " + string.Join(", ", z.Bosses.ToArray()), OvWarn, false));
@@ -483,6 +484,7 @@ namespace PoE2BuildGuide
             CampaignStep s = act.Steps[i];
             l.Add(new OvLine(act.Name + "  ·  " + (i + 1) + "/" + act.Steps.Count + (ovBacktrack ? "  ·  지나온 단계" : ""), OvDim, false) { Small = true });
             l.Add(new OvLine(s.Ko + (s.Level > 0 ? "  Lv" + s.Level : "") + (s.Waypoint ? "  ◆" : ""), OvGold, true));
+            if (MiniMaps.Get(s.Id) != null) l.Add(new OvLine("", OvText, false) { MapId = s.Id });
             foreach (CampaignLine cl in s.Lines)
                 if (cl.Kind == '?') l.Add(new OvLine("➜ " + cl.Text, OvHint, false));
             foreach (CampaignLine cl in s.Lines)

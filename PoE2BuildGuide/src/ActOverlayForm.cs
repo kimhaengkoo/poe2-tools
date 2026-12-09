@@ -12,6 +12,7 @@ namespace PoE2BuildGuide
         public Color Color;
         public bool Bold;
         public bool Small;
+        public string MapId;   // 있으면 이 자리에 길찾기 도식
         public OvLine(string text, Color color, bool bold) { Text = text; Color = color; Bold = bold; }
     }
 
@@ -88,7 +89,7 @@ namespace PoE2BuildGuide
         private Rectangle LoadBounds()
         {
             Rectangle wa = Screen.PrimaryScreen.WorkingArea;
-            Rectangle def = new Rectangle(wa.Right - 400, wa.Top + 230, 380, 330);
+            Rectangle def = new Rectangle(wa.Right - 420, wa.Top + 200, 400, 560);
             string[] p = (settings.ActOverlayBounds ?? "").Split(',');
             int x, y, w, h;
             if (p.Length == 4 && int.TryParse(p[0], out x) && int.TryParse(p[1], out y) && int.TryParse(p[2], out w) && int.TryParse(p[3], out h)
@@ -174,15 +175,33 @@ namespace PoE2BuildGuide
             Invalidate();
         }
 
+        private DateTime lastWanted = DateTime.MinValue;
+
+        // 보이기/숨기기. 깜박임 방지:
+        //  - 보일 때 TopMost를 다시 설정하지 않음 (설정하면 창이 활성화되며 게임·빌드 창이 뒤로 가서 숨김↔보임 반복)
+        //  - 오버레이 자신이 앞에 있어도 "보임"으로 침
+        //  - 포커스가 잠깐 다른 곳에 가도 바로 숨기지 않고 0.7초 기다림
         private void UpdateVisibility()
         {
-            bool want = settings.ActOverlayOn && (!locked || settings.AnyWindow || Native.IsPoeForeground() || guide.IsForegroundGuide());
-            if (want && !Visible)
+            bool fg = false;
+            if (settings.ActOverlayOn)
             {
-                Show();
-                TopMost = true;
+                try
+                {
+                    fg = !locked || settings.AnyWindow || Native.IsPoeForeground() || guide.IsForegroundGuide()
+                        || (IsHandleCreated && Native.GetForegroundWindow() == Handle);
+                }
+                catch { fg = true; }
             }
-            else if (!want && Visible) Hide();
+            if (fg) lastWanted = DateTime.Now;
+            if (fg)
+            {
+                if (!Visible) Show(); // ShowWithoutActivation + WS_EX_NOACTIVATE → 활성화 안 됨
+            }
+            else if (Visible && (!settings.ActOverlayOn || (DateTime.Now - lastWanted).TotalMilliseconds > 700))
+            {
+                Hide();
+            }
         }
 
         // ---------------- 그리기 ----------------
@@ -195,6 +214,14 @@ namespace PoE2BuildGuide
             TextFormatFlags f = TextFormatFlags.WordBreak | TextFormatFlags.NoPrefix | TextFormatFlags.Left;
             foreach (OvLine l in lines)
             {
+                if (l.MapId != null)
+                {
+                    MapDef m = MiniMaps.Get(l.MapId);
+                    if (m == null) continue;
+                    int mh = Math.Max(120, Math.Min((int)(w * 0.66), ClientSize.Height - y - 60));
+                    y += MiniMaps.Draw(g, m, new Rectangle(pad, y + 2, w, mh), fontSmall, fontSmall) + 8;
+                    continue;
+                }
                 Font font = l.Bold ? fontBold : l.Small ? fontSmall : fontNormal;
                 if (string.IsNullOrEmpty(l.Text)) { y += 5; continue; }
                 Size sz = TextRenderer.MeasureText(g, l.Text, font, new Size(w, int.MaxValue), f);
