@@ -13,7 +13,7 @@ namespace PoE2BuildGuide
     //     "slots": { "pc1": {...}, "pc2": {...}, "home": {...}, "result": {...} } }
     //   칸: type(image/text), image(그림 주소), title, text, link(누르면 열 주소), advertiser,
     //       start/end(yyyy-MM-dd, 이 기간만), enabled(false면 숨김)
-    // PC 칸은 pc1, pc2를 먼저 쓰고, 없으면 링크가드의 home, result를 그대로 씀 (같은 배너는 한 번만)
+    // PC 칸은 pc1, pc2를 먼저 쓰고, 없으면 링크가드의 home, result를 그대로 씀 (같은 배너는 한 번만, 화면에서는 창 너비만큼 되풀이해 채움)
     internal class BannerItem
     {
         public string Type = "image", ImageUrl = "", Title = "", Text = "", Link = "", Advertiser = "";

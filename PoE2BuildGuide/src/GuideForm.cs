@@ -321,6 +321,7 @@ namespace PoE2BuildGuide
                 bannerBar.Visible = false;
             });
             bannerBar.ContextMenuStrip = m;
+            bannerBar.Resize += delegate { LayoutBanners(); };
             VisibleChanged += delegate { if (Visible) LoadBanners(false); };
             LoadBanners(false);
         }
@@ -341,34 +342,82 @@ namespace PoE2BuildGuide
             finally { bannerLoading = false; }
         }
 
+        private List<BannerItem> bannerItems = new List<BannerItem>();
+        private string bannerLayoutKey = "";
+
         private void ShowBanners(List<BannerItem> items)
         {
-            foreach (Control c in bannerBar.Controls) c.Dispose();
-            bannerBar.Controls.Clear();
-            foreach (BannerItem b in items)
+            bannerItems = items ?? new List<BannerItem>();
+            bannerLayoutKey = "";
+            LayoutBanners();
+        }
+
+        private static double BannerAspect(BannerItem b)
+        {
+            if (b.Type == "image" && b.Image != null) return Math.Max(0.5, (double)b.Image.Width / Math.Max(1, b.Image.Height));
+            return 300.0 / BannerHeight;
+        }
+
+        // 배너를 되풀이해 창 너비를 빈칸 없이 채움. 그림 비율은 그대로 두고 높이를 조금(48~84) 맞춤
+        private void LayoutBanners()
+        {
+            if (bannerBar == null) return;
+            List<BannerItem> items = bannerItems;
+            const int gap = 6, adW = 34;
+            int avail = bannerBar.ClientSize.Width - bannerBar.Padding.Horizontal - adW;
+            if (items.Count == 0 || avail < 100)
             {
+                if (items.Count == 0) { ClearBannerControls(); bannerBar.Visible = false; }
+                return;
+            }
+            int bestN = items.Count; double bestH = 0, bestScore = double.MaxValue;
+            for (int n = 1; n <= 12; n++)
+            {
+                double sum = 0;
+                for (int i = 0; i < n; i++) sum += BannerAspect(items[i % items.Count]);
+                double h = (avail - gap * (n - 1)) / sum;
+                if (h < 40) break;
+                if (h > 84 && n < 12) { if (bestH == 0) { bestN = n; bestH = h; } continue; }
+                double score = Math.Abs(h - BannerHeight) + (n < items.Count ? 1000 : 0);
+                if (score < bestScore) { bestScore = score; bestN = n; bestH = h; }
+            }
+            int hh = (int)Math.Max(40, Math.Min(84, Math.Round(bestH)));
+            string key = bestN + "x" + hh + "x" + avail;
+            if (key == bannerLayoutKey) return;
+            bannerLayoutKey = key;
+
+            bannerBar.SuspendLayout();
+            ClearBannerControls();
+            int[] widths = new int[bestN];
+            int left = avail;
+            for (int i = 0; i < bestN; i++) { widths[i] = (int)Math.Round(hh * BannerAspect(items[i % items.Count])); left -= widths[i]; }
+            if (left > avail) left = avail;
+            for (int i = 0; i < bestN; i++)
+            {
+                BannerItem b = items[i % items.Count];
+                int w = widths[i];
+                int space = bestN > 1 ? Math.Max(2, left / (bestN - 1) + (i < left % (bestN - 1) ? 1 : 0)) : 0; // 남는 폭은 칸 사이에 고르게
                 Control c;
                 if (b.Type == "image" && b.Image != null)
                 {
                     PictureBox pb = new PictureBox();
-                    int w = (int)Math.Round(BannerHeight * (double)b.Image.Width / Math.Max(1, b.Image.Height));
-                    pb.Size = new Size(Math.Min(w, 420), BannerHeight);
+                    pb.Size = new Size(w, hh);
                     pb.SizeMode = PictureBoxSizeMode.Zoom;
-                    pb.Image = b.Image;
+                    pb.Image = b.Image; // 같은 그림을 여러 칸이 함께 씀 (Dispose 하지 않음)
                     c = pb;
                 }
                 else
                 {
                     Label l = new Label();
                     l.AutoSize = false;
-                    l.Size = new Size(300, BannerHeight);
+                    l.Size = new Size(w, hh);
                     l.BackColor = PanelColor;
                     l.ForeColor = TextColor;
                     l.Padding = new Padding(8, 6, 8, 6);
                     l.Text = (b.Title.Length > 0 ? b.Title + "\n" : "") + b.Text;
                     c = l;
                 }
-                c.Margin = new Padding(0, 0, 8, 0);
+                c.Margin = new Padding(0, 0, i == bestN - 1 ? 4 : space, 0);
                 string link = b.Link;
                 if (Banners.IsSafeLink(link))
                 {
@@ -379,16 +428,26 @@ namespace PoE2BuildGuide
                 c.ContextMenuStrip = bannerBar.ContextMenuStrip;
                 bannerBar.Controls.Add(c);
             }
-            if (items.Count > 0)
+            Label ad = new Label();
+            ad.AutoSize = true;
+            ad.Text = "광고";
+            ad.ForeColor = DimColor;
+            ad.Margin = new Padding(0, 2, 0, 0);
+            bannerBar.Controls.Add(ad);
+            bannerBar.Height = hh + bannerBar.Padding.Vertical;
+            bannerBar.ResumeLayout();
+            bannerBar.Visible = settings.ShowBanner;
+        }
+
+        private void ClearBannerControls()
+        {
+            // 그림(Image)은 bannerItems가 갖고 있으므로 PictureBox만 정리
+            foreach (Control c in bannerBar.Controls)
             {
-                Label ad = new Label();
-                ad.AutoSize = true;
-                ad.Text = "광고";
-                ad.ForeColor = DimColor;
-                ad.Margin = new Padding(0, 2, 0, 0);
-                bannerBar.Controls.Add(ad);
+                PictureBox pb = c as PictureBox;
+                if (pb != null) pb.Image = null;
             }
-            bannerBar.Visible = items.Count > 0 && settings.ShowBanner;
+            while (bannerBar.Controls.Count > 0) bannerBar.Controls[0].Dispose();
         }
 
         // ---------------- 게임 위 액트 오버레이 (ActOverlayForm + ZoneLog) ----------------
